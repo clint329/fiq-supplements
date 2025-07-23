@@ -72,7 +72,7 @@
 
         <li class="mobile-nav__item" data-level="1">
           {%- if link.links.size > 0 or mega_menu_images != blank -%}
-            <button is="toggle-button" class="mobile-nav__link heading {% if settings.heading_text_transform == 'uppercase' %}h6{% else %}h5{% endif %}" aria-controls="mobile-menu-{{ forloop.index }}" aria-expanded="false">
+            <button is="toggle-button" class="mobile-nav__link heading h6" aria-controls="mobile-menu-{{ forloop.index }}" aria-expanded="false">
               {{- link.title -}}
               <span class="animated-plus"></span>
             </button>
@@ -114,7 +114,7 @@
               {%- endif -%}
             </collapsible-content>
           {%- else -%}
-            <a href="{{ link.url }}" class="mobile-nav__link heading {% if settings.heading_text_transform == 'uppercase' %}h6{% else %}h5{% endif %}">{{ link.title }}</a>
+            <a href="{{ link.url }}" class="mobile-nav__link heading h6">{{ link.title }}</a>
           {%- endif -%}
         </li>
       {%- endfor -%}
@@ -215,6 +215,7 @@
           {%- endform -%}
         {%- endif -%}
       </div>
+      <span class="footer__copyright text--xsmall text--subdued">{{ shop.name }} &copy;{{ 'now' | date: "%Y" }} | ALL RIGHTS RESERVED</span>
     </div>
   {%- endif -%}
 </mobile-navigation>

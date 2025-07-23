@@ -17,6 +17,7 @@
       <li class="header__linklist-item {% if link.links.size > 0 or mega_menu_block != '' %}has-dropdown{% endif %}" data-item-title="{{ link.title | escape }}">
         <a class="header__linklist-link link--animated" href="{{ link.url }}" {% if link.links.size > 0 or mega_menu_block != '' %}aria-controls="desktop-menu-{{ forloop.index }}" aria-expanded="false"{% endif %}>
           {{- link.title -}}
+          {% if link.links.size > 0 or mega_menu_block != '' %}{%- render 'icon' with 'dropdown-arrow-right', width: 20, height: 12, inline: true, direction_aware: true -%}{% endif %}
         </a>
 
         {%- if mega_menu_block != '' -%}

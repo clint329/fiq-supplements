@@ -5762,7 +5762,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 }
 
 .announcement-bar__message {
-  text-align: center;
+  /* text-align: center; */
   padding-block-start: 8px;
   padding-block-end: 8px;
   display: flex;
@@ -5772,7 +5772,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 }
 
 .announcement-bar__message .link {
-  margin-inline-start: 4px;
+  /* margin-inline-start: 4px; */
 }
 
 .announcement-bar__close-button {
@@ -7524,6 +7524,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 .footer__copyright {
   align-items: center;
   display: flex;
+  font-weight: 500;
 }
 
 .footer__follow-and-payment {
@@ -7917,7 +7918,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .header__wrapper {
   align-items: center;
-  padding: 20px 0;
+  padding: 10px 0;
   display: flex;
 }
 
@@ -7942,7 +7943,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 @media screen and (min-width: 741px) {
   .header__wrapper {
-    padding: calc(27px - var(--reduce-header-padding) * 6px) 0;
+    padding: calc(22px - var(--reduce-header-padding) * 6px) 0;
   }
 }
 
@@ -8034,10 +8035,20 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .header__linklist-item {
   flex-shrink: 0;
+  font-size: calc(var(--base-font-size) - 4px);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 
 .header__linklist-item:not(:last-child) {
   margin-inline-end: 32px;
+}
+
+@media screen and (min-width: 1400px) {
+  .header__linklist-item:not(:last-child) {
+    margin-inline-end: 48px;
+  }
 }
 
 .header__linklist-item.has-dropdown:hover:before {
@@ -8059,6 +8070,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .header__linklist-link {
   display: block;
+}
+
+.header__linklist-link svg {
+  transform: rotate(90deg);
 }
 
 .header__bottom-navigation .header__linklist {
@@ -8265,6 +8280,11 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .mobile-nav__item:not(:last-child) {
   border-bottom: 1px solid rgba(var(--text-color), .15);
+}
+
+.mobile-nav__item .h6 {
+  text-transform: uppercase;
+  font-weight: 500;
 }
 
 .mobile-nav__link {
