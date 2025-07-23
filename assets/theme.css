@@ -1,5 +1,7 @@
 /*! minireset.css v0.0.6 | MIT License | github.com/jgthms/minireset.css */
 /*! PhotoSwipe main CSS by Dmitry Semenov | photoswipe.com | MIT license */
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap');
+
 @media screen and (max-width: 740px) {
   .hidden-phone {
     display: none !important;
