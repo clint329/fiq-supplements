@@ -5744,6 +5744,14 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   padding-inline-end: 10px;
 }
 
+.announcement-bar.hidden-phone .announcement-bar__list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
 .announcement-bar__item {
   display: block;
 }
@@ -5755,11 +5763,12 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .announcement-bar__message {
   text-align: center;
-  padding-block-start: 5px;
-  padding-block-end: 5px;
+  padding-block-start: 8px;
+  padding-block-end: 8px;
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: 4px;
 }
 
 .announcement-bar__message .link {
@@ -5951,7 +5960,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   }
 
   .announcement-bar__message {
-    min-width: 495px;
+    min-width: unset;
     max-width: 1000px;
   }
 }

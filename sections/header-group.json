@@ -17,13 +17,10 @@
         "message_RkgYd8": {
           "type": "message",
           "settings": {
-            "icon": "picto-warranty",
-            "text": "Get 10% discount on first time orders",
-            "learn_more_text": "Learn more",
-            "title": "",
-            "content": "",
-            "button_text": "",
-            "button_link": ""
+            "icon": "close-circle",
+            "text": "to get a 10% OFF code (first time orders)",
+            "learn_more_text": "Click here",
+            "learn_more_link": "#newsletter"
           }
         },
         "message_37HKBH": {
@@ -32,10 +29,7 @@
             "icon": "picto-fast-delivery",
             "text": "Free Shipping within the US for orders over $75",
             "learn_more_text": "Learn more",
-            "title": "",
-            "content": "",
-            "button_text": "",
-            "button_link": ""
+            "learn_more_link": ""
           }
         },
         "message_3kMkag": {
@@ -44,10 +38,7 @@
             "icon": "picto-coupon",
             "text": "15% off our product of the month",
             "learn_more_text": "Learn more",
-            "title": "",
-            "content": "",
-            "button_text": "",
-            "button_link": ""
+            "learn_more_link": ""
           }
         }
       },
