@@ -17,6 +17,7 @@
         "message_RkgYd8": {
           "type": "message",
           "settings": {
+            "icon": "picto-warranty",
             "text": "Get 10% discount on first time orders",
             "learn_more_text": "Learn more",
             "title": "",
@@ -28,6 +29,7 @@
         "message_37HKBH": {
           "type": "message",
           "settings": {
+            "icon": "picto-fast-delivery",
             "text": "Free Shipping within the US for orders over $75",
             "learn_more_text": "Learn more",
             "title": "",
@@ -39,6 +41,7 @@
         "message_3kMkag": {
           "type": "message",
           "settings": {
+            "icon": "picto-coupon",
             "text": "15% off our product of the month",
             "learn_more_text": "Learn more",
             "title": "",
