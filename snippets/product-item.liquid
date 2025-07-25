@@ -39,40 +39,68 @@
     {%- endif -%}
   {%- endcapture -%}
 
-  <div class="product-item__image-wrapper {% if settings.show_secondary_image and product.media.size > 1 and hide_secondary_image != true %}product-item__image-wrapper--multiple{% endif %}">
+  <div class="product-item__image-wrapper {% if settings.show_secondary_image and hide_secondary_image != true %}{% if product.media.size > 1 or product.metafields.custom.hero_image != blank %}product-item__image-wrapper--multiple{% endif %}{% endif %}">
     {%- if product_labels != blank and reduced_content != true -%}
       <div class="product-item__label-list label-list">
         {{- product_labels -}}
       </div>
     {%- endif -%}
 
-    <a href="{{ product.url }}" data-instant class="product-item__aspect-ratio aspect-ratio {% if settings.product_image_size != 'natural' %}aspect-ratio--{{ settings.product_image_size }}{% endif %}" style="padding-bottom: {{ 100.0 | divided_by: product.featured_media.preview_image.aspect_ratio }}%; --aspect-ratio: {{ product.featured_media.preview_image.aspect_ratio }}">
-      {%- if product.featured_media -%}
-        {{ product.featured_media | image_url: width: product.featured_media.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__primary-image', data-media-id: product.featured_media.id }}
-      {%- endif -%}
+    {%- if show_hero != true -%}
+      <a href="{{ product.url }}" data-instant class="product-item__aspect-ratio aspect-ratio {% if settings.product_image_size != 'natural' %}aspect-ratio--{{ settings.product_image_size }}{% endif %}" style="padding-bottom: {{ 100.0 | divided_by: product.featured_media.preview_image.aspect_ratio }}%; --aspect-ratio: {{ product.featured_media.preview_image.aspect_ratio }}">
+        {%- if product.featured_media -%}
+          {{ product.featured_media | image_url: width: product.featured_media.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__primary-image', data-media-id: product.featured_media.id }}
+        {%- endif -%}
 
-      {%- if settings.product_color_display == 'swatch' -%}
-        {%- for color_label in color_label_list -%}
-          {%- if product.options_by_name[color_label] != blank -%}
-			      {%- for color_option in product.options_by_name[color_label].values -%}
-       		    {%- for variant in product.variants -%}
-      			    {%- if variant.options contains color_option and variant.featured_media != blank -%}
-          		    {%- unless variant.featured_media == product.featured_media -%}
-                    {{ variant.featured_media | image_url: width: variant.featured_media.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__primary-image', data-media-id: variant.featured_media.id, hidden: true }}
-      				      {% break %}
-          		    {%- endunless -%}
-      			    {%- endif -%}
+        {%- if settings.product_color_display == 'swatch' -%}
+          {%- for color_label in color_label_list -%}
+            {%- if product.options_by_name[color_label] != blank -%}
+              {%- for color_option in product.options_by_name[color_label].values -%}
+                {%- for variant in product.variants -%}
+                  {%- if variant.options contains color_option and variant.featured_media != blank -%}
+                    {%- unless variant.featured_media == product.featured_media -%}
+                      {{ variant.featured_media | image_url: width: variant.featured_media.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__primary-image', data-media-id: variant.featured_media.id, hidden: true }}
+                      {% break %}
+                    {%- endunless -%}
+                  {%- endif -%}
+                {%- endfor -%}
               {%- endfor -%}
-	          {%- endfor -%}
-          {%- endif -%}
-        {%- endfor -%}
-      {%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
 
-      {%- if settings.show_secondary_image and product.media.size > 1 and hide_secondary_image != true -%}
-        {%- assign next_media = product.media[product.featured_media.position] | default: product.media[1] -%}
-        {{- next_media | image_url: width: next_media.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__secondary-image' -}}
-      {%- endif -%}
-    </a>
+        {%- if settings.show_secondary_image and hide_secondary_image != true and product.metafields.custom.hero_image != blank -%}
+          {{ product.metafields.custom.hero_image | image_url: width: product.metafields.custom.hero_image.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__secondary-image' }}
+        {%- endif -%}
+      </a>
+    {%- else -%}
+      <a href="{{ product.url }}" data-instant class="product-item__aspect-ratio aspect-ratio {% if settings.product_image_size != 'natural' %}aspect-ratio--{{ settings.product_image_size }}{% endif %}" style="padding-bottom: {{ 100.0 | divided_by: product.featured_media.preview_image.aspect_ratio }}%; --aspect-ratio: {{ product.featured_media.preview_image.aspect_ratio }}">
+        {%- if product.metafields.custom.hero_image != blank -%}
+          {{ product.metafields.custom.hero_image | image_url: width: product.metafields.custom.hero_image.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__primary-image', data-media-id: product.metafields.custom.hero_image.id }}
+        {%- endif -%}
+
+        {%- if settings.product_color_display == 'swatch' -%}
+          {%- for color_label in color_label_list -%}
+            {%- if product.options_by_name[color_label] != blank -%}
+              {%- for color_option in product.options_by_name[color_label].values -%}
+                {%- for variant in product.variants -%}
+                  {%- if variant.options contains color_option and variant.featured_media != blank -%}
+                    {%- unless variant.featured_media == product.featured_media -%}
+                      {{ variant.featured_media | image_url: width: variant.featured_media.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__primary-image', data-media-id: variant.featured_media.id, hidden: true }}
+                      {% break %}
+                    {%- endunless -%}
+                  {%- endif -%}
+                {%- endfor -%}
+              {%- endfor -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+
+        {%- if settings.show_secondary_image and product.featured_media -%}
+          {{ product.featured_media | image_url: width: product.featured_media.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__secondary-image' }}
+        {%- endif -%}
+      </a>
+    {%- endif -%}
 
     {%- if request.page_type != 'password' and settings.product_add_to_cart and product.available and reduced_content != true and show_cta != true -%}
       {%- if product.variants.size == 1 -%}
@@ -124,6 +152,14 @@
       {%- endif -%}
 
       <a href="{{ product.url }}" data-instant class="product-item-meta__title">{{ product.title }}</a>
+
+      {%- if product.metafields.custom.headline != blank -%}
+        <p class="product-item-meta__headline text--xsmall">{{ product.metafields.custom.headline }}</p>
+      {%- endif -%}
+
+      {%- if product.metafields.custom.introduction != blank -%}
+        <div class="product-item-meta__introduction text--xsmall">{{ product.metafields.custom.introduction }}</div>
+      {%- endif -%}
 
       <div class="product-item-meta__price-list-container">
         <div class="price-list price-list--centered">
@@ -273,12 +309,52 @@
 
     {%- if product.available and reduced_content or show_cta -%}
       <div class="product-item__cta-wrapper">
+        {%- capture form_id -%}product_form_{{ section.id }}_{{ block.id }}_{{ product.id }}_{% increment product_form_index %}{%- endcapture -%}
+        <div data-block-type="quantity-selector" data-block-id="{{ block.id }}" class="product-form__quantity" {{ block.shopify_attributes }}>
+          <quantity-selector class="quantity-selector">
+            <button type="button" class="quantity-selector__button">
+              <span class="visually-hidden">{{ 'cart.general.decrease_quantity' | t }}</span>
+              {%- render 'icon' with 'minus-big' -%}
+            </button>
+
+            <input type="number" form="{{ form_id }}" is="input-number" class="quantity-selector__input" inputmode="numeric" name="quantity" autocomplete="off" value="{{ product.selected_or_first_available_variant.quantity_rule.min | default: 1 }}" step="{{ product.selected_or_first_available_variant.quantity_rule.increment }}" min="{{ product.selected_or_first_available_variant.quantity_rule.min }}" {% if product.selected_or_first_available_variant.quantity_rule.max != nil %}max="{{ product.selected_or_first_available_variant.quantity_rule.max }}"{% endif %} aria-label="{{ 'product.form.quantity' | t | escape }}">
+
+            <button type="button" class="quantity-selector__button">
+              <span class="visually-hidden">{{ 'cart.general.increase_quantity' | t }}</span>
+              {%- render 'icon' with 'plus-big' -%}
+            </button>
+          </quantity-selector>
+
+          {%- liquid
+            assign variant = product.selected_or_first_available_variant
+            assign quantity_rules = ''
+
+            if variant.quantity_rule.min > 1
+              assign rule = 'product.quantity.minimum_of' | t: min: variant.quantity_rule.min
+              assign quantity_rules = quantity_rules | append: ' / ' | append: rule
+            endif
+
+            if variant.quantity_rule.max != nil
+              assign rule = 'product.quantity.maximum_of' | t: max: variant.quantity_rule.max
+              assign quantity_rules = quantity_rules | append: ' / ' | append: rule
+            endif
+
+            if variant.quantity_rule.increment > 1
+              assign rule = 'product.quantity.increment_of' | t: step: variant.quantity_rule.increment
+              assign quantity_rules = quantity_rules | append: ' / ' | append: rule
+            endif
+          -%}
+
+          {%- if quantity_rules != blank -%}
+            <p class="product-form__quantity-rules text--subdued text--small">{{ quantity_rules | remove_first: ' / ' | capitalize }}</p>
+          {%- endif -%}
+        </div>
+
         {%- if product.variants.size == 1 -%}
-          {%- capture form_id -%}product_form_{{ section.id }}_{{ block.id }}_{{ product.id }}_{% increment product_form_index %}{%- endcapture -%}
           {%- form 'product', product, is: 'product-form', id: form_id -%}
-            <input type="hidden" name="quantity" value="1">
             <input type="hidden" name="id" value="{{ product.first_available_variant.id }}">
-            <button type="submit" {% if show_cta %}is="loader-button"{% endif %} class="{% if reduced_content %}product-item__link link text--subdued{% else %}product-item__cta button button--primary{% endif %}">{{ 'collection.product.add_to_cart_short' | t }}</button>
+
+            <button type="submit" {% if show_cta %}is="loader-button"{% endif %} class="{% if reduced_content %}product-item__link link text--subdued{% else %}product-item__cta button button--primary{% endif %}">{% render 'icon' with 'header-shopping-cart', inline: true, direction_aware: true, width: 16, height: 16 %} {{ 'collection.product.add_to_cart_short' | t }}</button>
           {%- endform -%}
         {%- else -%}
           <button type="button" {% if show_cta %}loader{% endif %} is="toggle-button" aria-controls="product-{{ section.id }}-{{ block.id }}-{{ product.id }}-drawer" aria-expanded="false" class="{% if reduced_content %}product-item__link link text--subdued{% else %}product-item__cta button button--primary{% endif %} hidden-phone">{{ 'collection.product.quick_view' | t }}</button>
