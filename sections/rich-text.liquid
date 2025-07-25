@@ -67,6 +67,14 @@
             {{- section.settings.content -}}
           {%- endif -%}
 
+          {%- if section.settings.image != blank -%}
+            {%- if section.settings.reveal_on_scroll -%}
+              {{- section.settings.image | image_url: width: section.settings.image.width | image_tag: loading: 'lazy', sizes: '(max-width: 740px) calc(100vw - 96px), (max-width: 999px) calc(100vw - 160px), 600px', widths: '600,700,800,1000,1200,1400', reveal-visibility: true, class: 'rich-text__image' -}}
+            {%- else -%}
+              {{- section.settings.image | image_url: width: section.settings.image.width | image_tag: loading: 'lazy', sizes: '(max-width: 740px) calc(100vw - 96px), (max-width: 999px) calc(100vw - 160px), 600px', widths: '600,700,800,1000,1200,1400', class: 'rich-text__image' -}}
+            {%- endif -%}
+          {%- endif -%}
+
           {%- if section.settings.button_text != blank -%}
             <div class="button-wrapper">
               <a href="{{ section.settings.button_link }}" class="button button--primary">{{ section.settings.button_text | escape }}</a>
@@ -103,6 +111,12 @@
       "id": "content",
       "label": "Content",
       "default": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image",
+      "info": "2800 x 1400px .jpg recommended. Image may be cut based on screen size."
     },
     {
       "type": "text",

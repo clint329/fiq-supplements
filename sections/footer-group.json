@@ -1,1 +1,144 @@
-{"type":"footer","name":"Footer group","sections":{"text-with-icons":{"type":"text-with-icons","blocks":{"item-1":{"type":"item","settings":{"icon":"picto-box","title":"Free shipping","content":"<p>Free worldwide shipping and returns - customs and duties taxes included<\/p>"}},"item-2":{"type":"item","settings":{"icon":"picto-phone","title":"Customer service","content":"<p>We are available from monday to friday to answer your questions.<\/p>"}},"item-3":{"type":"item","settings":{"icon":"picto-lock","title":"Secure payment","content":"<p>Your payment information is processed securely.<\/p>"}},"item-4":{"type":"item","settings":{"icon":"picto-email","title":"Contact us","content":"<p>Need to contact us ? Just send us an e-mail at info@yourstore.com<\/p>"}}},"block_order":["item-1","item-2","item-3","item-4"],"settings":{}},"newsletter":{"type":"newsletter","settings":{}},"footer":{"type":"footer","blocks":{"text":{"type":"text","settings":{}},"links":{"type":"links","settings":{"menu":"footer"}},"newsletter":{"type":"newsletter","settings":{}},"social_media":{"type":"social_media","settings":{}}},"block_order":["text","links","newsletter","social_media"],"settings":{}}},"order":["text-with-icons","newsletter","footer"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "image_with_text_block_ijU7eY": {
+      "type": "image-with-text-block",
+      "custom_css": [
+        "section {margin-block-end: calc(var(--vertical-breather) * 2);}",
+        "h3 {max-width: 400px;}"
+      ],
+      "name": "Image with text block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/WhatsApp_Image_2024-04-22_at_17.34.44_7c0035ea.jpg",
+        "mobile_image": "shopify://shop_images/WhatsApp_Image_2024-04-22_at_17.34.44_7c0035ea_3c6cd4f2-493d-40ae-97eb-a4d9734d1c07.jpg",
+        "subheading": "",
+        "title": "Need support? Please contact us.",
+        "content": "<p><strong>We are available 24/7 via email<br/></strong><a href=\"mailto:information@theformulaiq.com\" title=\"mailto:information@theformulaiq.com\"><strong>information@theformulaiq.com</strong></a></p>",
+        "button_text": "Contact Us",
+        "button_link": "shopify://pages/contact-us",
+        "background_type": "boxed",
+        "text_position": "bottom",
+        "text_alignment": "left",
+        "text_width": "fill",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_kUG3Bd": {
+      "type": "multi-column",
+      "blocks": {
+        "item_FJnf8J": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "",
+            "content": "<h2>Smarter formulations.<br/>Faster results.</h2>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "center"
+          }
+        },
+        "item_HfRJbf": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/FIQ_footer_badges_55f5b63c-59a6-496a-b86b-8b565c335c33.png",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_FJnf8J",
+        "item_HfRJbf"
+      ],
+      "custom_css": [
+        "h2 {font-size: var(--heading-h2-font-size); line-height: 1.1;}",
+        "@media screen and (min-width: 741px) {.multi-column__inner {grid-template-columns: repeat(2, minmax(0, 1fr)); }}"
+      ],
+      "name": "Multi-column",
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": true,
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "column_alignment": "center",
+        "mobile_item_size": "medium",
+        "desktop_item_size": "large",
+        "spacing": "normal",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_PMMYwr": {
+      "type": "rich-text",
+      "custom_css": [
+        ".content-box {margin-inline: 0; width: 100%;}",
+        "p {color: #797f88; font-size: 12px; line-height: 18px; letter-spacing: 0.04em;}",
+        "img {margin-block: 0;}",
+        "section {margin-block-end: 0;}"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>* Disclaimer<br/>These products are not intended to diagnose any medical condition or to replace your healthcare professional. Consult a medical doctor before taking these or any other nutritional supplement if you are pregnant, nursing, have or suspect a medical condition, or are taking any other medications. If you experience any adverse reaction from taking these products, discontinue use immediately and contact your health care practitioner. Do not use if safety seal is broken or missing. Store in a cool, dry place. KEEP OUT OF REACH OF CHILDREN.</p>",
+        "image": "shopify://shop_images/Frame_68.png",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "custom_css": [
+        "footer {padding-block-start: 32px; padding-block-end: 24px;}",
+        ".footer__aside {margin-block-start: 0;}",
+        "@media screen and (max-width: 999px) {.footer__aside {display: flex; flex-direction: column-reverse; } .footer__copyright {margin-block-start: 16px; } .footer__follow-and-payment {margin-inline-start: 0; }}"
+      ],
+      "settings": {
+        "menu": "footer",
+        "show_payment_icons": false,
+        "enable_follow_on_shop": false,
+        "show_country_selector": false,
+        "show_locale_selector": false
+      }
+    }
+  },
+  "order": [
+    "image_with_text_block_ijU7eY",
+    "multi_column_kUG3Bd",
+    "rich_text_PMMYwr",
+    "footer"
+  ]
+}

@@ -70,7 +70,7 @@
 
 <section class="section {% unless is_boxed or section.settings.text_position contains 'overlap' %}section--flush{% endunless %}">
   <div {% if is_boxed %}class="container"{% endif %}>
-    <image-with-text-block {% if section.settings.reveal_on_scroll %}reveal-on-scroll{% endif %} class="image-with-text-block {% if section.settings.text_position contains 'overlap' %}image-with-text-block--overlap-{{ section.settings.text_position | split: '_' | last }}{% endif %}">
+    <image-with-text-block {% if section.settings.reveal_on_scroll %}reveal-on-scroll{% endif %} class="image-with-text-block {% if is_boxed %}image-with-text-block--boxed{% endif %} image-with-text-block--{{ section.settings.text_position}} {% if section.settings.text_position contains 'overlap' %}image-with-text-block--overlap-{{ section.settings.text_position | split: '_' | last }}{% endif %}">
       <div class="image-with-text-block__image-wrapper">
         {%- if section.settings.image != blank -%}
           {%- capture class_attribute -%}image-with-text-block__image {% if section.settings.mobile_image != blank %}hidden-pocket{% endif %}{%- endcapture -%}
@@ -106,7 +106,7 @@
       {%- capture section_content -%}
         {%- assign text_position = section.settings.text_position | split: '_' | last -%}
 
-        <div {% if section.settings.reveal_on_scroll %}reveal{% endif %} class="image-with-text-block__content content-box content-box--small content-box--text-{{ section.settings.text_alignment}} content-box--{{ text_position }} text-container">
+        <div {% if section.settings.reveal_on_scroll %}reveal{% endif %} class="image-with-text-block__content content-box content-box--{{ section.settings.text_width }} content-box--text-{{ section.settings.text_alignment}} content-box--{{ text_position }} text-container">
           {%- if section.settings.subheading != blank -%}
             <h2 class="heading heading--small">
               <split-lines {% if section.settings.reveal_on_scroll %}reveal{% endif %}>{{ section.settings.subheading | escape }}</split-lines>
@@ -114,14 +114,14 @@
           {%- endif -%}
 
           {%- if section.settings.title != blank -%}
-            <h3 class="heading h3">
+            <h3 class="heading {% if section.settings.text_width == 'fill' %}h2{% else %}h3{% endif %}">
               <split-lines {% if section.settings.reveal_on_scroll %}reveal{% endif %}>{{ section.settings.title | escape }}</split-lines>
             </h3>
           {%- endif -%}
 
           <div class="image-with-text-block__text-container" {% if section.settings.reveal_on_scroll %}reveal{% endif %}>
             {%- if section.settings.content != blank -%}
-              {{- section.settings.content -}}
+              <div class="content-wrapper">{{- section.settings.content -}}</div>
             {%- endif -%}
 
             {%- if section.settings.button_text != blank -%}
@@ -233,6 +233,14 @@
           "label": "Right"
         },
         {
+          "value": "top",
+          "label": "Top"
+        },
+        {
+          "value": "bottom",
+          "label": "Bottom"
+        },
+        {
           "value": "overlap_left",
           "label": "Overlap left"
         },
@@ -262,6 +270,22 @@
         }
       ],
       "default": "center"
+    },
+    {
+      "type": "select",
+      "id": "text_width",
+      "label": "Text width",
+      "options": [
+        {
+          "value": "small",
+          "label": "Small"
+        },
+        {
+          "value": "fill",
+          "label": "Full"
+        }
+      ],
+      "default": "small"
     },
     {
       "type": "header",
