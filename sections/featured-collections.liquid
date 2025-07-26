@@ -75,7 +75,7 @@
               {%- endif -%}
 
               {%- if section.settings.title != blank -%}
-                <h3 class="heading h2">{{ section.settings.title }}</h3>
+                <h3 class="heading h3">{{ section.settings.title }}</h3>
               {%- endif -%}
 
               {%- if section.settings.content != blank -%}
@@ -87,12 +87,12 @@
           {%- if section.blocks.size > 1 -%}
             <tabs-nav class="tabs-nav tabs-nav--center tabs-nav--edge2edge">
               <scrollable-content class="tabs-nav__scroller hide-scrollbar">
-                <div class="tabs-nav__scroller-inner">
+                <div class="tabs-nav__scroller-inner tabs-nav--no-border">
                   <div class="tabs-nav__item-list">
                     {%- for block in section.blocks -%}
                       {%- capture on_boarding_title -%}{{ 'general.onboarding.collection_title' | t }} {{ forloop.index }}{%- endcapture -%}
 
-                      <button type="button" class="tabs-nav__item heading heading--small" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="block-{{ section.id }}-{{ block.id }}" {{ block.shopify_attributes }}>
+                      <button type="button" class="tabs-nav__item" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="block-{{ section.id }}-{{ block.id }}" {{ block.shopify_attributes }}>
                         {{- block.settings.label | default: block.settings.collection.title | default: on_boarding_title -}}
                       </button>
                     {%- endfor -%}
@@ -121,7 +121,7 @@
                     {%- assign smallest_image_aspect_ratio = smallest_image_aspect_ratio | at_least: product.featured_media.aspect_ratio -%}
                   {%- endif -%}
 
-                  {%- render 'product-item', product: product, collection: collection, show_cta: section.settings.show_cta, show_hero: true, block: block, sizes_attribute: sizes_attribute, reveal: settings.stagger_products_apparition -%}
+                  {%- render 'product-item', product: product, collection: collection, show_cta: section.settings.show_cta, show_hero: section.settings.show_hero, block: block, sizes_attribute: sizes_attribute, reveal: settings.stagger_products_apparition -%}
                 {%- else -%}
                   {%- assign smallest_image_aspect_ratio = 1 -%}
 
@@ -273,6 +273,12 @@
       "id": "show_cta",
       "label": "Show add to cart below info",
       "info": "If enabled, we recommend using 4 products per row at maximum.",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_hero",
+      "label": "Show hero image first",
       "default": false
     },
     {

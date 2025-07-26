@@ -2292,18 +2292,31 @@ p a:not(.button), .rte a:not(.button), .link {
   grid-auto-columns: max-content;
   grid-auto-flow: column;
   justify-content: flex-start;
-  gap: 32px;
+  gap: 4px;
   display: inline-grid;
 }
 
 .tabs-nav__item {
-  opacity: .7;
-  padding-block-end: 18px;
-  transition: opacity .25s ease-in-out;
+  -webkit-appearance: none;
+  appearance: none;
+  line-height: var(--button-small-height);
+  padding: 0 20px;
+  text-align: center;
+  border-radius: 30px;
+  border: solid 1px rgb(var(--border-color));
+  background: rgb(var(--root-background));
+  color: rgb(var(--root-text-color));
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+  font-size: calc(var(--base-font-size) - 2px);
+  transition: all .25s ease-in-out;
 }
 
+.tabs-nav__item:hover,
 .tabs-nav__item[aria-expanded="true"] {
-  opacity: 1;
+  color: rgb(var(--root-background));
+  background: rgb(var(--root-text-color));
 }
 
 .tabs-nav__position {
@@ -2444,10 +2457,6 @@ p a:not(.button), .rte a:not(.button), .link {
 
   .tabs-nav--no-border.tabs-nav--narrow {
     margin-block-end: 32px;
-  }
-
-  .tabs-nav__item-list {
-    gap: 54px;
   }
 
   .tabs-nav--loose .tabs-nav__item-list {
@@ -11124,7 +11133,7 @@ shopify-payment-terms {
   justify-content: flex-start;
   display: flex;
   margin-block-end: 24px;
-  margin-inline: 24px;
+  margin-inline: 16px;
 }
 
 .product-item__info--with-button {
@@ -11135,6 +11144,8 @@ shopify-payment-terms {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .product-item__cta {
@@ -11268,7 +11279,7 @@ shopify-payment-terms {
   .product-list__inner--scroller {
     padding-inline: var(--container-gutter);
     grid-template-columns: none;
-    grid-auto-columns: 52vw;
+    grid-auto-columns: calc(100vw - var(--container-gutter) * 2);
     grid-auto-flow: column;
     min-width: min-content;
   }
@@ -11276,7 +11287,7 @@ shopify-payment-terms {
 
 @media screen and (min-width: 741px) and (max-width: 999px) {
   .product-list__inner--scroller {
-    grid-auto-columns: 35vw;
+    grid-auto-columns: 52vw;
   }
 }
 
@@ -12794,4 +12805,8 @@ shopify-payment-terms {
 
 .mega-menu__banner-button:hover {
   color: rgb(var(--primary-button-background));
+}
+
+.shopify-section--featured-collections .tabs-nav__position {
+  display: none;
 }
