@@ -1374,6 +1374,13 @@ p a:not(.button), .rte a:not(.button), .link {
   .section__footer {
     margin-block-start: min(48px, var(--vertical-breather));
   }
+
+  .featured-collections__footer {
+    margin-block-start: 0;
+    position: absolute;
+    top: 72px;
+    right: var(--container-gutter);
+  }
 }
 
 .page-header {
@@ -11247,7 +11254,6 @@ shopify-payment-terms {
 
 .product-list:not([hidden]) {
   display: block;
-  position: relative;
 }
 
 .product-list__inner {
@@ -11304,11 +11310,14 @@ shopify-payment-terms {
 
   .product-list__prev-next {
     pointer-events: none;
-    top: calc(var(--item-width) / var(--smallest-image-aspect-ratio) / 2 - 28px);
-    justify-content: space-between;
-    width: 100%;
+    top: 0;
+    right: var(--container-gutter);
+    justify-content: flex-end;
+    width: fit-content;
     display: flex;
+    column-gap: 8px;
     position: absolute;
+    z-index: 5;
   }
 
   .product-list__arrow {
@@ -11319,7 +11328,7 @@ shopify-payment-terms {
     transform: scale(.5);
   }
 
-  .product-list .product-list__arrow:not([disabled]) {
+  .product-list .product-list__arrow {
     opacity: 1;
     visibility: visible;
     transform: scale(1);
@@ -11329,8 +11338,6 @@ shopify-payment-terms {
     grid-template-columns: none;
     grid-auto-flow: column;
     grid-auto-columns: calc(100% / var(--section-products-per-row, 4)  - (var(--product-list-column-gap) / var(--section-products-per-row, 4) * (var(--section-products-per-row, 4)  - 1)));
-    margin-inline-start: 28px;
-    margin-inline-end: 28px;
     overflow: hidden;
   }
 
@@ -12809,4 +12816,14 @@ shopify-payment-terms {
 
 .shopify-section--featured-collections .tabs-nav__position {
   display: none;
+}
+
+.featured-collections__container {
+  position: relative;
+}
+
+.featured-collections__button {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: rgb(var(--primary-button-background));
 }
