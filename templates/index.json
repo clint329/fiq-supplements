@@ -9,75 +9,6 @@
  */
 {
   "sections": {
-    "slideshow": {
-      "type": "slideshow",
-      "blocks": {
-        "slide-1": {
-          "type": "image",
-          "settings": {
-            "text_position": "middle_left",
-            "subheading": "Premium Collection",
-            "title": "The Collection",
-            "button_1_text": "Learn more",
-            "button_1_link": "",
-            "button_2_text": "Shop",
-            "button_2_link": "",
-            "text_color": "#ffffff",
-            "button_background": "#f3ff34",
-            "button_text_color": "#000000",
-            "overlay_color": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "slide-2": {
-          "type": "image",
-          "settings": {
-            "text_position": "middle_center",
-            "subheading": "Meet the",
-            "title": "Product of the month",
-            "button_1_text": "Learn more",
-            "button_1_link": "",
-            "button_2_text": "",
-            "button_2_link": "",
-            "text_color": "#ffffff",
-            "button_background": "#f3ff34",
-            "button_text_color": "#000000",
-            "overlay_color": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "slide-3": {
-          "type": "image",
-          "settings": {
-            "text_position": "middle_left",
-            "subheading": "Collaboration",
-            "title": "Discover now",
-            "button_1_text": "Learn more",
-            "button_1_link": "",
-            "button_2_text": "",
-            "button_2_link": "",
-            "text_color": "#ffffff",
-            "button_background": "#f3ff34",
-            "button_text_color": "#282828",
-            "overlay_color": "#000000",
-            "overlay_opacity": 30
-          }
-        }
-      },
-      "block_order": [
-        "slide-1",
-        "slide-2",
-        "slide-3"
-      ],
-      "settings": {
-        "section_height": "medium",
-        "transition_type": "sweep",
-        "show_initial_transition": false,
-        "autoplay": true,
-        "cycle_speed": 5,
-        "background": "#282828"
-      }
-    },
     "logo-list": {
       "type": "logo-list",
       "blocks": {
@@ -201,6 +132,81 @@
         "text_color": "rgba(0,0,0,0)",
         "button_background": "rgba(0,0,0,0)",
         "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slide-1": {
+          "type": "image",
+          "settings": {
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "No Needless Fillers",
+            "content": "Only natural ingredients used to stabilize, if needed at all.",
+            "button_1_text": "Learn more about FIQ",
+            "button_1_link": "shopify://pages/about-us",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#016592",
+            "button_text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
+          }
+        },
+        "slide-2": {
+          "type": "image",
+          "settings": {
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "Verifiable Quality",
+            "content": "Maximum purity, 100% made in FDA-Inspected facilities in the USA.",
+            "button_1_text": "Learn more about FIQ",
+            "button_1_link": "shopify://pages/about-us",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#016592",
+            "button_text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
+          }
+        },
+        "slide-3": {
+          "type": "image",
+          "settings": {
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "Maximum Potency",
+            "content": "Highest amounts of active ingredients for optimal health impact.",
+            "button_1_text": "Learn more about FIQ",
+            "button_1_link": "shopify://pages/about-us",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#016592",
+            "button_text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
+          }
+        }
+      },
+      "block_order": [
+        "slide-1",
+        "slide-2",
+        "slide-3"
+      ],
+      "settings": {
+        "section_width": "boxed",
+        "section_height": "medium",
+        "video": "shopify://files/videos/FIQ B-Roll Video (Optimised).mp4",
+        "video_url": "",
+        "transition_type": "sweep",
+        "show_initial_transition": false,
+        "autoplay": true,
+        "cycle_speed": 8,
+        "background": "rgba(0,0,0,0)"
       }
     },
     "featured_collections_j8i8wz": {
@@ -657,9 +663,9 @@
     }
   },
   "order": [
-    "slideshow",
     "logo-list",
     "featured-collections",
+    "slideshow",
     "featured_collections_j8i8wz",
     "image-with-text",
     "shop-the-look",
