@@ -9,6 +9,23 @@
  */
 {
   "sections": {
+    "hero_wjNydN": {
+      "type": "hero",
+      "name": "Hero",
+      "settings": {
+        "image": "shopify://shop_images/hero-bg.jpg",
+        "mobile_image": "shopify://shop_images/bg_bd8da50a-472d-46fb-ab09-cd46e9ef847b.png",
+        "subheading": "",
+        "title": "Smarter Formulations. Faster Results.",
+        "content": "<p>Health-specific formulations that combine the best from nature and modern science.</p>",
+        "button_text": "Shop Now",
+        "button_link": "shopify://collections/all",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
     "logo-list": {
       "type": "logo-list",
       "blocks": {
@@ -663,6 +680,7 @@
     }
   },
   "order": [
+    "hero_wjNydN",
     "logo-list",
     "featured-collections",
     "slideshow",

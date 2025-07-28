@@ -44,7 +44,7 @@
         </header>
       {%- endif -%}
 
-      <testimonial-list {% if section.settings.reveal_on_scroll %}reveal-on-scroll{% endif %} class="testimonial-list">
+      <testimonial-list {% if section.settings.reveal_on_scroll %}reveal-on-scroll{% endif %}{% if section.settings.auto_play %} auto-play auto-play-speed="{{ section.settings.auto_play_speed | default: 5 }}"{% endif %} class="testimonial-list">
         <div class="testimonial-list__wrapper">
           {%- for block in section.blocks -%}
             <testimonial-item {% unless forloop.first %}hidden{% endunless %} id="block-{{ section.id }}-{{ block.id }}" class="testimonial" {{ block.shopify_attributes }}>
@@ -122,6 +122,24 @@
       "label": "Reveal on scroll",
       "info": "Show animation when section becomes visible.",
       "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "auto_play",
+      "label": "Auto play",
+      "info": "Automatically cycle through testimonials.",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "auto_play_speed",
+      "label": "Auto play speed",
+      "min": 3,
+      "max": 10,
+      "step": 1,
+      "unit": "s",
+      "default": 5,
+      "info": "Time between slides when auto play is enabled."
     },
     {
       "type": "text",

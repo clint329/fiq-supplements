@@ -1994,10 +1994,10 @@ p a:not(.button), .rte a:not(.button), .link {
 
 .dots-nav__item {
   background: rgb(var(--text-color));
-  border-radius: min(var(--button-border-radius), 6px);
+  border-radius: 8px;
   opacity: .3;
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
   margin: 6px;
   transition: opacity .2s ease-in-out;
   position: relative;
@@ -8834,6 +8834,26 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   padding: 48px 24px;
 }
 
+.image-with-text-block__content.hero__content {
+  background-color: transparent;
+  padding: var(--vertical-breather);
+  margin-inline: 0;
+}
+
+.hero__content .content-wrapper {
+  max-width: 460px;
+  margin-block-end: 24px;
+}
+
+.hero__content .button--primary {
+  width: 100%;
+  padding-inline: 60px;
+}
+
+.hero__content .heading--large {
+  margin-block-end: 16px;
+}
+
 .image-with-text-block__text-container {
   margin-block-start: 24px;
 }
@@ -8849,6 +8869,23 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 }
 
 @media screen and (max-width: 999px) {
+  .hero-block {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .hero-testimonial-list {
+    text-align: center;
+  }
+
+  .hero-block .hero-blockquote {
+    margin-inline: auto;
+  }
+
+  .hero-block .dots-nav {
+    justify-content: center;
+  }
+
   .image-with-text-block__content {
     width: auto;
   }
@@ -8991,6 +9028,14 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
     top: 0;
   }
 
+  .hero__image {
+    object-position: calc(50% + 380px) center;
+  }
+
+  .hero__content .button--primary {
+    width: auto;
+  }
+
   .image-with-text-block__image:not(:lang(ae), :lang(ar), :lang(arc), :lang(bcc), :lang(bqi), :lang(ckb), :lang(dv), :lang(fa), :lang(glk), :lang(he), :lang(ku), :lang(mzn), :lang(nqo), :lang(pnb), :lang(ps), :lang(sd), :lang(ug), :lang(ur), :lang(yi)) {
     left: 0;
   }
@@ -9029,6 +9074,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
   .image-with-text-block__content:not(.image-with-text-block__content--tight) {
     padding: 64px;
+  }
+
+  .image-with-text-block__content.hero__content:not(.image-with-text-block__content--tight) {
+    padding: 0;
   }
 
   .image-with-text-block .content-box--fill {
@@ -12870,4 +12919,37 @@ shopify-payment-terms {
 
 .slideshow__slide-wrapper {
   width: 100%;
+}
+
+/* Hero Testimonial */
+.hero-testimonial-list {
+  margin-block-start: 16px;
+}
+
+.testimonial__heading {
+  margin-block-start: 24px;
+  margin-block-end: 16px;
+}
+
+.hero-blockquote {
+  max-width: 415px;
+  margin-inline: 0;
+}
+
+.hero-testimonial-list .testimonial__author,
+.hero-testimonial-list .testimonial-list__nav {
+  margin-block-start: 16px;
+  padding-inline: 0;
+}
+
+@media screen and (min-width: 741px) {
+  .hero-testimonial-list {
+    margin-block-start: 24px;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .hero-testimonial-list {
+    margin-block-start: 48px;
+  }
 }

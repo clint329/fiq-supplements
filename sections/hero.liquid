@@ -1,0 +1,249 @@
+{%- if section.settings.text_background != settings.background and section.settings.text_background != 'rgba(0,0,0,0)' -%}
+  {%- assign blends_with_background = false -%}
+{%- else -%}
+  {%- assign blends_with_background = true -%}
+{%- endif -%}
+
+<style>
+  #shopify-section-{{ section.id }} {
+    {%- if section.settings.text_background == 'rgba(0,0,0,0)' -%}
+      {%- assign section_block_background = settings.background -%}
+    {%- else -%}
+      {%- assign section_block_background = section.settings.text_background -%}
+    {%- endif -%}
+
+    {%- if section.settings.text_color == 'rgba(0,0,0,0)' -%}
+      {%- assign heading_color = settings.heading_color -%}
+      {%- assign text_color = settings.text_color -%}
+    {%- else -%}
+      {%- assign heading_color = section.settings.text_color -%}
+      {%- assign text_color = section.settings.text_color -%}
+    {%- endif -%}
+
+    {%- if section.settings.button_background == 'rgba(0,0,0,0)' -%}
+      {%- assign button_background = settings.primary_button_background -%}
+    {%- else -%}
+      {%- assign button_background = section.settings.button_background -%}
+    {%- endif -%}
+
+    {%- if section.settings.button_text_color == 'rgba(0,0,0,0)' -%}
+      {%- assign button_text_color = settings.primary_button_text_color -%}
+    {%- else -%}
+      {%- assign button_text_color = section.settings.button_text_color -%}
+    {%- endif -%}
+
+    --heading-color: {{ heading_color.red }}, {{ heading_color.green }}, {{ heading_color.blue }};
+    --text-color: {{ text_color.red }}, {{ text_color.green }}, {{ text_color.blue }};
+    --primary-button-background: {{ button_background.red }}, {{ button_background.green }}, {{ button_background.blue }};
+    --primary-button-text-color: {{ button_text_color.red }}, {{ button_text_color.green }}, {{ button_text_color.blue }};
+
+    --prev-next-button-background: {{ settings.background.red }}, {{ settings.background.green }}, {{ settings.background.blue }};
+    --prev-next-button-color: {{ settings.text_color.red }}, {{ settings.text_color.green }}, {{ settings.text_color.blue }};
+
+    --section-block-background: {{ section_block_background.red }}, {{ section_block_background.green }}, {{ section_block_background.blue }};
+  }
+
+  @media screen and (max-width: 999px) {
+    {%- if blends_with_background -%}
+      #shopify-section-{{ section.id }} .section {
+        margin-bottom: 0 !important;
+      }
+    {%- endif -%}
+
+    #shopify-section-{{ section.id }} .section {
+      margin-top: 0 !important; /* We need to remove the margin on the section if the image overlap */
+    }
+  }
+</style>
+
+<section class="section section--flush">
+  <div>
+    <image-with-text-block class="image-with-text-block image-with-text-block--left hero-block">
+      {%- capture section_testimonial -%}
+        <testimonial-list auto-play auto-play-speed="8" reveal-on-scroll class="testimonial-list hero-testimonial-list">
+          <div class="testimonial-list__wrapper hero-testimonial-list__wrapper">
+            {%- for testimonial in shop.metaobjects.global_testimonials.values -%}
+              <testimonial-item {% unless forloop.first %}hidden{% endunless %} id="block-{{ section.id }}-{{ forloop.index }}" class="testimonial" {{ testimonial.shopify_attributes }}>
+                <div reveal-visibility class="rating testimonial__rating">
+                  <div class="rating__stars" role="img" aria-label="{{ 'general.accessibility.star_reviews_info' | t: rating_value: 0, rating_max: 5 }}">
+                    {%- for i in (1..5) -%}
+                      {%- render 'icon' with 'rating-star', class: 'rating__star rating__star--full' -%}
+                    {%- endfor -%}
+                  </div>
+                </div>
+
+                {%- if testimonial.heading != blank -%}
+                  <h4 reveal-visibility class="heading testimonial__heading">{{ testimonial.heading | escape }}</h4>
+                {%- endif -%}
+
+                <blockquote class="testimonial__content hero-blockquote text--xsmall">
+                  <split-lines {% if forloop.first == false %}reveal-visibility{% endif %}>{{ testimonial.comment | escape }}</split-lines>
+                </blockquote>
+
+                {%- if testimonial.name != blank -%}
+                  <p reveal-visibility class="testimonial__author text--strong">{{ testimonial.name | escape }}</p>
+                {%- endif -%}
+              </testimonial-item>
+            {%- endfor -%}
+          </div>
+
+          <div class="testimonial-list__nav">
+            <page-dots class="testimonial-list__dots dots-nav">
+              {%- for testimonial in shop.metaobjects.global_testimonials.values -%}
+                <button class="dots-nav__item tap-area" {% if forloop.first %}aria-current="true"{% endif %}>
+                  <span class="visually-hidden">{{ 'general.accessibility.go_to_slide' | t: num: forloop.index }}</span>
+                </button>
+              {%- endfor -%}
+            </page-dots>
+          </div>
+        </testimonial-list>
+      {%- endcapture -%}
+
+      <div class="container hidden-lap-and-up">
+        {{- section_testimonial -}}
+      </div>
+
+      <div class="image-with-text-block__image-wrapper">
+        {%- if section.settings.image != blank -%}
+          {%- capture class_attribute -%}image-with-text-block__image hero__image {% if section.settings.mobile_image != blank %}hidden-pocket{% endif %}{%- endcapture -%}
+          {%- capture sizes_attribute -%}(max-width: 999px) 100vw, 100vw{%- endcapture -%}
+
+          {{ section.settings.image | image_url: width: section.settings.image.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '600,700,800,1000,1200,1400,1600,1800,2000,2200,2400,2600,2800,3000', class: class_attribute }}
+
+          {%- if section.settings.mobile_image != blank -%}
+            {%- capture class_attribute -%}image-with-text-block__image hero__image hidden-lap-and-up{%- endcapture -%}
+            {%- capture sizes_attribute -%}(max-width: 999px) 100vw, 100vw{%- endcapture -%}
+
+            {{ section.settings.mobile_image | image_url: width: section.settings.mobile_image.width | image_tag: loading: 'lazy', sizes: '100vw', widths: '600,700,800,1000,1200,1400,1600,1800,2000,2200,2400', class: class_attribute }}
+          {%- endif -%}
+        {%- else -%}
+          {%- capture image_classes -%}image-with-text-block__image image-with-text-block__image--placeholder placeholder-background{%- endcapture -%}
+
+          {{- 'lifestyle-1' | placeholder_svg_tag: image_classes -}}
+        {%- endif -%}
+      </div>
+
+      {%- capture section_content -%}
+        <div class="image-with-text-block__content hero__content content-box content-box--medium content-box--text-left content-box--left text-container">
+          {%- if section.settings.subheading != blank -%}
+            <h2 class="heading heading--small">
+              <split-lines>{{ section.settings.subheading | escape }}</split-lines>
+            </h2>
+          {%- endif -%}
+
+          {%- if section.settings.title != blank -%}
+            <h3 class="heading heading--large">
+              <split-lines>{{ section.settings.title | escape }}</split-lines>
+            </h3>
+          {%- endif -%}
+
+          <div class="image-with-text-block__text-container">
+            {%- if section.settings.content != blank -%}
+              <div class="content-wrapper">{{- section.settings.content -}}</div>
+            {%- endif -%}
+
+            {%- if section.settings.button_text != blank -%}
+              <div class="button-wrapper">
+                <a href="{{ section.settings.button_link }}" class="button button--primary">{{ section.settings.button_text | escape }}</a>
+              </div>
+            {%- endif -%}
+          </div>
+
+          <div class="hidden-pocket">
+            {{- section_testimonial -}}
+          </div>
+        </div>
+      {%- endcapture -%}
+
+      <div class="container container--flush">
+        {{- section_content -}}
+      </div>
+    </image-with-text-block>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "class": "shopify-section--hero",
+  "disabled_on": {
+    "groups": ["header", "custom.overlay"]
+  },
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image",
+      "info": "2800 x 1400px .jpg recommended. Image may be cut based on screen size."
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile image",
+      "info": "1800 x 1800px .jpg recommended. If none is set, desktop image will be used."
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Subheading"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Image with text block"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Content",
+      "default": "<p>Use block text to give your customers insight into your brand. Select impactful text that relates to your brand and story.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "text_background",
+      "label": "Text background",
+      "default": "rgba(0,0,0,0)"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "rgba(0,0,0,0)"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button background",
+      "default": "rgba(0,0,0,0)"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text",
+      "default": "rgba(0,0,0,0)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

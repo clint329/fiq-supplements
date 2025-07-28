@@ -3983,7 +3983,7 @@ var TestimonialItem = class extends CustomHTMLElement {
     return !this.hasAttribute("hidden");
   }
   async transitionToLeave(shouldAnimate = true) {
-    const textLines = await resolveAsyncIterator(this.querySelectorAll("split-lines, .testimonial__author")), animation = new CustomAnimation(new ParallelEffect(textLines.reverse().map((item, index) => {
+    const textLines = await resolveAsyncIterator(this.querySelectorAll("split-lines, .testimonial__rating, .testimonial__heading, .testimonial__author")), animation = new CustomAnimation(new ParallelEffect(textLines.reverse().map((item, index) => {
       return new CustomKeyframeEffect(item, {
         visibility: ["visible", "hidden"],
         clipPath: ["inset(0 0 0 0)", "inset(0 0 100% 0)"],
@@ -3999,7 +3999,7 @@ var TestimonialItem = class extends CustomHTMLElement {
     this.setAttribute("hidden", "");
   }
   async transitionToEnter(shouldAnimate = true) {
-    const textLines = await resolveAsyncIterator(this.querySelectorAll("split-lines, .testimonial__author")), animation = new CustomAnimation(new ParallelEffect(textLines.map((item, index) => {
+    const textLines = await resolveAsyncIterator(this.querySelectorAll("split-lines, .testimonial__rating, .testimonial__heading, .testimonial__author")), animation = new CustomAnimation(new ParallelEffect(textLines.map((item, index) => {
       return new CustomKeyframeEffect(item, {
         visibility: ["hidden", "visible"],
         clipPath: ["inset(0 0 100% 0)", "inset(0 0 0px 0)"],
@@ -4029,11 +4029,23 @@ var TestimonialList = class extends CustomHTMLElement {
       this.addEventListener("prev-next:prev", this.previous.bind(this));
       this.addEventListener("prev-next:next", this.next.bind(this));
       this.addEventListener("page-dots:changed", (event) => this.select(event.detail.index));
+      if (this.autoPlay) {
+        this.addEventListener("mouseenter", this.pausePlayer.bind(this));
+        this.addEventListener("mouseleave", this.startPlayer.bind(this));
+      }
       if (Shopify.designMode) {
         this.addEventListener("shopify:block:select", (event) => {
           this.intersectionObserver?.disconnect();
+          if (this.autoPlay) {
+            this.pausePlayer();
+          }
           if (event.detail.load || !event.target.selected) {
             this.select(event.target.index, !event.detail.load);
+          }
+        });
+        this.addEventListener("shopify:block:deselect", () => {
+          if (this.autoPlay) {
+            this.startPlayer();
           }
         });
       }
@@ -4042,6 +4054,18 @@ var TestimonialList = class extends CustomHTMLElement {
     if (this.hasAttribute("reveal-on-scroll")) {
       this._setupVisibility();
     }
+    if (this.autoPlay && this.items.length > 1) {
+      this.startPlayer();
+    }
+  }
+  disconnectedCallback() {
+    super.disconnectedCallback();
+    if (this._interval) {
+      clearInterval(this._interval);
+    }
+  }
+  get autoPlay() {
+    return this.hasAttribute("auto-play");
   }
   get selectedIndex() {
     return this.items.findIndex((item) => item.selected);
@@ -4060,6 +4084,9 @@ var TestimonialList = class extends CustomHTMLElement {
     if (this.hasPendingTransition) {
       return;
     }
+    if (this.autoPlay) {
+      this.pausePlayer();
+    }
     this.hasPendingTransition = true;
     await this.items[this.selectedIndex].transitionToLeave(shouldAnimate);
     if (this.pageDots) {
@@ -4067,6 +4094,20 @@ var TestimonialList = class extends CustomHTMLElement {
     }
     await this.items[index].transitionToEnter(shouldAnimate);
     this.hasPendingTransition = false;
+    if (this.autoPlay) {
+      this.startPlayer();
+    }
+  }
+  pausePlayer() {
+    clearInterval(this._interval);
+  }
+  startPlayer() {
+    if (!this.autoPlay || this.items.length <= 1) {
+      return;
+    }
+    clearInterval(this._interval);
+    const autoPlaySpeed = parseInt(this.getAttribute("auto-play-speed")) || 5;
+    this._interval = setInterval(this.next.bind(this), autoPlaySpeed * 1000);
   }
 };
 Object.assign(TestimonialList.prototype, VerticalScrollBlockerMixin);
@@ -4911,7 +4952,7 @@ var PressItem = class extends HTMLElement {
     return !this.hasAttribute("hidden");
   }
   async transitionToLeave(shouldAnimate = true) {
-    const textLines = await resolveAsyncIterator(this.querySelectorAll("split-lines")), animation = new CustomAnimation(new ParallelEffect(textLines.reverse().map((item, index) => {
+    const textLines = await resolveAsyncIterator(this.querySelectorAll("split-lines, .testimonial__rating, .testimonial__heading, .testimonial__author")), animation = new CustomAnimation(new ParallelEffect(textLines.reverse().map((item, index) => {
       return new CustomKeyframeEffect(item, {
         visibility: ["visible", "hidden"],
         clipPath: ["inset(0 0 0 0)", "inset(0 0 100% 0)"],
@@ -4928,7 +4969,7 @@ var PressItem = class extends HTMLElement {
   }
   async transitionToEnter(shouldAnimate = true) {
     this.removeAttribute("hidden");
-    const textLines = await resolveAsyncIterator(this.querySelectorAll("split-lines, .testimonial__author")), animation = new CustomAnimation(new ParallelEffect(textLines.map((item, index) => {
+    const textLines = await resolveAsyncIterator(this.querySelectorAll("split-lines, .testimonial__rating, .testimonial__heading, .testimonial__author")), animation = new CustomAnimation(new ParallelEffect(textLines.map((item, index) => {
       return new CustomKeyframeEffect(item, {
         visibility: ["hidden", "visible"],
         clipPath: ["inset(0 0 100% 0)", "inset(0 0 0px 0)"],
