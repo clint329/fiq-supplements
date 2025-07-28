@@ -125,6 +125,22 @@
         "logo_background": "rgba(0,0,0,0)"
       }
     },
+    "featured-product": {
+      "type": "featured-product",
+      "settings": {
+        "product": "recuperate-iq",
+        "show_vendor": true,
+        "show_sku": false,
+        "show_badges": true,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_share_buttons": false,
+        "image": "{{ section.settings.product.metafields.custom.background_featured_image.value }}",
+        "mobile_image": "{{ section.settings.product.metafields.custom.mobile_featured_image.value }}",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
     "featured-collections": {
       "type": "featured-collections",
       "blocks": {
@@ -295,6 +311,20 @@
         "button_text_color": "rgba(0,0,0,0)"
       }
     },
+    "blog-posts": {
+      "type": "blog-posts",
+      "settings": {
+        "blog": "news",
+        "subheading": "Read the blog",
+        "title": "Blog posts",
+        "articles_count": 4,
+        "stack_mobile": false,
+        "show_category": true,
+        "show_excerpt": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
     "image-with-text": {
       "type": "image-with-text",
       "blocks": {
@@ -393,20 +423,6 @@
         "label": "Define your style"
       }
     },
-    "blog-posts": {
-      "type": "blog-posts",
-      "settings": {
-        "blog": "news",
-        "subheading": "Read the blog",
-        "title": "Blog posts",
-        "articles_count": 4,
-        "stack_mobile": false,
-        "show_category": true,
-        "show_excerpt": false,
-        "background": "rgba(0,0,0,0)",
-        "text_color": "rgba(0,0,0,0)"
-      }
-    },
     "image-with-text-block": {
       "type": "image-with-text-block",
       "settings": {
@@ -479,68 +495,6 @@
         "layout": "collage",
         "subheading": "Discover our",
         "title": "Collaborations",
-        "background": "rgba(0,0,0,0)",
-        "text_color": "rgba(0,0,0,0)"
-      }
-    },
-    "featured-product": {
-      "type": "featured-product",
-      "blocks": {
-        "variant_picker-1": {
-          "type": "variant_picker",
-          "settings": {
-            "hide_sold_out_variants": false,
-            "selector_mode": "block",
-            "color_mode": "color",
-            "variant_image_options": "",
-            "size_chart_page": ""
-          }
-        },
-        "quantity_selector-2": {
-          "type": "quantity_selector",
-          "settings": {}
-        },
-        "inventory-3": {
-          "type": "inventory",
-          "settings": {
-            "low_inventory_threshold": 0
-          }
-        },
-        "buy_buttons-4": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_payment_button": false,
-            "show_gift_card_recipient": false,
-            "atc_button_background": "rgba(0,0,0,0)",
-            "atc_button_text_color": "rgba(0,0,0,0)",
-            "buy_now_button_background": "rgba(0,0,0,0)",
-            "buy_now_button_text_color": "rgba(0,0,0,0)"
-          }
-        }
-      },
-      "block_order": [
-        "variant_picker-1",
-        "quantity_selector-2",
-        "inventory-3",
-        "buy_buttons-4"
-      ],
-      "settings": {
-        "product": "",
-        "subheading": "Best Seller",
-        "title": "Featured product",
-        "show_vendor": false,
-        "show_sku": false,
-        "show_badges": false,
-        "show_taxes_included": false,
-        "show_product_rating": true,
-        "show_share_buttons": true,
-        "help_page": "",
-        "enable_video_autoplay": true,
-        "enable_video_looping": false,
-        "enable_image_zoom": true,
-        "show_thumbnails_on_mobile": false,
-        "desktop_thumbnails_position": "bottom",
-        "transition_effect": "slide",
         "background": "rgba(0,0,0,0)",
         "text_color": "rgba(0,0,0,0)"
       }
@@ -690,15 +644,15 @@
   "order": [
     "hero_wjNydN",
     "logo-list",
+    "featured-product",
     "featured-collections",
     "slideshow",
     "featured_collections_j8i8wz",
+    "blog-posts",
     "image-with-text",
     "shop-the-look",
-    "blog-posts",
     "image-with-text-block",
     "collection-list",
-    "featured-product",
     "gallery",
     "testimonials",
     "timeline"
