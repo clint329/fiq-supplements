@@ -60,43 +60,45 @@
   <div>
     <image-with-text-block class="image-with-text-block image-with-text-block--left hero-block">
       {%- capture section_testimonial -%}
-        <testimonial-list auto-play auto-play-speed="8" reveal-on-scroll class="testimonial-list hero-testimonial-list">
-          <div class="testimonial-list__wrapper hero-testimonial-list__wrapper">
-            {%- for testimonial in shop.metaobjects.global_testimonials.values -%}
-              <testimonial-item {% unless forloop.first %}hidden{% endunless %} id="block-{{ section.id }}-{{ forloop.index }}" class="testimonial" {{ testimonial.shopify_attributes }}>
-                <div reveal-visibility class="rating testimonial__rating">
-                  <div class="rating__stars" role="img" aria-label="{{ 'general.accessibility.star_reviews_info' | t: rating_value: 0, rating_max: 5 }}">
-                    {%- for i in (1..5) -%}
-                      {%- render 'icon' with 'rating-star', class: 'rating__star rating__star--full' -%}
-                    {%- endfor -%}
+        {%- if section.settings.testimonials != blank -%}
+          <testimonial-list auto-play auto-play-speed="8" reveal-on-scroll class="testimonial-list hero-testimonial-list">
+            <div class="testimonial-list__wrapper hero-testimonial-list__wrapper">
+              {%- for testimonial in section.settings.testimonials -%}
+                <testimonial-item {% unless forloop.first %}hidden{% endunless %} id="block-{{ section.id }}-{{ forloop.index }}" class="testimonial" {{ testimonial.shopify_attributes }}>
+                  <div reveal-visibility class="rating testimonial__rating">
+                    <div class="rating__stars" role="img" aria-label="{{ 'general.accessibility.star_reviews_info' | t: rating_value: 0, rating_max: 5 }}">
+                      {%- for i in (1..5) -%}
+                        {%- render 'icon' with 'rating-star', class: 'rating__star rating__star--full' -%}
+                      {%- endfor -%}
+                    </div>
                   </div>
-                </div>
 
-                {%- if testimonial.heading != blank -%}
-                  <h4 reveal-visibility class="heading testimonial__heading">{{ testimonial.heading | escape }}</h4>
-                {%- endif -%}
+                  {%- if testimonial.heading != blank -%}
+                    <h4 reveal-visibility class="heading testimonial__heading">{{ testimonial.heading | escape }}</h4>
+                  {%- endif -%}
 
-                <blockquote class="testimonial__content hero-blockquote text--xsmall">
-                  <split-lines {% if forloop.first == false %}reveal-visibility{% endif %}>{{ testimonial.comment | escape }}</split-lines>
-                </blockquote>
+                  <blockquote class="testimonial__content hero-blockquote text--xsmall">
+                    <split-lines {% if forloop.first == false %}reveal-visibility{% endif %}>{{ testimonial.comment | escape }}</split-lines>
+                  </blockquote>
 
-                {%- if testimonial.name != blank -%}
-                  <p reveal-visibility class="testimonial__author text--strong">{{ testimonial.name | escape }}</p>
-                {%- endif -%}
-              </testimonial-item>
-            {%- endfor -%}
-          </div>
-
-          <div class="testimonial-list__nav">
-            <page-dots class="testimonial-list__dots dots-nav">
-              {%- for testimonial in shop.metaobjects.global_testimonials.values -%}
-                <button class="dots-nav__item tap-area" {% if forloop.first %}aria-current="true"{% endif %}>
-                  <span class="visually-hidden">{{ 'general.accessibility.go_to_slide' | t: num: forloop.index }}</span>
-                </button>
+                  {%- if testimonial.name != blank -%}
+                    <p reveal-visibility class="testimonial__author text--strong">{{ testimonial.name | escape }}</p>
+                  {%- endif -%}
+                </testimonial-item>
               {%- endfor -%}
-            </page-dots>
-          </div>
-        </testimonial-list>
+            </div>
+
+            <div class="testimonial-list__nav">
+              <page-dots class="testimonial-list__dots dots-nav">
+                {%- for testimonial in section.settings.testimonials -%}
+                  <button class="dots-nav__item tap-area" {% if forloop.first %}aria-current="true"{% endif %}>
+                    <span class="visually-hidden">{{ 'general.accessibility.go_to_slide' | t: num: forloop.index }}</span>
+                  </button>
+                {%- endfor -%}
+              </page-dots>
+            </div>
+          </testimonial-list>
+        {%- endif -%}
       {%- endcapture -%}
 
       <div class="container hidden-lap-and-up">
@@ -209,6 +211,12 @@
       "type": "url",
       "id": "button_link",
       "label": "Button link"
+    },
+    {
+      "type": "metaobject_list",
+      "id": "testimonials",
+      "label": "Testimonials",
+      "metaobject_type": "global_testimonials"
     },
     {
       "type": "header",

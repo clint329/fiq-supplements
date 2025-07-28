@@ -20,6 +20,12 @@
         "content": "<p>Health-specific formulations that combine the best from nature and modern science.</p>",
         "button_text": "Shop Now",
         "button_link": "shopify://collections/all",
+        "testimonials": [
+          "john-a",
+          "ashley-s",
+          "krista-h",
+          "robert-c-dc-cfm"
+        ],
         "text_background": "rgba(0,0,0,0)",
         "text_color": "rgba(0,0,0,0)",
         "button_background": "rgba(0,0,0,0)",
@@ -612,6 +618,8 @@
       ],
       "settings": {
         "reveal_on_scroll": true,
+        "auto_play": false,
+        "auto_play_speed": 5,
         "subheading": "",
         "title": "",
         "background": "rgba(0,0,0,0)",
