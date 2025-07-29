@@ -13103,3 +13103,75 @@ shopify-payment-terms {
   left: 0;
   top: 15px;
 }
+
+/* Newsletter */
+.newsletter-block-container {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.newsletter-block__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.newsletter-block__content {
+  background-color: rgb(var(--section-block-background));
+  padding: 32px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.newsletter-block__content .highlight {
+  display: inline-block;
+  border-radius: 28px 0;
+  padding: 8px 20px;
+  background-color: rgb(var(--product-on-sale-accent));
+  font-size: 16px;
+  vertical-align: middle;
+  font-weight: 500;
+  letter-spacing: .3px;
+  color: rgb(var(--product-custom-label-text-color));
+  margin-inline-start: 8px;
+}
+
+.newsletter-block__content .heading {
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.newsletter-block__content .heading + p {
+  margin-block: 0;
+}
+
+.newsletter-block__content .input__field {
+  border-radius: 30px;
+}
+
+.newsletter-block__content .bottom-text {
+  margin-block-start: 24px;
+}
+
+@media screen and (min-width: 741px) {
+  .newsletter-block-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .newsletter-block__image-wrapper {
+    order: 2;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .newsletter-block__content {
+    padding: 64px 48px;
+  }
+
+  .newsletter-block__content .highlight {
+    padding: 11px 24px;
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
