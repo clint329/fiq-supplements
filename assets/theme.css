@@ -422,6 +422,11 @@ p strong, p b {
   display: block;
 }
 
+.text--normal {
+  font-size: var(--base-font-size);
+  line-height: 1.5;
+}
+
 .text--small {
   font-size: calc(var(--base-font-size)  - 2px);
   line-height: 1.69231;
@@ -12893,6 +12898,7 @@ shopify-payment-terms {
   color: rgb(var(--primary-button-background));
 }
 
+.shopify-section--featured-blogs .tabs-nav__position,
 .shopify-section--featured-collections .tabs-nav__position {
   display: none;
 }
@@ -13052,4 +13058,48 @@ shopify-payment-terms {
 
 .product-form__add-button .icon {
   margin-inline-end: 4px;
+}
+
+.article-item {
+  padding: 20px 24px;
+  background-color: rgb(var(--secondary-background));
+}
+
+.article-item .product-item-meta__title,
+.article-item-meta__icon {
+  display: block;
+  margin-block-end: 16px;
+}
+
+.article-item .product-item-meta__title h3 {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.article-item__icon {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.article-item__excerpt {
+  height: 90px;
+  overflow: hidden;
+  margin-bottom: 45px;
+  padding-bottom: 0;
+  line-height: 1.35;
+  position: relative;
+}
+
+.article-item__excerpt::after {
+  content: '';
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, rgb(var(--secondary-background)), transparent);
+  position: absolute;
+  left: 0;
+  top: 15px;
 }
