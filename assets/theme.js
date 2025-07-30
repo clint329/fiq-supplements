@@ -6699,3 +6699,22 @@ focus-trap/dist/focus-trap.esm.js:
   * @license MIT, https://github.com/focus-trap/focus-trap/blob/master/LICENSE
   *)
 */
+
+// Enhanced smooth scroll for anchor links with sticky header offset
+(() => {
+  let documentDelegate = new main_default(document.documentElement);
+  documentDelegate.on("click", "a[href='#newsletter']", (event, target) => {
+    const elementToScroll = document.querySelector('#newsletter');
+    if (elementToScroll) {
+      event.preventDefault();
+      const stickyHeaderOffset = getStickyHeaderOffset();
+      const elementPosition = elementToScroll.getBoundingClientRect().top + window.pageYOffset;
+      const offsetPosition = elementPosition - stickyHeaderOffset;
+      
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth"
+      });
+    }
+  });
+})();

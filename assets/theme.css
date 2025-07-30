@@ -13007,7 +13007,8 @@ shopify-payment-terms {
 
 .product--featured .product-form__text a {
   text-decoration: none;
-  color: rgb(var(--primary-button-background));
+  color: rgb(var(--root-primary-button-background));
+  display: inline-block;
 }
 
 .product--featured__image-wrapper .product-meta__label-list:not(:empty) {
@@ -13199,4 +13200,36 @@ shopify-payment-terms {
   .testimonial-item .heading {
     margin-block-start: 40px;
   }
+}
+
+/* Ingredients */
+.ingredients-block__image {
+  width: 100%;
+}
+
+.ingredient-block:first-child {
+  margin-block-start: 48px;
+}
+
+.ingredient-block .img-wrap {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.ingredient-block .block-image-wrap img {
+  width: 48px;
+}
+
+.ingredient-block .title-wrap .heading {
+  margin-block-end: 8px;
+}
+
+.ingredient-block .title-wrap p {
+  margin-block-start: 8px;
+}
+
+.ingredient-block .description {
+  margin-block-start: 16px;
+  margin-block-end: 40px;
 }
