@@ -9043,6 +9043,9 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
   .hero__image {
     object-position: calc(50% + 380px) center;
+    object-fit: contain;
+    height: 85%;
+    top: 15%;
   }
 
   .hero__content .button--primary {
@@ -12244,6 +12247,14 @@ shopify-payment-terms {
 
   .slideshow--large {
     --slideshow-min-height: 48vw;
+  }
+}
+
+@media screen and (min-width: 1600px) {
+  .slideshow--small,
+  .slideshow--medium,
+  .slideshow--large {
+    --slideshow-min-height: 685px;
   }
 }
 
