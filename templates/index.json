@@ -376,333 +376,37 @@
       "type": "newsletter",
       "name": "Newsletter",
       "settings": {
-        "reveal_on_scroll": true,
         "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
         "heading": "Sign up with your email to get a code for",
         "highlight": "10% OFF",
         "content": "<p>Applicable for your first order only.</p>",
         "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
-        "text_position": "right",
-        "text_alignment": "left",
         "text_background": "#f9f9f9",
         "text_color": "rgba(0,0,0,0)",
         "button_background": "rgba(0,0,0,0)",
         "button_text_color": "rgba(0,0,0,0)"
       }
     },
-    "image-with-text": {
-      "type": "image-with-text",
-      "blocks": {
-        "item-1": {
-          "type": "item",
-          "settings": {
-            "tab_label": "Stow",
-            "subheading": "Process",
-            "title": "Designing the Stow Collection",
-            "content": "<p>The decision to create this collection was not taken lightly. With a strong focus on thoughtful yet highly functional design, the goal was never to produce just another sleeve or organizer. Instead, the aim was to develop a solution that reflects a commitment to balance and purposeful design.</p>",
-            "button_text": "",
-            "button_link": ""
-          }
-        },
-        "item-2": {
-          "type": "item",
-          "settings": {
-            "tab_label": "Leather",
-            "subheading": "Process",
-            "title": "Crafting the Leather Collection",
-            "content": "<p>Leather has long been a material of choice—valued both for its durability and the refined look it brings. Whether used as a subtle design detail or explored through bold colors and patterns, it continues to offer a versatile and enduring foundation for creative expression.</p>",
-            "button_text": "",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "item-1",
-        "item-2"
-      ],
+    "featured_testimonials_mkGMXz": {
+      "type": "featured-testimonials",
+      "name": "Featured testimonials",
       "settings": {
-        "reveal_on_scroll": true,
-        "background_type": "full_width",
-        "background_overlap": "image",
-        "image_position": "right",
-        "text_alignment": "center",
-        "cycle_speed": 8,
-        "accent_background": "#f3ff34",
-        "text_color": "rgba(0,0,0,0)",
-        "button_background": "#845640",
-        "button_text_color": "rgba(0,0,0,0)"
-      }
-    },
-    "shop-the-look": {
-      "type": "shop-the-look",
-      "blocks": {
-        "look-1": {
-          "type": "look",
-          "settings": {
-            "dot_type": "normal",
-            "product_1": "",
-            "product_1_horizontal_position": 65,
-            "product_1_vertical_position": 36,
-            "product_1_horizontal_position_mobile": 75,
-            "product_1_vertical_position_mobile": 39,
-            "product_2": "",
-            "product_2_horizontal_position": 52,
-            "product_2_vertical_position": 49,
-            "product_2_horizontal_position_mobile": 53,
-            "product_2_vertical_position_mobile": 52,
-            "product_3": "",
-            "product_3_horizontal_position": 32,
-            "product_3_vertical_position": 66,
-            "product_3_horizontal_position_mobile": 21,
-            "product_3_vertical_position_mobile": 63
-          }
-        },
-        "look-2": {
-          "type": "look",
-          "settings": {
-            "dot_type": "normal",
-            "product_1": "",
-            "product_1_horizontal_position": 37,
-            "product_1_vertical_position": 54,
-            "product_1_horizontal_position_mobile": 60,
-            "product_1_vertical_position_mobile": 45,
-            "product_2": "",
-            "product_2_horizontal_position": 44,
-            "product_2_vertical_position": 78,
-            "product_2_horizontal_position_mobile": 50,
-            "product_2_vertical_position_mobile": 72,
-            "product_3": "",
-            "product_3_horizontal_position": 62,
-            "product_3_vertical_position": 50,
-            "product_3_horizontal_position_mobile": 70,
-            "product_3_vertical_position_mobile": 70
-          }
-        }
-      },
-      "block_order": [
-        "look-1",
-        "look-2"
-      ],
-      "settings": {
-        "reveal_on_scroll": true,
-        "label": "Define your style"
-      }
-    },
-    "image-with-text-block": {
-      "type": "image-with-text-block",
-      "settings": {
-        "reveal_on_scroll": true,
-        "subheading": "Subheading",
-        "title": "Good design & Quality",
-        "content": "<p>Guided by a shared appreciation for thoughtful design and well-crafted products, we focus on creating practical solutions for contemporary living. With a strong sense of purpose, our goal is to inspire others to embrace the same intentional approach.</p>",
-        "button_text": "Read our story",
-        "button_link": "",
-        "background_type": "full_width",
-        "text_position": "overlap_right",
-        "text_alignment": "left",
-        "text_width": "small",
-        "text_background": "#405de6",
-        "text_color": "#ffffff",
-        "button_background": "#ffffff",
-        "button_text_color": "#405de6"
-      }
-    },
-    "collection-list": {
-      "type": "collection-list",
-      "blocks": {
-        "collection-1": {
-          "type": "collection",
-          "settings": {
-            "collection": "",
-            "subheading": "",
-            "title": "The box",
-            "link_text": "Discover",
-            "link_url": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#282828",
-            "overlay_opacity": 20
-          }
-        },
-        "collection-2": {
-          "type": "collection",
-          "settings": {
-            "collection": "",
-            "subheading": "",
-            "title": "Collaboration",
-            "link_text": "Discover",
-            "link_url": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#282828",
-            "overlay_opacity": 20
-          }
-        },
-        "collection-3": {
-          "type": "collection",
-          "settings": {
-            "collection": "",
-            "subheading": "",
-            "title": "Headphones",
-            "link_text": "Discover",
-            "link_url": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#282828",
-            "overlay_opacity": 20
-          }
-        }
-      },
-      "block_order": [
-        "collection-1",
-        "collection-2",
-        "collection-3"
-      ],
-      "settings": {
-        "reveal_on_scroll": true,
-        "layout": "collage",
-        "subheading": "Discover our",
-        "title": "Collaborations",
-        "background": "rgba(0,0,0,0)",
-        "text_color": "rgba(0,0,0,0)"
-      }
-    },
-    "gallery": {
-      "type": "gallery",
-      "blocks": {
-        "image-1": {
-          "type": "image",
-          "settings": {
-            "caption": "<p>The state-of-the-art speaker designed with French audio experts.</p>"
-          }
-        },
-        "image-2": {
-          "type": "image",
-          "settings": {
-            "caption": "<p>Blends seamlessly into any environment.</p>"
-          }
-        },
-        "image-3": {
-          "type": "image",
-          "settings": {
-            "caption": "<p>Compatible with current and future technology.</p>"
-          }
-        },
-        "image-4": {
-          "type": "image",
-          "settings": {
-            "caption": "<p>Crafted from wood with brass-toned aluminum controls.</p>"
-          }
-        },
-        "image-5": {
-          "type": "image",
-          "settings": {
-            "caption": "<p>Simply place your device on top to power up.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "image-1",
-        "image-2",
-        "image-3",
-        "image-4",
-        "image-5"
-      ],
-      "settings": {
-        "subheading": "Our box",
-        "title": "The best speaker",
-        "show_arrows": false,
-        "background": "#f5f5f5",
-        "text_color": "#282828"
-      }
-    },
-    "testimonials": {
-      "type": "testimonials",
-      "blocks": {
-        "testimonial-1": {
-          "type": "testimonial",
-          "settings": {
-            "content": "There’s an ongoing effort to bring a refined, modern aesthetic to everyday accessories—and more broadly, to the world of technology. The aim is to blend sophistication with functionality in every detail.",
-            "author": "The Verge"
-          }
-        },
-        "testimonial-2": {
-          "type": "testimonial",
-          "settings": {
-            "content": "These phone covers combine elegant design with lasting durability—offering a refined look without compromising on everyday performance.",
-            "author": "TNW"
-          }
-        }
-      },
-      "block_order": [
-        "testimonial-1",
-        "testimonial-2"
-      ],
-      "settings": {
-        "reveal_on_scroll": true,
-        "auto_play": false,
-        "auto_play_speed": 5,
         "subheading": "",
-        "title": "",
+        "title": "Customer Testimonials",
+        "content": "",
+        "testimonials": [
+          "john-a",
+          "ashley-s",
+          "krista-h",
+          "robert-c-dc-cfm",
+          "susan-huggins",
+          "jeanne-wilson-nd-rcpc"
+        ],
+        "stack_testimonials": false,
         "background": "rgba(0,0,0,0)",
-        "text_color": "#282828"
-      }
-    },
-    "timeline": {
-      "type": "timeline",
-      "blocks": {
-        "item-1": {
-          "type": "item",
-          "settings": {
-            "label": "Sydney",
-            "title": "Sydney",
-            "content": "<p>A decade ago, two designers crossed paths in a shared workspace. United by a passion for thoughtful design and well-crafted products, they set out to challenge the idea that tech accessories had to be purely functional and lacking in inspiration.</p>",
-            "button_text": "",
-            "button_link": ""
-          }
-        },
-        "item-2": {
-          "type": "item",
-          "settings": {
-            "label": "New York",
-            "title": "New York",
-            "content": "<p>They later established a new workspace in New York, designed to be as functional as it is visually refined. The space embodies a clear emphasis on simplicity, mirroring the design philosophy behind their work.</p>",
-            "button_text": "",
-            "button_link": ""
-          }
-        },
-        "item-3": {
-          "type": "item",
-          "settings": {
-            "label": "Tokyo",
-            "title": "Tokyo",
-            "content": "<p>The opening of a new studio in Tokyo had been in the works for some time. Today, the team is settling into a freshly designed space that serves as both a creative workspace and a showroom - located in the heart of a lively, design-forward neighborhood.</p>",
-            "button_text": "",
-            "button_link": ""
-          }
-        },
-        "item-4": {
-          "type": "item",
-          "settings": {
-            "label": "San Francisco",
-            "title": "San Francisco",
-            "content": "<p>Keeping in mind that crafting everyday solutions for an audience have to be also global, settle down in the US was obvious to them. And San Francisco is exactly the right spot.</p>",
-            "button_text": "",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "item-1",
-        "item-2",
-        "item-3",
-        "item-4"
-      ],
-      "settings": {
-        "subheading": "Offices",
-        "title": "Around the world",
-        "text_position": "bottom",
-        "background": "#282828",
-        "text_color": "#ffffff",
-        "item_background": "#f5f5f5",
-        "item_text_color": "#282828"
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
       }
     }
   },
@@ -715,12 +419,6 @@
     "featured_collections_j8i8wz",
     "featured_blogs_Ymc6Lx",
     "newsletter_8mE8aJ",
-    "image-with-text",
-    "shop-the-look",
-    "image-with-text-block",
-    "collection-list",
-    "gallery",
-    "testimonials",
-    "timeline"
+    "featured_testimonials_mkGMXz"
   ]
 }

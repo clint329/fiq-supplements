@@ -13175,3 +13175,28 @@ shopify-payment-terms {
     line-height: 24px;
   }
 }
+
+.testimonial-item {
+  justify-content: space-between;
+  padding: 24px 16px;
+  gap: 24px;
+}
+
+.testimonial-item .heading {
+  margin-block-start: 30px;
+  margin-block-end: 24px;
+}
+
+.testimonial-item blockquote {
+  margin-inline: 0;
+}
+
+@media screen and (min-width: 1000px) {
+  .testimonial-item {
+    padding: 40px;
+  }
+
+  .testimonial-item .heading {
+    margin-block-start: 40px;
+  }
+}
