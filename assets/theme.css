@@ -11399,7 +11399,7 @@ shopify-payment-terms {
     display: flex;
     column-gap: 8px;
     position: absolute;
-    z-index: 5;
+    z-index: 3;
   }
 
   .product-list__arrow {

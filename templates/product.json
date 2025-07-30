@@ -155,8 +155,8 @@
       "type": "product-recommendations",
       "settings": {
         "subheading": "",
-        "title": "You may also like",
-        "recommendations_count": 4,
+        "title": "Related products",
+        "recommendations_count": 18,
         "background": "rgba(0,0,0,0)",
         "text_color": "rgba(0,0,0,0)"
       }
