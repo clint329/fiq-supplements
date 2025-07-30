@@ -139,6 +139,18 @@
         "text_color": "rgba(0,0,0,0)"
       }
     },
+    "faq_xkaGAc": {
+      "type": "faq",
+      "name": "FAQ",
+      "settings": {
+        "product_faq": true,
+        "show_navigation": false,
+        "title": "FAQ's",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
     "product-recommendations": {
       "type": "product-recommendations",
       "settings": {
@@ -170,6 +182,7 @@
     "product-content",
     "ingredients_ePxDxd",
     "text_with_icons_CMHrWV",
+    "faq_xkaGAc",
     "product-recommendations",
     "newsletter_a9BzQE"
   ]

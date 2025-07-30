@@ -8837,7 +8837,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 }
 
 .image-with-text-block__image-wrapper {
-  background: rgb(var(--secondary-background));
+  background: rgb(var(--background));
   overflow: hidden;
 }
 
@@ -13232,4 +13232,32 @@ shopify-payment-terms {
 .ingredient-block .description {
   margin-block-start: 16px;
   margin-block-end: 40px;
+}
+
+/* Product FAQ */
+@media screen and (min-width: 741px) {
+  .has-product-faq {
+    display: flex;
+    gap: 16px;
+  }
+
+  .has-product-faq .section__header {
+    margin: 0;
+    flex-basis: 33.33%;
+    text-align: left;
+  }
+
+  .has-product-faq .section__header .heading {
+    position: sticky;
+    top: calc(24px + var(--header-height, 0px) * var(--enable-sticky-header) + var(--announcement-bar-height, 0px) * var(--enable-sticky-announcement-bar, 0));
+  }
+
+  .has-product-faq .faq {
+    flex-basis: 66.67%;
+  }
+
+  .has-product-faq .faq__wrapper {
+    width: 100%;
+    max-width: 100%;
+  }
 }
