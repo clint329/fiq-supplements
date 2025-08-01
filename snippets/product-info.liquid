@@ -15,12 +15,63 @@
     {%- endif -%}
 
     {% unless featured %}
-      <h1 class="product-meta__title heading h3">{{ product.title }}</h1>
+      <h1 class="product-meta__title heading h2">{{ product.title }}</h1>
     {% else %}
       <h2 class="product-meta__title heading h3">
         <a href="{{ product.url }}">{{ product.title }}</a>
       </h2>
     {% endunless %}
+
+    {%- if product.metafields.custom.size != blank -%}
+      <div class="product-meta__size">{{ product.metafields.custom.size }}</div>
+    {%- endif -%}
+
+    {%- capture product_meta_reference -%}
+      {%- if section.settings.show_product_rating -%}
+        <span class="product-meta__reviews-badge hidden-lap-and-up">{%- render 'product-rating', product: product -%}</span>
+        <span class="product-meta__reviews-badge hidden-pocket">{%- render 'product-rating', product: product -%}</span>
+      {%- endif -%}
+
+      {%- if section.settings.show_sku and product.selected_or_first_available_variant.sku != blank -%}
+        <span class="product-meta__sku text--subdued text--xxsmall">
+          {{- 'product.general.sku' | t }}
+          <span class="product-meta__sku-number">{{ product.selected_or_first_available_variant.sku }}</span>
+        </span>
+      {%- endif -%}
+    {%- endcapture -%}
+    
+    {%- if product_meta_reference != blank -%}
+      <div class="product-meta__reference">
+        {{- product_meta_reference -}}
+      </div>
+    {%- endif -%}
+
+    {%- if product.selected_or_first_available_variant != nil and section.settings.show_badges -%}
+      <div class="product-meta__label-list label-list">
+        {%- if product.metafields.custom.badges != blank -%}
+          {%- for custom_badge in product.metafields.custom.badges.value -%}
+            <span class="label {% if forloop.index == 1 %}label--custom{% else %}label--custom2{% endif %}">{{ custom_badge }}</span>
+          {%- endfor -%}
+        {%- else -%}
+          {%- for tag in product.tags -%}
+            {%- if tag contains '__label' -%}
+              <span class="label label--custom{% if tag contains '__label2' %}2{% endif %}">{{ tag | split: ':' | last }}</span>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+        {%- unless product.selected_or_first_available_variant.available -%}
+          <span class="label label--subdued">{{ 'collection.product.sold_out' | t }}</span>
+        {%- elsif product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price -%}
+          {%- if settings.discount_mode == 'percentage' -%}
+            {%- assign savings = product.selected_or_first_available_variant.compare_at_price | minus: product.selected_or_first_available_variant.price | times: 100.0 | divided_by: product.selected_or_first_available_variant.compare_at_price | round | append: '%' -%}
+          {%- else -%}
+            {%- capture savings -%}{{ product.selected_or_first_available_variant.compare_at_price | minus: product.selected_or_first_available_variant.price | money }}{%- endcapture -%}
+          {%- endif -%}
+
+          <span class="label label--highlight">{{ 'collection.product.discount_html' | t: savings: savings }}</span>
+        {%- endunless -%}
+      </div>
+    {%- endif -%}
 
     <div class="product-meta__price-list-container">
       {%- if product.selected_or_first_available_variant != nil -%}
@@ -73,31 +124,8 @@
         </div>
       {%- endif -%}
 
-      {%- if product.selected_or_first_available_variant != nil and section.settings.show_badges -%}
-        <div class="product-meta__label-list label-list">
-          {%- if product.metafields.custom.badges != blank -%}
-            {%- for custom_badge in product.metafields.custom.badges.value -%}
-              <span class="label {% if forloop.index == 1 %}label--custom{% else %}label--custom2{% endif %}">{{ custom_badge }}</span>
-            {%- endfor -%}
-          {%- else -%}
-            {%- for tag in product.tags -%}
-              {%- if tag contains '__label' -%}
-                <span class="label label--custom{% if tag contains '__label2' %}2{% endif %}">{{ tag | split: ':' | last }}</span>
-              {%- endif -%}
-            {%- endfor -%}
-          {%- endif -%}
-          {%- unless product.selected_or_first_available_variant.available -%}
-            <span class="label label--subdued">{{ 'collection.product.sold_out' | t }}</span>
-          {%- elsif product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price -%}
-            {%- if settings.discount_mode == 'percentage' -%}
-              {%- assign savings = product.selected_or_first_available_variant.compare_at_price | minus: product.selected_or_first_available_variant.price | times: 100.0 | divided_by: product.selected_or_first_available_variant.compare_at_price | round | append: '%' -%}
-            {%- else -%}
-              {%- capture savings -%}{{ product.selected_or_first_available_variant.compare_at_price | minus: product.selected_or_first_available_variant.price | money }}{%- endcapture -%}
-            {%- endif -%}
-
-            <span class="label label--highlight">{{ 'collection.product.discount_html' | t: savings: savings }}</span>
-          {%- endunless -%}
-        </div>
+      {%- if product.metafields.custom.per_item_price != blank -%}
+        <div class="product-meta__price-per-item text--xsmall">{{ product.metafields.custom.per_item_price }}</div>
       {%- endif -%}
     </div>
 
@@ -123,26 +151,6 @@
         {{- form | payment_terms -}}
       {%- endform -%}
     </product-payment-terms>
-
-    {%- capture product_meta_reference -%}
-      {%- if section.settings.show_product_rating -%}
-        <span class="product-meta__reviews-badge hidden-lap-and-up">{%- render 'product-rating', product: product -%}</span>
-        <span class="product-meta__reviews-badge hidden-pocket">{%- render 'product-rating', product: product -%}</span>
-      {%- endif -%}
-
-      {%- if section.settings.show_sku and product.selected_or_first_available_variant.sku != blank -%}
-        <span class="product-meta__sku text--subdued text--xxsmall">
-          {{- 'product.general.sku' | t }}
-          <span class="product-meta__sku-number">{{ product.selected_or_first_available_variant.sku }}</span>
-        </span>
-      {%- endif -%}
-    {%- endcapture -%}
-    
-    {%- if product_meta_reference != blank -%}
-      <div class="product-meta__reference">
-        {{- product_meta_reference -}}
-      </div>
-    {%- endif -%}
   </product-meta>
 
   {%- render 'product-form', product: product, product_form_id: product_form_id, update_url: update_url -%}

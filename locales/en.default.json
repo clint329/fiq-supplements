@@ -165,7 +165,7 @@
     },
     "product": {
       "sold_out": "Sold out",
-      "discount_html": "Save {{ savings }}",
+      "discount_html": "{{ savings }} Off",
       "from_price_html": "From {{ price_min }}",
       "add_to_cart": "Add to Cart",
       "add_to_cart_short": "Add to Cart",

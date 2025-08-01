@@ -10273,6 +10273,18 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   .product__info {
     --product-info-width: calc(var(--grid-column-width) * 8 + var(--grid-gap) * 7);
   }
+
+  .main-product .product {
+    margin-inline: 0;
+  }
+
+  .main-product .product__media {
+    --product-media-width: calc(var(--grid-column-width) * 10 + var(--grid-gap) * 10);
+  }
+
+  .main-product .product__info {
+    --product-info-width: calc(var(--grid-column-width) * 9 + var(--grid-gap) * 8);
+  }
 }
 
 @media screen and (min-width: 1400px) {
@@ -10290,6 +10302,14 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
   .product--thumbnails-bottom .product__info {
     --product-info-width: calc(var(--grid-column-width) * 8 + var(--grid-gap) * 7);
+  }
+
+  .main-product .product--thumbnails-bottom .product__media {
+    --product-media-width: calc(var(--grid-column-width) * 10 + var(--grid-gap) * 10);
+  }
+
+  .main-product .product--thumbnails-bottom .product__info {
+    --product-info-width: calc(var(--grid-column-width) * 9 + var(--grid-gap) * 8);
   }
 }
 
@@ -13004,6 +13024,7 @@ shopify-payment-terms {
   right: 48px;
 }
 
+.main-product .product-meta__vendor,
 .product--featured .product-meta__vendor {
   color: rgb(var(--product-on-sale-accent));
 }
@@ -13271,4 +13292,38 @@ shopify-payment-terms {
     width: 100%;
     max-width: 100%;
   }
+}
+
+/* Main Product */
+.main-product .product-meta__title {
+  margin-block-start: 12px;
+  margin-block-end: 8px;
+}
+
+.main-product .product-meta__size {
+  margin-block-start: 8px;
+  margin-block-end: 10px;
+}
+
+.main-product .product-meta {
+  border-bottom: none;
+  position: relative;
+}
+
+.main-product .product-meta__price-list-container {
+  padding-block-start: 24px;
+  margin-block-start: 24px;
+  border-top: solid 1px rgb(var(--border-color));
+  justify-content: space-between;
+}
+
+.main-product .product-meta__label-list:not(:empty) {
+  position: absolute;
+  top: -8px;
+  right: 0;
+  margin-inline-start: 0;
+}
+
+.main-product .product-form__add-button .icon {
+  margin-inline-end: 8px;
 }
