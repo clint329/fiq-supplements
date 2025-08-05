@@ -130,14 +130,15 @@
                   <product-meta data-block-type="meta" data-block-id="{{ section.id }}" price-class="price--large" class="product-meta">
                     {%- if section.settings.show_vendor -%}
                       <h2 class="product-meta__vendor heading heading--small">
-                        {%- assign vendor_handle = product.vendor | handle -%}
+                        {% comment %} {%- assign vendor_handle = product.vendor | handle -%}
                         {%- assign vendor_collection = collections[vendor_handle] -%}
 
                         {%- if vendor_collection != blank -%}
                           <a href="{{ vendor_collection.url }}">{{ product.vendor }}</a>
                         {%- else -%}
                           <a href="{{ product.vendor | url_for_vendor }}">{{ product.vendor }}</a>
-                        {%- endif -%}
+                        {%- endif -%} {% endcomment %}
+                        Product of the Month
                       </h2>
                     {%- endif -%}
 

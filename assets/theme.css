@@ -13322,8 +13322,332 @@ shopify-payment-terms {
   top: -8px;
   right: 0;
   margin-inline-start: 0;
+  font-weight: 500;
 }
 
 .main-product .product-form__add-button .icon {
   margin-inline-end: 8px;
 }
+
+/* Profile Section */
+.profile {
+  display: flex;
+  width: 100%;
+}
+
+.profile .info {
+  width: 50%;
+  max-width: 100%;
+}
+
+.profile .info .data {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.profile .info .data .profile_img img {
+  width: 100%;
+  max-width: 140px;
+  border-radius: 50%;
+}
+
+.profile .info .data .further .name {
+  margin-bottom: 8px;
+  margin-top: 6px !important;
+  color: rgb(var(--heading-color));
+}
+
+.profile .info .data .further .title {
+  font-weight: 500;
+  color: rgb(var(--heading-color));
+  letter-spacing: 0;
+}
+
+.profile .podcast_links {
+  padding-top: 50px;
+}
+
+.profile .podcast_links p {
+  font-weight: 500;
+  color: #797F88;
+}
+
+.profile .podcast_links ul {
+  display: flex;
+  list-style-type: none;
+  justify-content: start;
+  align-items: center;
+  gap: 20px;
+  padding-left: 0px;
+  padding-top: 0px;
+}
+
+.profile .podcast_links ul li a {
+  padding: 10px;
+}
+
+.profile .podcast_links ul li a:nth-child(1) {
+  padding-left: 0;
+}
+
+.profile .discription {
+  width: 50%;
+  max-width: 100%;
+}
+
+.profile .discription p {
+  padding-top: 0;
+  color: rgb(var(--text-color));
+}
+
+.profile .discription p:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+@media screen and (max-width: 740px) {
+  .profile {
+    flex-direction: column;
+    justify-content: start;
+    gap: 25px;
+  }
+
+  .profile .info {
+    width: 100%;
+  }
+
+  .profile .discription {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .profile .info .data {
+    flex-direction: column;
+    align-items: start;
+    margin-top: 30px;
+    gap: 0;
+  }
+
+  .profile .podcast_links {
+    padding-top: 9px;
+  }
+
+  .profile .discription p {
+    padding-top: 12px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .profile .podcast_links {
+    padding-top: 30px;
+  }
+
+  .profile {
+    gap: 30px;
+  }
+}
+
+/* Comparison Section */
+@keyframes move {
+  0% {
+    transform: translateX(-8px);
+  }
+
+  100% {
+    transform: translateX(0px);
+  }
+}
+
+.cod_liver_compare {
+  position: relative;
+}
+
+.code_liver-heading .heading {
+  margin-block-end: 0;
+}
+
+.code_liver-heading .right_arrow svg {
+  animation: move 1s linear infinite;
+}
+
+.compare_table {
+  overflow-x: auto;
+}
+
+.compare_table table {
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  border: 2px solid rgb(var(--secondary-background));
+  border-collapse: collapse;
+  margin-block: 24px;
+}
+
+.compare_table .row_check {
+  text-align: left;
+  width: 20.6%;
+  padding-inline: 32px;
+  font-weight: 500;
+}
+
+.compare_table table thead th,
+.compare_table table tbody td,
+.compare_table table tbody th {
+  border: unset;
+}
+
+.compare_table table th,
+.compare_table table td {
+  padding: 10px;
+}
+
+.compare_table table thead th {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 32px 0;
+  line-height: 20px;
+}
+
+.compare_table table tr:nth-child(4n) {
+  background-color: rgb(var(--secondary-background));
+}
+
+.compare_table table tbody tr th {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.compare_table table tbody tr td {
+  padding: 12.5px 10px;
+  color: rgba(var(--text-color), .7);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.compare_table table tbody tr td.col-border-td {
+  border-right: 1px solid rgb(var(--primary-button-background));
+  border-left: 1px solid rgb(var(--primary-button-background));
+}
+
+.compare_table table tbody tr td span.check {
+  color: rgb(var(--product-on-sale-accent));
+}
+
+.compare_table table tbody tr td span.percent {
+  color: rgb(var(--product-custom-label-background));
+}
+
+.compare_table table tbody tr td .plus {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgb(var(--product-custom-label-2-text-color));
+  margin-left: 6px;
+}
+
+.compare_table table thead .col_border-th {
+  border: 1px solid rgb(var(--primary-button-background));
+  border-bottom: none;
+  position: relative;
+  padding: 18px 0;
+}
+
+.compare_table table thead .col_border-th:before {
+  content: "";
+  width: 100%;
+  background: rgb(var(--primary-button-background));
+  height: 1px;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+@media screen and (max-width: 1199px) {
+  .compare_table table th,
+  .compare_table table td {
+    min-width: 100px;
+    max-width: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .compare_table table thead .col_border-th {
+    border: none;
+  }
+
+  .compare_table table tbody tr td.col-border-td {
+    border: none;
+  }
+
+  th.row_check.hidden-desk {
+    display: table-cell;
+    text-align: left;
+    color: rgb(var(--text-color));
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+    width: 20%;
+    background-color: rgb(var(--secondary-background));
+    padding-block: 24px;
+  }
+
+  .col_border-th:before {
+    display: none;
+  }
+
+  .col-border_end:before {
+    display: none;
+  }
+
+  .compare_table table tbody tr:nth-child(even) {
+    background-color: transparent;
+  }
+
+  html .compare_table table tbody tr td {
+    border: 1px solid #E4EEFF !important;
+  }
+
+  th.row_check.hidden-desk span {
+    position: absolute;
+    width: calc(100% - 40px);
+    text-align: center;
+    margin: -10px;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+}
+
+@media screen and (max-width: 999px) {
+  .code_liver-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .compare_table table {
+    border-bottom: unset;
+    max-width: 100vh;
+  }
+
+  .compare_table table tbody tr td {
+    min-width: 190px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .compare_table table tbody tr:last-child .col-border-td {
+    position: relative;
+  }
+
+  .compare_table table tbody tr:last-child .col-border-td::after {
+    content: "";
+    width: 100%;
+    background: rgb(var(--primary-button-background));
+    height: 1px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  }
+}
+/* End Comparison Section */
