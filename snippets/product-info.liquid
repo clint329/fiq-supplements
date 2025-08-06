@@ -155,6 +155,113 @@
 
   {%- render 'product-form', product: product, product_form_id: product_form_id, update_url: update_url -%}
 
+  <div class="product__block product__deal">
+    <div class="product__deal-item text--xsmall">
+      {%- render 'icon' with section.settings.discount_icon, width: 20, height: 20 -%}
+      {%- if section.settings.discount_link != blank -%}
+        <span><a href="{{ section.settings.discount_link }}" class="link">{{ section.settings.discount_link_text | escape }}</a> {{ section.settings.discount_text | escape }}</span>
+      {%- else -%}
+        <span>{{ section.settings.discount_text | escape }}</span>
+      {%- endif -%}
+    </div>
+    <div class="product__deal-item text--xsmall">
+      {%- render 'icon' with section.settings.shipping_icon, width: 20, height: 20 -%}
+      {%- if section.settings.shipping_link != blank -%}
+        <span><a href="{{ section.settings.shipping_link }}" class="link">{{ section.settings.shipping_link_text | escape }}</a> {{ section.settings.shipping_text | escape }}</span>
+      {%- else -%}
+        <span>{{ section.settings.shipping_text | escape }}</span>
+      {%- endif -%}
+    </div>
+  </div>
+
+  <div class="product__block">
+    {%- if product.metafields.custom.headline != blank -%}
+      <p class="product-meta__headline">{{ product.metafields.custom.headline }}</p>
+    {%- endif -%}
+
+    {%- if product.metafields.custom.introduction != blank -%}
+      <div class="product-meta__introduction">{{ product.metafields.custom.introduction }}</div>
+    {%- endif -%}
+  </div>
+
+  <div class="product-info__wrapper">
+    <div class="product-description product-info__item">
+      <button is="toggle-button" class="collapsible-toggle text--strong" aria-controls="{{ section.id }}-details" aria-expanded="false">
+        Details
+        <span class="animated-plus"></span>
+      </button>
+
+      <collapsible-content id="{{ section.id }}-details" class="collapsible anchor">
+        <div class="collapsible__content" itemprop="text">
+          {{ product.description }}
+        </div>
+      </collapsible-content>
+    </div>
+
+    {%- if product.metafields.custom.suggested_use != blank -%}
+      <div class="product-suggested_use product-info__item">
+        <button is="toggle-button" class="collapsible-toggle text--strong" aria-controls="{{ section.id }}-suggested_use" aria-expanded="false">
+          Suggested Use
+          <span class="animated-plus"></span>
+        </button>
+
+        <collapsible-content id="{{ section.id }}-suggested_use" class="collapsible anchor">
+          <div class="collapsible__content" itemprop="text">
+            {{ product.metafields.custom.suggested_use }}
+          </div>
+        </collapsible-content>
+      </div>
+    {%- endif -%}
+
+    {%- if product.metafields.custom.supplement_facts != blank -%}
+      <div class="product-supplement_facts product-info__item">
+        <button is="toggle-button" class="collapsible-toggle text--strong" aria-controls="{{ section.id }}-supplement_facts" aria-expanded="false">
+          Supplement Facts
+          <span class="animated-plus"></span>
+        </button>
+
+        <collapsible-content id="{{ section.id }}-supplement_facts" class="collapsible anchor">
+          <div class="collapsible__content" itemprop="text">
+            {%- if product.metafields.custom.serving_size != blank -%}
+              <div class="g-info">Serving Size: <span>{{ product.metafields.custom.serving_size }}</span></div>
+            {%- endif -%}
+
+            {%- if product.metafields.custom.size != blank -%}
+              <div class="g-info">Servings per Container: <span>{{ product.metafields.custom.size }}</span></div>
+            {%- endif -%}
+
+            <table class="table table--tight table--bordered text--xsmall">
+              <thead>
+                <tr>
+                  <th>Amount per Serving</th>
+                  <th>% Daily</th>
+                  <th>Value</th>
+                </tr>
+              </thead>
+              <tbody>
+                {%- for supplement_fact in product.metafields.custom.supplement_facts.value -%}
+                  <tr>
+                    <td>{{ supplement_fact.title }}</td>
+                    <td>{{ supplement_fact.qty }}</td>
+                    <td>{{ supplement_fact.value }}</td>
+                  </tr>
+                {%- endfor -%}
+              </tbody>
+            </table>
+
+            {%- if product.metafields.custom.below_table_text != blank -%}
+              <div class="below-table-content">{{ product.metafields.custom.below_table_text }}</div>
+            {%- endif -%}
+
+            {%- if product.metafields.custom.other_ingredients != blank -%}
+              <div class="g-info">Other Ingredients: <span>{{ product.metafields.custom.other_ingredients }}</span></div>
+            {%- endif -%}
+          </div>
+        </collapsible-content>
+      </div>
+    {%- endif -%}
+  </div>
+
   {%- assign help_page = section.settings.help_page -%}
 
   {%- if section.settings.show_share_buttons or help_page != blank -%}

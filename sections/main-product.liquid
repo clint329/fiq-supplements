@@ -472,6 +472,382 @@ quite differently, as it is in a drawer on tablet/desktop, and a popover on mobi
     },
     {
       "type": "header",
+      "content": "Deals"
+    },
+    {
+      "type": "select",
+      "id": "discount_icon",
+      "label": "Discount Icon",
+      "options": [
+        {
+          "value": "picto-coupon",
+          "label": "Coupon",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-gift",
+          "label": "Gift",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-taxes",
+          "label": "Taxes",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-warranty",
+          "label": "Warranty",
+          "group": "Shop"
+        },
+        {
+          "value": "close-circle",
+          "label": "Discount",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-percent",
+          "label": "Percent",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-like",
+          "label": "Like",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-store",
+          "label": "Store",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-store-pickup",
+          "label": "Store pickup",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-love",
+          "label": "Love",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-donation",
+          "label": "Donation",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-box",
+          "label": "Box",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-address",
+          "label": "Address",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-address-pin",
+          "label": "Address pin",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-fast-delivery",
+          "label": "Fast delivery",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-delivery-truck",
+          "label": "Delivery truck",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-return-box",
+          "label": "Returns",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-worldwide",
+          "label": "World",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-plane",
+          "label": "Plane",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-credit-card",
+          "label": "Credit card",
+          "group": "Payment & Security"
+        },
+        {
+          "value": "picto-lock",
+          "label": "Lock",
+          "group": "Payment & Security"
+        },
+        {
+          "value": "picto-shield",
+          "label": "Shield",
+          "group": "Payment & Security"
+        },
+        {
+          "value": "picto-secure-payment",
+          "label": "Secure payment",
+          "group": "Payment & Security"
+        },
+        {
+          "value": "picto-mobile",
+          "label": "Mobile",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-phone",
+          "label": "Phone",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-chat",
+          "label": "Chat",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-send",
+          "label": "Send",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-email",
+          "label": "Email",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-customer-support",
+          "label": "Customer support",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-operator",
+          "label": "Support operator",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-virus",
+          "label": "Virus",
+          "group": "Health"
+        },
+        {
+          "value": "picto-mask",
+          "label": "Mask",
+          "group": "Health"
+        }
+      ],
+      "default": "picto-percent"
+    },
+    {
+      "type": "text",
+      "id": "discount_text",
+      "label": "Discount Text",
+      "default": "to get 10% OFF!"
+    },
+    {
+      "type": "text",
+      "id": "discount_link_text",
+      "label": "Discount link text",
+      "default": "Click here",
+      "info": "Add details below to show this text."
+    },
+    {
+      "type": "url",
+      "id": "discount_link",
+      "label": "Discount link"
+    },
+    {
+      "type": "select",
+      "id": "shipping_icon",
+      "label": "Shipping Icon",
+      "options": [
+        {
+          "value": "picto-coupon",
+          "label": "Coupon",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-gift",
+          "label": "Gift",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-taxes",
+          "label": "Taxes",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-warranty",
+          "label": "Warranty",
+          "group": "Shop"
+        },
+        {
+          "value": "close-circle",
+          "label": "Discount",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-percent",
+          "label": "Percent",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-like",
+          "label": "Like",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-store",
+          "label": "Store",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-store-pickup",
+          "label": "Store pickup",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-love",
+          "label": "Love",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-donation",
+          "label": "Donation",
+          "group": "Shop"
+        },
+        {
+          "value": "picto-box",
+          "label": "Box",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-address",
+          "label": "Address",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-address-pin",
+          "label": "Address pin",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-fast-delivery",
+          "label": "Fast delivery",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-delivery-truck",
+          "label": "Delivery truck",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-return-box",
+          "label": "Returns",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-worldwide",
+          "label": "World",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-plane",
+          "label": "Plane",
+          "group": "Shipping"
+        },
+        {
+          "value": "picto-credit-card",
+          "label": "Credit card",
+          "group": "Payment & Security"
+        },
+        {
+          "value": "picto-lock",
+          "label": "Lock",
+          "group": "Payment & Security"
+        },
+        {
+          "value": "picto-shield",
+          "label": "Shield",
+          "group": "Payment & Security"
+        },
+        {
+          "value": "picto-secure-payment",
+          "label": "Secure payment",
+          "group": "Payment & Security"
+        },
+        {
+          "value": "picto-mobile",
+          "label": "Mobile",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-phone",
+          "label": "Phone",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-chat",
+          "label": "Chat",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-send",
+          "label": "Send",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-email",
+          "label": "Email",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-customer-support",
+          "label": "Customer support",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-operator",
+          "label": "Support operator",
+          "group": "Communication"
+        },
+        {
+          "value": "picto-virus",
+          "label": "Virus",
+          "group": "Health"
+        },
+        {
+          "value": "picto-mask",
+          "label": "Mask",
+          "group": "Health"
+        }
+      ],
+      "default": "picto-fast-delivery"
+    },
+    {
+      "type": "text",
+      "id": "shipping_text",
+      "label": "Shipping Text",
+      "default": "FREE US Shipping (orders over $75)"
+    },
+    {
+      "type": "text",
+      "id": "shipping_link_text",
+      "label": "Shipping link text",
+      "default": "Click here",
+      "info": "Add details below to show this text."
+    },
+    {
+      "type": "url",
+      "id": "shipping_link",
+      "label": "Shipping link"
+    },
+    {
+      "type": "header",
       "content": "Media"
     },
     {
