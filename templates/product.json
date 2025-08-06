@@ -12,6 +12,15 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "stamped_reviews_star_rating_badge_RbmAAa": {
+          "type": "shopify://apps/stamped-reviews/blocks/star-rating-badge/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "use_metafields": true,
+            "sku_tagtype": "sku",
+            "is_featured_product": false,
+            "featured_product_handle": ""
+          }
+        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
@@ -39,6 +48,7 @@
         }
       },
       "block_order": [
+        "stamped_reviews_star_rating_badge_RbmAAa",
         "variant_picker",
         "quantity_selector",
         "buy_buttons"
@@ -160,6 +170,18 @@
         "button_text_color": "rgba(0,0,0,0)"
       }
     },
+    "faq_xkaGAc": {
+      "type": "faq",
+      "name": "FAQ",
+      "settings": {
+        "product_faq": true,
+        "show_navigation": false,
+        "title": "FAQ's",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
     "profile_RFVBYD": {
       "type": "profile",
       "name": "Profile",
@@ -173,16 +195,28 @@
         "button_text_color": "rgba(0,0,0,0)"
       }
     },
-    "faq_xkaGAc": {
-      "type": "faq",
-      "name": "FAQ",
+    "17544718365c3924e0": {
+      "type": "apps",
+      "blocks": {
+        "stamped_reviews_main_widget_qp7MwX": {
+          "type": "shopify://apps/stamped-reviews/blocks/main-widget/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "animation": true,
+            "tags_exclude": "",
+            "tags_include": "",
+            "search": "",
+            "linkify": true,
+            "use_metafields": true,
+            "sku_tagtype": "sku"
+          }
+        }
+      },
+      "block_order": [
+        "stamped_reviews_main_widget_qp7MwX"
+      ],
       "settings": {
-        "product_faq": true,
-        "show_navigation": false,
-        "title": "FAQ's",
-        "content": "",
-        "background": "rgba(0,0,0,0)",
-        "text_color": "rgba(0,0,0,0)"
+        "include_horizontal_margins": true,
+        "include_vertical_margins": true
       }
     },
     "product-recommendations": {
@@ -217,8 +251,9 @@
     "ingredients_ePxDxd",
     "text_with_icons_CMHrWV",
     "compare_PDCYmx",
-    "profile_RFVBYD",
     "faq_xkaGAc",
+    "profile_RFVBYD",
+    "17544718365c3924e0",
     "product-recommendations",
     "newsletter_a9BzQE"
   ]
