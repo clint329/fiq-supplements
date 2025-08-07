@@ -13749,3 +13749,215 @@ shopify-payment-terms {
   }
 }
 /* End Comparison Section */
+
+/* Stamped Review */
+.fa-star,
+.fa-star-half-o,
+.fa-star-o,
+.stamped-fa-star,
+.stamped-fa-star-half-o,
+.stamped-fa-star-o {
+  color: rgb(var(--product-star-rating)) !important;
+}
+
+span.stamped-summary-actions-newreview {
+  padding: 12px 40px;
+  color: rgb(var(--root-primary-button-background));
+  border-color: rgb(var(--root-primary-button-background));
+  border-radius: 100px;
+}
+
+.new-review-form>* {
+  z-index: 4;
+  position: relative;
+}
+
+.new-review-form:after {
+  content: '';
+  width: 730px;
+  height: 100%;
+  position: absolute;
+  background: #ffffff !important;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.new-review-form {
+  z-index: 44444;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 730px;
+  background: #ffffff;
+  padding: 40px !important;
+  overflow: unset !important;
+}
+
+.new-review-form:before {
+  content: '';
+  width: 100vw;
+  height: 100vh;
+  background: #00000090;
+  left: 50%;
+  top: 50%;
+  display: block;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+
+.stamped-form-title {
+  display: flex !important;
+  justify-content: space-between;
+  font-size: 32px;
+  line-height: var(--heading-h4-line-height);
+  font-weight: 700;
+  color: rgb(var(--text-color));
+  margin-bottom: 32px;
+}
+
+.stamped-form-contact-email,
+.stamped-form-contact-location,
+.stamped-form-contact-name {
+  padding-right: 0px;
+}
+
+.compare_table table tbody tr:last-child {
+  position: relative;
+}
+
+.stamped-form-input-text {
+  border-radius: 0;
+  background-color: rgb(var(--secondary-background));
+}
+
+.stamped-form-input-email {
+  border-radius: 0;
+}
+
+.stamped-form-contact-name {
+  width: 50%;
+  max-width: 100%;
+}
+
+.stamped-form-contact-email {
+  width: 50%;
+  max-width: 100%;
+  padding-left: 24px;
+}
+
+fieldset.stamped-form-contact {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0px;
+  max-width: 100%;
+}
+
+a.close-custom {
+  color: #00000096;
+  padding: 0px 10px;
+  cursor: pointer;
+}
+
+.stamped-form-review-rating {
+  margin: 12px 0;
+}
+
+.stamped-form-label {
+  margin-bottom: 4px;
+  display: inline-block;
+}
+
+.stamped-form-label {
+  font-size: 16px;
+  line-height: 24px;
+  color: rgb(var(--text-color));
+}
+
+fieldset.stamped-form-actions {
+  text-align: start;
+}
+
+#stamped-button-submit,
+input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primary {
+  padding: 16px 69px;
+  background: rgb(var(--root-primary-button-background));
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  margin-block-start: 12px;
+  margin-inline: 0;
+}
+
+.stamped-form-label+.stamped-form-input,
+.stamped-form-review-body .stamped-form-input-textarea {
+  border-radius: 0;
+  background-color: #EEEEF0;
+  border-color: rgb(var(--border-color));
+  padding: 9px 10px;
+}
+
+.stamped-form-review-body .stamped-form-input:not(.stamped-form-input-textarea) {
+  padding: 0;
+  margin-block-end: 0;
+  background-color: #ffffff;
+}
+
+.stamped-form-input-text {
+  border-radius: 0;
+  background-color: #EEEEF0;
+  padding: 0;
+}
+
+.stamped-form-label+.stamped-form-input .stamped-form-input-textarea {
+  max-height: 240px;
+}
+
+.stamped-form-label+.stamped-form-input:focus,
+.stamped-form-label+.stamped-form-input .stamped-form-input-textarea:focus {
+  border: 1px solid rgb(var(--text-color));
+}
+
+.stamped-form-label+.stamped-form-input::placeholder {
+  color: rgb(var(--text-color));
+}
+
+@media screen and (max-width: 740px) {
+  .new-review-form {
+    padding: 15px !important;
+    width: 360px;
+    max-width: 100%;
+  }
+
+  .new-review-form:after {
+    width: 360px;
+    max-width: 100%;
+  }
+
+  fieldset.stamped-form-contact {
+    flex-direction: column;
+  }
+
+  .stamped-form-contact-email,
+  .stamped-form-contact-location,
+  .stamped-form-contact-name {
+    float: left;
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    min-height: 1px;
+    padding-inline: 0px;
+  }
+
+  #stamped-button-submit,
+  input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primary {
+    width: 100%;
+  }
+
+  .stamped-form-label+.stamped-form-input .stamped-form-input-textarea {
+    max-height: 180px;
+  }
+}

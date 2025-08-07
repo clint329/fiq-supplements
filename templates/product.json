@@ -12,15 +12,6 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "stamped_reviews_star_rating_badge_RbmAAa": {
-          "type": "shopify://apps/stamped-reviews/blocks/star-rating-badge/a103faaf-2125-4b0e-89fa-de5149736723",
-          "settings": {
-            "use_metafields": true,
-            "sku_tagtype": "sku",
-            "is_featured_product": false,
-            "featured_product_handle": ""
-          }
-        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
@@ -48,7 +39,6 @@
         }
       },
       "block_order": [
-        "stamped_reviews_star_rating_badge_RbmAAa",
         "variant_picker",
         "quantity_selector",
         "buy_buttons"
@@ -149,7 +139,8 @@
       "custom_css": [
         ".heading {font-size: 16px; line-height: 1.5; text-transform: none; letter-spacing: 0;}",
         ".text-with-icons__item {display: flex; gap: 24px; align-items: center; justify-content: center;}",
-        ".text-with-icons__icon-wrapper {margin-block-end: 0;}"
+        ".text-with-icons__icon-wrapper {margin-block-end: 0;}",
+        ".text-with-icons__custom-icon {padding: 9px; background-color: #fff; border-radius: 50%; width: 40px;}"
       ],
       "name": "Text with icons",
       "settings": {
@@ -172,6 +163,9 @@
     },
     "faq_xkaGAc": {
       "type": "faq",
+      "custom_css": [
+        "@media screen and (min-width: 741px) {.faq__item .collapsible-toggle, .faq__item .collapsible__content {padding-inline: 0; }}"
+      ],
       "name": "FAQ",
       "settings": {
         "product_faq": true,
@@ -209,10 +203,32 @@
             "use_metafields": true,
             "sku_tagtype": "sku"
           }
+        },
+        "stamped_reviews_carousel_WnPrDQ": {
+          "type": "shopify://apps/stamped-reviews/blocks/carousel/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "title": "Real Reviews from Real Customers",
+            "auto_play": false,
+            "take": 30,
+            "color_title": "",
+            "color_star": "",
+            "color_text": "",
+            "color_link": "",
+            "review_ids": "",
+            "product_ids": "",
+            "category": "",
+            "product_brand": "",
+            "tags": "",
+            "min_rating": "none",
+            "fill_empty": false,
+            "random": false,
+            "with_photos": false
+          }
         }
       },
       "block_order": [
-        "stamped_reviews_main_widget_qp7MwX"
+        "stamped_reviews_main_widget_qp7MwX",
+        "stamped_reviews_carousel_WnPrDQ"
       ],
       "settings": {
         "include_horizontal_margins": true,

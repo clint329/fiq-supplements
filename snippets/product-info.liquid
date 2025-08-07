@@ -28,8 +28,8 @@
 
     {%- capture product_meta_reference -%}
       {%- if section.settings.show_product_rating -%}
-        <span class="product-meta__reviews-badge hidden-lap-and-up">{%- render 'product-rating', product: product -%}</span>
-        <span class="product-meta__reviews-badge hidden-pocket">{%- render 'product-rating', product: product -%}</span>
+        <span class="product-meta__reviews-badge hidden-lap-and-up">{%- render 'product-stamped-badge', product: product -%}</span>
+        <span class="product-meta__reviews-badge hidden-pocket">{%- render 'product-stamped-badge', product: product -%}</span>
       {%- endif -%}
 
       {%- if section.settings.show_sku and product.selected_or_first_available_variant.sku != blank -%}
