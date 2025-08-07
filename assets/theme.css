@@ -499,7 +499,7 @@ p a:not(.button), .rte a:not(.button), .link {
 
 .link--animated:after {
   content: "";
-  transform-origin: var(--transform-origin-end);
+  transform-origin: var(--transform-origin-center);
   background: currentColor;
   width: 100%;
   height: 1px;
@@ -520,7 +520,7 @@ p a:not(.button), .rte a:not(.button), .link {
 
 @media screen and (pointer: fine) {
   .link--animated[aria-expanded="true"]:after, .link--animated:hover:after {
-    transform-origin: var(--transform-origin-start);
+    transform-origin: var(--transform-origin-center);
     transform: scaleX(1);
   }
 
@@ -1600,6 +1600,10 @@ p a:not(.button), .rte a:not(.button), .link {
   font-size: calc(var(--base-font-size) - 2px);
   font-weight: 400;
   text-transform: none;
+}
+
+.linklist__item a:hover {
+  color: rgb(var(--root-primary-button-background));
 }
 
 @media screen and (min-width: 1000px) {
@@ -5646,7 +5650,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 }
 
 .account__order-table-item:hover .link--animated:after {
-  transform-origin: var(--transform-origin-start);
+  transform-origin: var(--transform-origin-center);
   transform: scale(1);
 }
 
@@ -5796,10 +5800,28 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .announcement-bar.hidden-phone .announcement-bar__list {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   gap: 10px;
   width: 100%;
+}
+
+@media screen and (min-width: 1000px) {
+  .announcement-bar.hidden-phone .announcement-bar__list {
+    column-gap: 24px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .announcement-bar.hidden-phone .announcement-bar__list {
+    column-gap: 50px;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .announcement-bar.hidden-phone .announcement-bar__list {
+    column-gap: 150px;
+  }
 }
 
 .announcement-bar__item {
@@ -8139,6 +8161,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   display: block;
 }
 
+.header__linklist-link:hover {
+  color: rgb(var(--root-primary-button-background));
+}
+
 .header__linklist-link svg {
   transform: rotate(90deg);
 }
@@ -8195,6 +8221,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   align-items: center;
   padding: 3px 30px;
   display: flex;
+}
+
+.nav-dropdown__link:hover {
+  color: rgb(var(--primary-button-background));
 }
 
 .nav-dropdown__link > svg {
@@ -12888,6 +12918,10 @@ shopify-payment-terms {
   text-transform: none;
 }
 
+.mega-menu__collection-wrapper .product-item-meta__title:hover {
+  color: rgb(var(--primary-button-background));
+}
+
 .mega-menu__collection-wrapper .product-item-meta__headline,
 .mega-menu__collection-wrapper .product-item-meta__introduction {
   display: none;
@@ -13215,6 +13249,10 @@ shopify-payment-terms {
   gap: 24px;
 }
 
+.shopify-section--featured-testimonials .section__header {
+  margin-block-end: 24px;
+}
+
 .testimonial-item .heading {
   margin-block-start: 30px;
   margin-block-end: 24px;
@@ -13222,6 +13260,7 @@ shopify-payment-terms {
 
 .testimonial-item blockquote {
   margin-inline: 0;
+  font-size: 14px;
 }
 
 @media screen and (min-width: 1000px) {
@@ -13961,3 +14000,63 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
     max-height: 180px;
   }
 }
+
+/* Hero banner section */
+.image-with-text--hero .image-with-text__wrapper {
+  padding: 0;
+}
+
+.image-with-text--hero .h3 {
+  font-size: var(--heading-h1-font-size);
+  margin-block-end: 10px;
+  letter-spacing: 0;
+  max-width: 400px;
+}
+
+.image-with-text--hero .image-with-text__breadcrumb + .h3 {
+  margin-block-start: 36px;
+}
+
+.image-with-text--hero .image-with-text__breadcrumb a {
+  text-decoration: none;
+  color: #A6AAB0;
+}
+
+@media screen and (min-width: 1000px) {
+  .image-with-text--hero .image-with-text__content-wrapper {
+    width: calc(50% - 80px);
+    margin-block: 68px;
+    margin-inline-start: 0;
+    margin-inline-end: 48px;
+  }
+
+  .image-with-text--hero .image-with-text__image-wrapper {
+    width: calc(50% + 80px);
+    margin: 0;
+  }
+
+  .image-with-text--hero .image-with-text__wrapper {
+    align-items: stretch;
+  }
+
+  .image-with-text--hero .image-with-text__image {
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+@media screen and (max-width: 999px) {
+  .image-with-text--hero .image-with-text {
+    padding: 20px 0;
+  }
+
+  .image-with-text--hero .h3 {
+    font-size: 32px;
+  }
+
+  .image-with-text--hero .button {
+    width: 100%;
+  }
+}
+
+/* End Hero banner section */

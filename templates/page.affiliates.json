@@ -1,0 +1,122 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_UEqYWF": {
+      "type": "image-with-text",
+      "blocks": {
+        "item_zJgjUP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Bg_5.png",
+            "tab_label": "Item",
+            "subheading": "",
+            "breadcrumb": "<p>For Practitioners /  <a href=\"#\" title=\"#\">Affiliate</a></p>",
+            "title": "Join the FIQ mission",
+            "content": "<p>Benefit from using your voice to spread health</p>",
+            "button_text": "Apply Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_zJgjUP"
+      ],
+      "custom_css": [
+        "section {margin: 0;}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "reveal_on_scroll": true,
+        "is_hero": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_testimonials_87kXrf": {
+      "type": "featured-testimonials",
+      "custom_css": [
+        "section {margin-block-end: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Featured testimonials",
+      "settings": {
+        "subheading": "",
+        "title": "Affiliate Testimonials",
+        "content": "",
+        "testimonials": [
+          "john-a",
+          "ashley-s",
+          "krista-h",
+          "robert-c-dc-cfm",
+          "susan-huggins",
+          "jeanne-wilson-nd-rcpc"
+        ],
+        "stack_testimonials": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_cjRF67": {
+      "type": "image-with-text-overlay",
+      "custom_css": [
+        "img {object-position: right;}",
+        ".h2 {font-size: var(--heading-h1-font-size); margin-block-end: 10px;}",
+        "p {font-size: 18px;}",
+        ".button {font-size: 16px; font-weight: 400;}",
+        ".button-wrapper {margin-block-start: 0;}",
+        ".image-overlay__text-container {margin-block-start: 10px;}",
+        "@media screen and (min-width: 741px) {p {font-size: 24px; } .content-box {margin-inline-start: 40px; text-align: left; }}"
+      ],
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/newsletter-4.png",
+        "subheading": "",
+        "title": "Ready to join us?",
+        "content": "<p>Become an FIQ Affiliate today.</p>",
+        "button_text": "Apply Now",
+        "button_link": "",
+        "link_style": "button",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_left",
+        "text_color": "#ffffff",
+        "button_background": "#016592",
+        "button_text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_UEqYWF",
+    "featured_testimonials_87kXrf",
+    "image_with_text_overlay_cjRF67"
+  ]
+}

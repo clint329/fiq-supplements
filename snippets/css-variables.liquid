@@ -144,6 +144,7 @@ other resources, such as CSS or JS
     --transform-logical-flip: {% if direction == 'ltr' %}1{% else %}-1{% endif %};
     --transform-origin-start: {% if direction == 'ltr' %}left{% else %}right{% endif %};
     --transform-origin-end: {% if direction == 'ltr' %}right{% else %}left{% endif %};
+    --transform-origin-center: center;
 
     /* Other */
     --zoom-cursor-svg-url: url({{ 'zoom-cursor.svg' | asset_url }});
