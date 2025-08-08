@@ -1,0 +1,315 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_UEqYWF": {
+      "type": "image-with-text",
+      "blocks": {
+        "item_zJgjUP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Cod_Liver_Oil_Softgel.jpg",
+            "tab_label": "Item",
+            "subheading": "",
+            "breadcrumb": "<p>For Practitioners /  <a href=\"#\" title=\"#\">Quality</a></p>",
+            "title": "How we make quality supplements more affordable",
+            "content": "<p>Benefit from using your voice to spread health</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_zJgjUP"
+      ],
+      "custom_css": [
+        "section {margin: 0;}",
+        ".h3 {max-width: 100%;}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "reveal_on_scroll": true,
+        "is_hero": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_YFkGhy": {
+      "type": "text-with-text",
+      "custom_css": [
+        "section {margin-block-end: 0;}",
+        ".h2 {max-width: 100%;}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "Affordability is about the absence of excess",
+        "left_content": "",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "<p>To be perfectly blunt, the way we save you money is by making less of it ourselves. It’s not complicated.<br/><br/>We do all the things necessary to bring you a powerful product and then we stop. No huge marketing expenses. No needlessly deluxe packaging. No huge markups.<br/><br/>Compare for yourself the FIQ pricing model versus other supplement brands.</p>",
+        "right_liquid": "",
+        "right_show_icon_boxes": false,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "boxed",
+        "background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "custom_html_UrkJhh": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "html": "<div class=\"math-table-wrapper\">\n  <h2>The simple math of keeping excellence affordable</h2>\n  <div class=\"table-wrapper\">\n    <table>\n      <thead>\n        <tr>\n          <th class=\"\" scope=\"col\">\n            <img src=\"/cdn/shop/files/cropped-FIQ_Logo_e90012f9-08a5-4bc4-a513-a1a43ea3ce3e.png?v=1754085775\" alt=\"\" srcset=\"/cdn/shop/files/cropped-FIQ_Logo_e90012f9-08a5-4bc4-a513-a1a43ea3ce3e.png?v=1754085775&amp;width=80 80w\" width=\"80\" height=\"50\" loading=\"lazy\">\n            <span>x1 Price</span>\n          </th>\n          <th class=\"\" scope=\"col\">Other Brands <span>x1.25 Price</span>\n</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr>\n          <th class=\"\" scope=\"row\"><span class=\"info\"></span></th>\n          <th style=\"background:#ff896420; border-left:2px solid #ff8964\" class=\"\" scope=\"row\">Needless Markup<span class=\"info\"></span>\n</th>\n        </tr>\n        <tr>\n          <th style=\"background:#704dd620; border-left:2px solid #704dd6\" class=\"\" scope=\"row\">Overhead<span class=\"info\">And reasonable margin</span>\n</th>\n          <th style=\"background:#704dd620; border-left:2px solid #704dd6\" class=\"\" scope=\"row\">Overhead<span class=\"info\">And reasonable margin</span>\n</th>\n        </tr>\n        <tr>\n          <th style=\"background:#60920120; border-left:2px solid #609201\" class=\"\" scope=\"row\">Shipping<span class=\"info\">Including packing</span>\n</th>\n          <th style=\"background:#60920120; border-left:2px solid #609201\" class=\"\" scope=\"row\">Shipping<span class=\"info\">Including packing</span>\n</th>\n        </tr>\n        <tr>\n          <th style=\"background:#01659220; border-left:2px solid #016592\" class=\"\" scope=\"row\">Manufacturing<span class=\"info\">Including testing and quality protocols</span>\n</th>\n          <th style=\"background:#01659220; border-left:2px solid #016592\" class=\"\" scope=\"row\">Manufacturing<span class=\"info\">Including testing and quality protocols</span>\n</th>\n        </tr>\n        <tr>\n          <th style=\"background:#ffa15620; border-left:2px solid #ffa156\" class=\"\" scope=\"row\">Ingredients<span class=\"info\">High quality, responsibly sourced</span>\n</th>\n          <th style=\"background:#ffa15620; border-left:2px solid #ffa156\" class=\"\" scope=\"row\">Ingredients<span class=\"info\">High quality, responsibly sourced</span>\n</th>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</div>",
+        "add_vertical_spacing": true,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_T98e7J": {
+      "type": "text-with-text",
+      "custom_css": [
+        "section {margin-block-start: calc(var(--vertical-breather) * 2); margin-block-end: 0;}",
+        ".h2 {max-width: 100%; padding-inline-end: 12px;}",
+        ".text-container {padding-inline: 0;}",
+        "@media screen and (max-width: 999px) {.text-container {padding-block: 8px; }}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "Quality sourcing is about verifying everything",
+        "left_content": "",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "<p>We are proud of our trusted relationships with the world’s most ethical growers and producers of quality natural ingredients. We double check every detail every time, and we take nothing on faith.</p>",
+        "right_liquid": "",
+        "right_show_icon_boxes": false,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_PMwAdw": {
+      "type": "image-with-text-block",
+      "name": "Image with text block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/7f52f16dfa9e8e6ca929cfeb3f49cfd8.jpg",
+        "subheading": "Subheading",
+        "title": "Image with text block",
+        "content": "<p>Use block text to give your customers insight into your brand. Select impactful text that relates to your brand and story.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_position": "left",
+        "text_alignment": "center",
+        "text_width": "small",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_TNRT8L": {
+      "type": "text-with-text",
+      "custom_css": [
+        ".h2 {max-width: 100%;}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
+        "@media screen and (max-width: 999px) {img {padding: 0; }}",
+        "@media screen and (min-width: 1000px) {.vertical-breather {padding: 0; } .text_with_text-wrapper .text-container:first-child {padding-block: 64px; }}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "Manufacturing is about attention to detail",
+        "left_content": "<p>All FIQ supplements are crafted in the USA in labs certified by the NSF and cGMP, facilities that are regularly inspected by the FDA. Other companies can cut costs and effort by producing in countries with little or no government oversight.<br/><br/>FIQ is different. With our rigorous gold-standard approach to quality protocols, we welcome transparency.<br/><br/>We require every batch of every supplement to have a Certificate of Analysis before we ship to customers. If you have a question, go ahead and ask us. We have the details on file. That’s what it means to be professional-grade.<br/><br/><strong>Earning our laurels with every batch every day</strong></p>",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "",
+        "right_liquid": "",
+        "right_image": "shopify://shop_images/logos.png",
+        "right_show_icon_boxes": false,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "boxed",
+        "background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_xFiCWN": {
+      "type": "text-with-text",
+      "custom_css": [
+        ".h2 {max-width: 100%;}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "Bioavailability becomes potency you can feel",
+        "left_content": "",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "<p>Clinicians turn to FIQ because our meticulous process translates into effectiveness. Our formulations focus on bioavailability — maximizing the amount of active ingredients that your body can absorb and harness.</p><p>Prioritizing bioavailability means choosing effective ingredients, crafting formulas that the body can easily break down, limiting fillers, and only using natural plant-based flow agents.*</p><p>FIQ can impact your wellness through two approaches.</p><ul><li>Health-specific formulations: to support you through you specific wellness situations</li><li>Foundational nutrition: to provide daily nutrient support designed for critical elements of wellness.</li></ul><p></p><p>Take a look for yourself why professionals and health conscious people choose FIQ for potency.</p>",
+        "right_liquid": "",
+        "right_show_icon_boxes": false,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "boxed",
+        "background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "compare_jwq63L": {
+      "type": "compare",
+      "custom_css": [
+        ".h2 {max-width: 768px;}",
+        ".plus {display: none;}",
+        ".compare_table table tbody tr th {padding-block: 24px;}"
+      ],
+      "name": "Compare",
+      "settings": {
+        "product": "mag-iq",
+        "add_vertical_spacing": true,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_cjRF67": {
+      "type": "image-with-text-overlay",
+      "custom_css": [
+        "img {object-position: right;}",
+        ".h2 {font-size: var(--heading-h1-font-size); margin-block-end: 24px;}",
+        ".button {font-size: 16px;}",
+        "@media screen and (max-width: 740px) {.image-overlay__content-wrapper {padding-block: 80px; } .content-box {margin-inline: auto; text-align: center; }}"
+      ],
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/newsletter_1.png",
+        "subheading": "",
+        "title": "Shop Now",
+        "content": "",
+        "button_text": "Shop Now",
+        "button_link": "",
+        "link_style": "button",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_left",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "newsletter_pd6ceH": {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
+        "heading": "Sign up with your email to get a code for",
+        "highlight": "10% off",
+        "content": "<p>Applicable for your first order only.</p>",
+        "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
+        "text_background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_testimonials_87kXrf": {
+      "type": "featured-testimonials",
+      "custom_css": [
+        "section {margin-block-end: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Featured testimonials",
+      "settings": {
+        "subheading": "",
+        "title": "Customer Testimonials",
+        "content": "",
+        "testimonials": [
+          "john-a",
+          "ashley-s",
+          "krista-h",
+          "robert-c-dc-cfm",
+          "susan-huggins",
+          "jeanne-wilson-nd-rcpc"
+        ],
+        "stack_testimonials": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_UEqYWF",
+    "text_with_text_YFkGhy",
+    "custom_html_UrkJhh",
+    "text_with_text_T98e7J",
+    "image_with_text_block_PMwAdw",
+    "text_with_text_TNRT8L",
+    "text_with_text_xFiCWN",
+    "compare_jwq63L",
+    "image_with_text_overlay_cjRF67",
+    "newsletter_pd6ceH",
+    "featured_testimonials_87kXrf"
+  ]
+}

@@ -13650,8 +13650,7 @@ shopify-payment-terms {
 }
 
 .compare_table table tbody tr th {
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding-block: 10px;
 }
 
 .compare_table table tbody tr td {
@@ -14008,6 +14007,7 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
 
 .image-with-text--hero .h3 {
   font-size: var(--heading-h1-font-size);
+  line-height: 1.2;
   margin-block-end: 10px;
   letter-spacing: 0;
   max-width: 400px;
@@ -14073,6 +14073,7 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
 
 .text_with_text-wrapper .h2 {
   max-width: 400px;
+  letter-spacing: 0.5px;
 }
 
 .text_with_text-wrapper .icons-wrapper {
@@ -14132,6 +14133,14 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
   padding-left: 4px;
 }
 
+.text_with_text-wrapper .text-container .text-with-text__image {
+  margin: 0;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 @media screen and (min-width: 1000px) {
   .text_with_text-wrapper {
     flex-direction: row;
@@ -14163,5 +14172,138 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
   .text_with_text-wrapper .notes .icon {
     flex-direction: row;
     height: 16px;
+  }
+}
+
+/* Math table */
+.math-table-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.math-table-wrapper h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-block-end: 16px;
+  line-height: 1.2;
+}
+
+.math-table-wrapper .table-wrapper,
+.math-table-wrapper table {
+  width: 100%;
+  overflow: hidden;
+}
+
+.math-table-wrapper .table-wrapper tr {
+  text-align: left;
+}
+
+.math-table-wrapper .table-wrapper tr td,
+.math-table-wrapper .table-wrapper tr th {
+  padding: 20px;
+  line-height: 1.3;
+  vertical-align: middle;
+}
+
+.math-table-wrapper .table-wrapper thead th {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  border: 1px solid #f3f3f3;
+}
+
+.math-table-wrapper .table-wrapper thead th span {
+  float: right;
+  margin-top: 16px;
+  font-size: 16px;
+  width: 100%;
+}
+
+.math-table-wrapper .table-wrapper thead th > * {
+  display: block;
+  margin: auto;
+  text-align: center;
+}
+
+.math-table-wrapper .table-wrapper tbody th {
+  font-weight: bold;
+  font-size: 18px;
+  border: 1px solid #f0f0f0;
+}
+
+.math-table-wrapper .table-wrapper tbody .info {
+  display: block;
+  font-weight: 500;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.math-table-wrapper .table-wrapper table tbody tr:first-child {
+  height: 200px;
+}
+
+.math-table-wrapper .table-wrapper table tbody tr:first-child th:first-child {
+  padding: 0;
+}
+
+.math-table-wrapper .table-wrapper table tbody tr:first-child th:first-child:before {
+  content: '';
+  height: 1px;
+  width: 100%;
+  background: #f0f0f0 !important;
+  display: block;
+}
+
+.math-table-wrapper .table-wrapper thead tr th:last-child span {
+  margin-top: 5px;
+  color: #FF8964;
+}
+
+@media screen and (min-width: 741px) {
+  .math-table-wrapper {
+    flex-direction: row;
+  }
+
+  .math-table-wrapper h2 {
+    font-size: 40px;
+    width: 33.33%;
+    flex-basis: 33.33%;
+  }
+
+  .math-table-wrapper .table-wrapper {
+    width: 66.66%;
+    flex-basis: 66.66%;
+  }
+
+  .math-table-wrapper .table-wrapper tr td,
+  .math-table-wrapper .table-wrapper tr th {
+    padding: 24px;
+  }
+
+  .math-table-wrapper .table-wrapper thead th {
+    font-size: 24px;
+    border: 1px solid #f0f0f0;
+    text-align: left;
+  }
+
+  .math-table-wrapper .table-wrapper thead th > * {
+    margin-inline: 0;
+    text-align: left;
+  }
+
+  .math-table-wrapper .table-wrapper thead th img {
+    display: inline-block;
+  }
+
+  .math-table-wrapper .table-wrapper thead th span {
+    width: fit-content;
+  }
+
+  .math-table-wrapper .table-wrapper tbody th {
+    font-size: 20px;
+  }
+
+  .math-table-wrapper .table-wrapper tbody .info {
+    font-size: 16px;
   }
 }
