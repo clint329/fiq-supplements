@@ -14058,5 +14058,110 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
     width: 100%;
   }
 }
-
 /* End Hero banner section */
+
+/* Text with text section */
+.text_with_text-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.text_with_text-wrapper .text-container {
+  flex: 1;
+  padding: 20px 15px;
+}
+
+.text_with_text-wrapper .h2 {
+  max-width: 400px;
+}
+
+.text_with_text-wrapper .icons-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  background: #ffffff;
+  row-gap: 40px;
+  padding: 20px 0;
+}
+
+.text_with_text-wrapper .icons-wrapper .icon-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 20px;
+}
+
+.text_with_text-wrapper .icons-wrapper .icon-box img {
+  aspect-ratio: 1;
+  width: 60px;
+  min-width: 60px;
+  object-fit: cover;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+}
+
+.text_with_text-wrapper .icons-wrapper .icon-box span {
+  font-size: 16px;
+}
+
+.text_with_text-wrapper .notes {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  padding-right: 10px;
+}
+
+.text_with_text-wrapper .notes .icon {
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  font-size: 12px;
+  height: 40px;
+  vertical-align: middle;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1px;
+}
+
+.text_with_text-wrapper .notes span {
+  font-size: 12px
+}
+
+.text_with_text-wrapper .notes span:not(.icon) {
+  margin-top: -2px;
+  padding-left: 4px;
+}
+
+@media screen and (min-width: 1000px) {
+  .text_with_text-wrapper {
+    flex-direction: row;
+  }
+
+  .text_with_text-wrapper .text-container {
+    padding: 0 30px;
+  }
+
+  .text_with_text-wrapper .icons-wrapper {
+    row-gap: 64px;
+    padding: 32px;
+  }
+
+  .text_with_text-wrapper .icons-wrapper .icon-box {
+    gap: 24px;
+    padding: 0;
+  }
+
+  .text_with_text-wrapper .icons-wrapper .icon-box img {
+    width: 72px;
+    min-width: 72px;
+  }
+
+  .text_with_text-wrapper .icons-wrapper .icon-box span {
+    font-size: 18px;
+  }
+
+  .text_with_text-wrapper .notes .icon {
+    flex-direction: row;
+    height: 16px;
+  }
+}

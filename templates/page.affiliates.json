@@ -55,6 +55,63 @@
         "button_text_color": "rgba(0,0,0,0)"
       }
     },
+    "text_with_text_YFkGhy": {
+      "type": "text-with-text",
+      "custom_css": [
+        "section {margin-block-start: calc(var(--vertical-breather) * 2); margin-block-end: 0;}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "The influential community of FIQ Affiliates",
+        "left_content": "<p>FIQ Affiliates share our simple, radical, beautiful belief that we should all be able to afford what’s best for our body. That professional-grade quality is for everybody.</p><p>FIQ Affiliates are members of a select community of influential voices who get rewarded for sharing their experience with FIQ supplements and promoting our brand to their wider audience.</p><p>For qualified* FIQ Affiliates, the process is simple. The results are profound.</p>",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "",
+        "right_liquid": "",
+        "right_show_icon_boxes": true,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "boxed",
+        "background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_xFiCWN": {
+      "type": "text-with-text",
+      "custom_css": [
+        ".text-container {padding: 0;}",
+        "section {margin-block-start: 24px; margin-block-end: 0;}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "",
+        "left_content": "",
+        "left_liquid": "<div class=\"notes\">\n  <span class=\"icon\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" fill=\"none\">\n      <path d=\"M6 6.14286V1M6 6.14286L1 4.71429M6 6.14286L11 4.71429M6 6.14286L9.33333 11M6 6.14286L2.66667 11\" stroke=\"#202A39\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n    </svg>\n  </span>\n  <span>Please don’t apply before making your first order. We only work with people who have tried our supplements and are ready to share about their experience.</span>\n</div>",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "",
+        "right_liquid": "<div class=\"notes\">\n  <span class=\"icon\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" fill=\"none\">\n      <path d=\"M6 6.14286V1M6 6.14286L1 4.71429M6 6.14286L11 4.71429M6 6.14286L9.33333 11M6 6.14286L2.66667 11\" stroke=\"#202A39\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n    </svg>\n    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" fill=\"none\">\n      <path d=\"M6 6.14286V1M6 6.14286L1 4.71429M6 6.14286L11 4.71429M6 6.14286L9.33333 11M6 6.14286L2.66667 11\" stroke=\"#202A39\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n    </svg>\n  </span>\n  <span>Only purchases made through the referral link are tracked and compensated. We are unable to assign orders to an affiliate if the purchase is not made through the unique link. Personal orders are not included in the compensation plan.</span>\n</div>",
+        "right_show_icon_boxes": false,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
     "featured_testimonials_87kXrf": {
       "type": "featured-testimonials",
       "custom_css": [
@@ -116,6 +173,8 @@
   "order": [
     "main",
     "image_with_text_UEqYWF",
+    "text_with_text_YFkGhy",
+    "text_with_text_xFiCWN",
     "featured_testimonials_87kXrf",
     "image_with_text_overlay_cjRF67"
   ]
