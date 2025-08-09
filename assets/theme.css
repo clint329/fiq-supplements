@@ -14307,3 +14307,131 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
     font-size: 16px;
   }
 }
+
+/* Image with column overlay */
+.image-overlay__col-content {
+  padding-inline: 15px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.image-overlay__content-first,
+.image-overlay__content-second,
+.image-overlay__content-third {
+  width: 100%;
+}
+
+.image-overlay__col-content .heading {
+  font-size: 32px;
+  line-height: 1.2;
+  width: 400px;
+  max-width: 100%;
+  margin-block-end: 16px;
+}
+
+.image-overlay__content-second .image-overlay__content-image {
+  margin: 0 !important;
+}
+
+.image-overlay__content .elements-heading {
+  padding-top: 16px;
+  padding-block-end: 0px;
+  border-top: 1px solid;
+  font-size: 24px;
+  border-bottom: unset;
+  margin-top: 8px;
+  margin-block-end: 16px;
+}
+
+.image-overlay__content .elements {
+  display: flex;
+  gap: 12px;
+}
+
+.image-overlay__content .elements .element {
+  flex-grow: 1;
+  background: #ffffff0a;
+  padding: 10px;
+  line-height: 1.5;
+}
+
+.image-overlay__content .elements .element .above-text {
+  margin-block-end: 6px;
+  font-weight: 500;
+  opacity: .4;
+}
+
+.image-overlay__content .elements .element .element-heading {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.image-overlay__content .elements .element .below-text {
+  font-weight: 500;
+  opacity: .4;
+}
+
+.image-overlay__content .features {
+  display: flex;
+  width: 100%;
+  gap: 8px;
+  flex-direction: column;
+  font-weight: 700;
+  font-size: 20px;
+  align-items: flex-start;
+  padding-block-start: 14px;
+  margin-block-start: 20px;
+  border-top: solid 1px;
+}
+
+.image-overlay__content .feature {
+  margin-block-end: 8px;
+}
+
+.image-overlay__content .varified {
+  font-weight: 700;
+  font-size: 16px;
+  color: #609201;
+  display: flex;
+  margin-block-start: 8px;
+  align-items: center;
+  gap: 16px;
+}
+
+@media screen and (min-width: 741px) {
+  .image-overlay__col-content {
+    padding-inline: 40px;
+    padding-block-end: 24px;
+    flex-direction: row;
+  }
+
+  .image-overlay__content-first {
+    width: 37%;
+    padding-inline-end: 4px;
+  }
+
+  .image-overlay__content-second {
+    width: 31%;
+  }
+
+  .image-overlay__content-third {
+    width: 32%;
+  }
+
+  .image-overlay__col-content .heading {
+    font-size: 40px;
+  }
+
+  .image-overlay__content .elements {
+    gap: 16px;
+  }
+
+  .image-overlay__content .elements .element .element-heading {
+    font-size: 40px;
+  }
+
+  .image-overlay__content .features {
+    font-size: 24px;
+  }
+}
