@@ -14436,3 +14436,27 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
     font-size: 24px;
   }
 }
+
+/* Collection menu */
+.product-facet__meta-bar .tabs-nav {
+  width: 100%;
+  margin-block-end: 0;
+  margin-inline: 0;
+}
+
+.product-facet__meta-bar .tabs-nav--edge2edge .tabs-nav__scroller-inner {
+  padding-inline: 0;
+}
+
+.product-facet__meta-bar-item {
+  justify-content: space-between;
+  column-gap: 16px;
+  width: 100%;
+  scrollbar-width: none;
+}
+
+@media screen and (max-width: 999px) {
+  .product-facet__meta-bar-item {
+    overflow-x: hidden;
+  }
+}

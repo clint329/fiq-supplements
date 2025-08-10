@@ -46,7 +46,8 @@
       ],
       "custom_css": [
         "section {margin: 0;}",
-        "strong {color: #A6AAB0; font-weight: 400;}"
+        "strong {color: #a6aab0; font-weight: 400;}",
+        ".h3 {max-width: 100%;}"
       ],
       "name": "Image with text",
       "settings": {

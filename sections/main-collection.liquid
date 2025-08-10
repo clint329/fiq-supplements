@@ -163,11 +163,26 @@
               </button>
             {%- endif -%}
 
-            <span class="product-facet__meta-bar-item product-facet__meta-bar-item--count" role="status">{{ 'collection.general.products_count' | t: count: collection.products_count }}</span>
+            {% comment %} <span class="product-facet__meta-bar-item product-facet__meta-bar-item--count" role="status">{{ 'collection.general.products_count' | t: count: collection.products_count }}</span> {% endcomment %}
 
             {%- if section.settings.show_sort_by -%}
               <div class="product-facet__meta-bar-item product-facet__meta-bar-item--sort">
-                <span class="product-facet__sort-by-title text--subdued hidden-pocket">{{ 'collection.general.sort_by' | t }}</span>
+                {% comment %} <span class="product-facet__sort-by-title text--subdued hidden-pocket">{{ 'collection.general.sort_by' | t }}</span> {% endcomment %}
+                {%- assign menu = section.settings.menu -%}
+
+                {%- if menu != blank -%}
+                  <tabs-nav class="tabs-nav tabs-nav--edge2edge">
+                    <scrollable-content class="tabs-nav__scroller hide-scrollbar">
+                      <div class="tabs-nav__scroller-inner tabs-nav--no-border">
+                        <div class="tabs-nav__item-list">
+                          {%- for link in menu.links -%}
+                            <a class="tabs-nav__item" href="{{ link.url }}" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}">{{ link.title }}</a>
+                          {%- endfor -%}
+                        </div>
+                      </div>
+                    </scrollable-content>
+                  </tabs-nav>
+                {%- endif -%}
 
                 <div class="popover-container">
                   {%- for option in collection.sort_options -%}
@@ -396,6 +411,12 @@
       "id": "show_sort_by",
       "label": "Show sort by",
       "default": true
+    },
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu",
+      "info": "This menu won't show dropdown items."
     },
     {
       "type": "range",
