@@ -1,0 +1,194 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_UEqYWF": {
+      "type": "image-with-text",
+      "blocks": {
+        "item_zJgjUP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Image_1.png",
+            "tab_label": "Item",
+            "subheading": "",
+            "breadcrumb": "<p>For Practitioners /  <a href=\"#\" title=\"#\">Manufacturing</a></p>",
+            "title": "Contract manufacturing and private label",
+            "content": "<p>Two ways to collaborate with us on your own line of supplements</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_zJgjUP"
+      ],
+      "custom_css": [
+        "section {margin: 0;}",
+        ".h3 {max-width: 100%;}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "reveal_on_scroll": true,
+        "is_hero": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_YFkGhy": {
+      "type": "text-with-text",
+      "custom_css": [
+        "section {margin-block-start: calc(var(--vertical-breather) * 2); margin-block-end: 0;}",
+        ".h2 {max-width: 100%;}",
+        "@media screen and (max-width: 740px) {.button {width: 100%; }}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "Develop your custom line of quality products",
+        "left_content": "<p>Create the supplement line you want to see in the world by working with our team of formulation specialists and trusted manufacturing suppliers to bring your own product to life with our unsurpassed ingredient sourcing program.. Whether your formulation is straightforward or complex, FIQ can support you at all stages of product development.</p>",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "Contact Our Team",
+        "left_button_link": "shopify://pages/contact-us",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "",
+        "right_liquid": "",
+        "right_show_icon_boxes": true,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "boxed",
+        "background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_xFiCWN": {
+      "type": "text-with-text",
+      "custom_css": [
+        ".text-container {padding: 0;}",
+        "section {margin-block-start: calc(var(--vertical-breather) * 2); margin-block-end: 0;}",
+        ".h2 {max-width: 100%; padding-inline-end: 10px; margin-block-end: 16px !important;}",
+        ".button-wrapper {margin-block-start: 24px;}",
+        ".button {min-width: 200px;}",
+        "@media screen and (max-width: 740px) {.button {width: 100%; }}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "White label supplements from our stock catalog",
+        "left_content": "",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "<p>Our private label option is an even easier, faster, and more affordable way to work with us and serve your customers. Put our proven formulations behind your name. Launch or expand your line of supplements by using our private label catalog — a broad list of formulations specifically designed to help bring your product brand to life..</p>",
+        "right_liquid": "",
+        "right_show_icon_boxes": false,
+        "right_button_text": "Talk To Us",
+        "right_button_link": "shopify://pages/contact-us",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_icons_y3hTtd": {
+      "type": "text-with-icons",
+      "blocks": {
+        "item_MqYYqK": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "custom_icon": "shopify://shop_images/Icon_7.png",
+            "custom_icon_width": 55,
+            "title": "Professional-grade formulations",
+            "content": ""
+          }
+        },
+        "item_gmxPyp": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-phone",
+            "custom_icon": "shopify://shop_images/Icon_8.png",
+            "custom_icon_width": 55,
+            "title": "Trusted sourcing and manufacturing",
+            "content": ""
+          }
+        },
+        "item_B3Vjck": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "custom_icon": "shopify://shop_images/Icon_9.png",
+            "custom_icon_width": 55,
+            "title": "Turn-key simplicity",
+            "content": ""
+          }
+        },
+        "item_w6fkPJ": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-email",
+            "custom_icon": "shopify://shop_images/Icon_10.png",
+            "custom_icon_width": 55,
+            "title": "Minimums start at 144 units",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_MqYYqK",
+        "item_gmxPyp",
+        "item_B3Vjck",
+        "item_w6fkPJ"
+      ],
+      "custom_css": [
+        "section {margin-block-end: calc(var(--vertical-breather) * 2);}",
+        ".text-with-icons__list {gap: 0;}",
+        ".text-with-icons__item {padding: 32px; text-align: left; border: 1px solid #eeeef0;}",
+        ".text-with-icons__item:not(:first-child) {border-left-width: 0;}",
+        "img {margin-inline: 0;}",
+        ".heading {font-size: 18px; font-weight: 700; text-transform: none; letter-spacing: 0; margin-block-start: 40px !important; margin-block-end: 16px !important;}"
+      ],
+      "name": "Text with icons",
+      "settings": {
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_UEqYWF",
+    "text_with_text_YFkGhy",
+    "text_with_text_xFiCWN",
+    "text_with_icons_y3hTtd"
+  ]
+}
