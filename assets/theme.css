@@ -14438,6 +14438,13 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
 }
 
 /* Collection menu */
+.product-facet__meta-bar {
+  position: sticky;
+  top: calc(var(--header-height, 0px) * var(--enable-sticky-header)  + var(--announcement-bar-height, 0px) * var(--enable-sticky-announcement-bar, 0));
+  background-color: rgb(var(--background));
+  z-index: 5;
+}
+
 .product-facet__meta-bar .tabs-nav {
   width: 100%;
   margin-block-end: 0;
@@ -14458,5 +14465,68 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
 @media screen and (max-width: 999px) {
   .product-facet__meta-bar-item {
     overflow-x: hidden;
+  }
+
+  .product-facet__meta-bar {
+    top: calc(50px + var(--header-height, 0px) * var(--enable-sticky-header)  + var(--announcement-bar-height, 0px) * var(--enable-sticky-announcement-bar, 0));
+  }
+}
+
+/* Quick ordering */
+.quick-ordering .product-item {
+  border-color: #EEEEF0;
+}
+
+.quick-ordering .product-list__inner {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 0;
+}
+
+.quick-ordering .product-item__image-wrapper {
+  margin-inline: 16px;
+  margin-block: 10px;
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+}
+
+.quick-ordering .product-item__aspect-ratio {
+  width: 100px;
+  flex-basis: 100px;
+}
+
+.quick-ordering .product-item-meta {
+  width: calc(100% - 116px);
+  flex-basis: calc(100% - 116px);
+}
+
+.quick-ordering .product-item__cta-wrapper {
+  margin-block-start: 0;
+}
+
+.quick-ordering .product-item__info {
+  margin-block-end: 16px;
+}
+
+@media screen and (min-width: 1000px) {
+  .quick-ordering .product-item {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 16px;
+  }
+
+  .quick-ordering .product-item__image-wrapper {
+    margin: 0;
+    width: calc(100% - 400px);
+    flex-basis: calc(100% - 400px);
+  }
+
+  .quick-ordering .product-item__info {
+    margin-block: auto;
+  }
+
+  .quick-ordering .product-item__cta-wrapper {
+    justify-content: flex-end;
   }
 }

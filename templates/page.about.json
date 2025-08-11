@@ -11,30 +11,72 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "show_title": true,
         "page_width": "medium"
       }
     },
-    "image_with_text_overlay_kGfQkY": {
+    "image_with_text_WCiJwf": {
+      "type": "image-with-text",
+      "blocks": {
+        "item_f3QbPA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_1746.png",
+            "tab_label": "Item",
+            "subheading": "",
+            "breadcrumb": "<p>For Practitioners / <a href=\"https://fiqsupplements.com/about-us/#\" title=\"#\">About Us</a></p>",
+            "title": "Don’t settle for anything but optimal health",
+            "content": "<p>We exist to help people live happier, healthier, and more lucrative lives through groundbreaking formulations, transparent partnerships, and a proactive approach to health.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_f3QbPA"
+      ],
+      "custom_css": [
+        "section {margin: 0;}",
+        ".h3 {max-width: 100%;}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "reveal_on_scroll": true,
+        "is_hero": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_WYd9aj": {
       "type": "image-with-text-overlay",
       "custom_css": [
-        "@media screen and (min-width: 741px) {section {display: none; }}"
+        "img {object-position: right;}",
+        ".h2 {max-width: 560px;}",
+        "@media screen and (max-width: 740px) {.image-overlay__content-wrapper {padding-block: 40px; } .content-box {margin-inline: auto; text-align: center; }}"
       ],
       "name": "Image with text overlay",
       "settings": {
         "reveal_on_scroll": true,
-        "section_height": "small",
-        "image": "shopify://shop_images/Cod_Liver_Oil_Softgel.jpg",
+        "section_height": "auto",
+        "image": "shopify://shop_images/we_believe_health.png",
         "subheading": "",
-        "title": "",
+        "title": "We believe health is formulated; not supplemented.",
         "content": "",
         "button_text": "",
         "button_link": "",
         "link_style": "link",
         "background_type": "boxed",
         "text_width": "medium",
-        "text_position": "middle_center",
+        "text_position": "middle_left",
         "text_color": "#ffffff",
         "button_background": "#ffffff",
         "button_text_color": "#000000",
@@ -42,30 +84,189 @@
         "overlay_opacity": 0
       }
     },
-    "video_4DRWDi": {
-      "type": "video",
+    "text_with_text_NXEmHj": {
+      "type": "text-with-text",
       "custom_css": [
-        "@media screen and (max-width: 740px) {section {display: none; }}"
+        "section {margin-block-start: calc(var(--vertical-breather) * 2);}",
+        ".text-container {padding: 8px 0;}",
+        "h3 {max-width: 100%;}",
+        "@media screen and (min-width: 1000px) {.text-container {padding-inline-start: 0; padding-inline-end: 10px; }}"
       ],
-      "name": "Video",
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "Let’s just be honest…",
+        "left_content": "",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "<p>The supplements industry is plagued with misinformation that hurts people and makes it harder for doctors with actual experience and good intent to make a difference in people’s lives.</p>",
+        "right_liquid": "",
+        "right_show_icon_boxes": false,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_833YJN": {
+      "type": "image-with-text",
+      "blocks": {
+        "item_NGFWEj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/11_1f.png",
+            "tab_label": "Item",
+            "subheading": "",
+            "breadcrumb": "",
+            "title": "Results before profits",
+            "content": "<p><strong>If patients and customers succeed, then doctors succeed, which means we succeed.</strong></p><p>When the FIQ team created Formula IQ’s supplements, our approach was three-fold:</p><ul><li>How can we make all-natural, fast-acting supplements using the best ingredients without cutting any corners, ever?</li><li>How can we make these supplements as easy to understand for customers as possible?</li><li>How can we make these supplements beneficial and affordable for people?</li></ul><p>That’s all we’re ever looking to do. FIQ is about providing alternative solutions that help people and their personal practitioners create and execute restorative and preventative health plans.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_NGFWEj"
+      ],
+      "custom_css": [
+        "h3 {font-size: var(--heading-h2-font-size); margin-block-end: 16px;}",
+        "strong {font-size: 18px;}",
+        "p {margin-block-start: 0;}",
+        ".image-with-text__content-wrapper {padding: 30px 16px; background: #fff;}",
+        "@media screen and (min-width: 1000px) {.image-with-text__content-wrapper {width: 630px; max-width: 50%; padding: 24px 40px; margin-inline-end: 40px; } .image-with-text__image-wrapper {width: 550px; max-width: 50%; margin-inline-start: 40px; margin-inline-end: 80px; }}",
+        "@media screen and (max-width: 999px) {.image-with-text {padding: 15px; }}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "reveal_on_scroll": true,
+        "is_hero": false,
+        "background_type": "boxed",
+        "background_overlap": "both",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_KMDnGn": {
+      "type": "multi-column",
+      "blocks": {
+        "item_h86fgy": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "",
+            "content": "<p>We’re here to help people live healthier lives, which is why we use our products ourselves. Our team is built with the best integrative medicine minds in the business, and we’re here to help you proactively live a life of health, happiness, and peace.</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_KEt3fJ": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "The smartest, fastest, and most effective supplements at a cost that makes sense.",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_h86fgy",
+        "item_KEt3fJ"
+      ],
+      "custom_css": [
+        "header {padding: 30px 15px 0; background: #202a39; max-width: 100%; margin: 0;}",
+        "h3 {max-width: 550px; font-size: 40px;}",
+        ".multi-column {padding: 30px 15px; background: #202a39;}",
+        ".multi-column__inner {display: flex; flex-direction: column;}",
+        ".multi-column__item {width: 100%;}",
+        ".h5 {font-size: 24px; line-height: 1.5; max-width: 500px; margin-inline-start: auto;}",
+        "@media screen and (min-width: 1000px) {header {padding: 45px 36px 10px; } .multi-column {padding: 0 36px 45px; } .multi-column__inner {flex-direction: row; }}"
+      ],
+      "name": "Multi-column",
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": true,
+        "subheading": "",
+        "title": "We prioritize quality, potency, cost, and ease-of-use.",
+        "content": "",
+        "column_alignment": "left",
+        "mobile_item_size": "medium",
+        "desktop_item_size": "large",
+        "spacing": "tight",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "#ffffff"
+      }
+    },
+    "newsletter_F3HWiJ": {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
+        "heading": "Sign up with your email to get a code for",
+        "highlight": "10% OFF",
+        "content": "<p>Applicable for your first order only.</p>",
+        "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
+        "text_background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_testimonials_qX9JQ7": {
+      "type": "featured-testimonials",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Featured testimonials",
       "settings": {
         "subheading": "",
-        "title": "",
-        "video": "shopify://files/videos/FIQ B-Roll Video (Optimised).mp4",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "image": "shopify://shop_images/Cod_Liver_Oil_Softgel.jpg",
-        "background_type": "boxed",
-        "video_size": "auto",
-        "autoplay": true,
-        "show_video_controls": false,
+        "title": "Customer Testimonials",
+        "content": "",
+        "testimonials": [
+          "john-a",
+          "ashley-s",
+          "krista-h",
+          "robert-c-dc-cfm",
+          "susan-huggins",
+          "jeanne-wilson-nd-rcpc"
+        ],
+        "stack_testimonials": false,
         "background": "rgba(0,0,0,0)",
-        "text_color": "rgba(0,0,0,0)"
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
       }
     }
   },
   "order": [
     "main",
-    "image_with_text_overlay_kGfQkY",
-    "video_4DRWDi"
+    "image_with_text_WCiJwf",
+    "image_with_text_overlay_WYd9aj",
+    "text_with_text_NXEmHj",
+    "image_with_text_833YJN",
+    "multi_column_KMDnGn",
+    "newsletter_F3HWiJ",
+    "featured_testimonials_qX9JQ7"
   ]
 }

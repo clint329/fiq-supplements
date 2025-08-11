@@ -70,7 +70,9 @@
         ".product-facet__meta-bar {display: none;}"
       ],
       "settings": {
+        "quick_ordering": false,
         "show_sort_by": false,
+        "menu": "",
         "products_per_page": 48,
         "mobile_products_per_row": "1",
         "desktop_products_per_row": 3,
@@ -103,7 +105,7 @@
         "title": "Looking for a quicker way to order?",
         "content": "",
         "button_text": "Quick Ordering",
-        "button_link": "",
+        "button_link": "/collections/all/?view=quick-ordering",
         "link_style": "button",
         "background_type": "boxed",
         "text_width": "medium",

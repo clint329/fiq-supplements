@@ -44,6 +44,7 @@
     "main": {
       "type": "main-collection",
       "settings": {
+        "quick_ordering": false,
         "show_sort_by": true,
         "menu": "collection",
         "products_per_page": 48,
@@ -78,7 +79,7 @@
         "title": "Looking for a quicker way to order?",
         "content": "",
         "button_text": "Quick Ordering",
-        "button_link": "",
+        "button_link": "/collections/all/?view=quick-ordering",
         "link_style": "button",
         "background_type": "boxed",
         "text_width": "medium",
