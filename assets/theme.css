@@ -14530,3 +14530,54 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
     justify-content: flex-end;
   }
 }
+
+/* Founder Signature */
+.founder-message {
+  display: flex;
+  flex-direction: column;
+}
+
+.founder-message .left-side,
+.founder-message .right-side {
+  flex: 1;
+  padding: 15px;
+  background-color: #ffffff;
+}
+
+.founder-message .text-wrapper p:not(:last-child) {
+  margin-block-end: 24px;
+}
+
+.founder-message .right-side {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.founder-message .right-image-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-block-start: auto;
+  padding-block-start: 16px;
+}
+
+.founder-message .right-image-content p {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  width: 50%;
+  margin: 0;
+}
+
+@media screen and (min-width: 741px) {
+  .founder-message {
+    flex-direction: row;
+    column-gap: 10px;
+  }
+
+  .founder-message .left-side,
+  .founder-message .right-side {
+    padding: 48px 40px;
+  }
+}
