@@ -1,1 +1,187 @@
-{"sections":{"main":{"type":"main-blog","settings":{}}},"order":["main"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-blog",
+      "disabled": true,
+      "settings": {
+        "show_blog_title": true,
+        "show_tags": true,
+        "show_category": true,
+        "show_excerpt": true,
+        "articles_per_page": 48
+      }
+    },
+    "featured_blogs_dErALb": {
+      "type": "featured-blogs",
+      "blocks": {
+        "blog_4t8UJy": {
+          "type": "blog",
+          "settings": {
+            "blog": "default-blog",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "blog_cNEJmK": {
+          "type": "blog",
+          "settings": {
+            "blog": "fiq-products-2",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "blog_8WMhw6": {
+          "type": "blog",
+          "settings": {
+            "blog": "root-cause-protocol",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "blog_6kHGzq": {
+          "type": "blog",
+          "settings": {
+            "blog": "recipes",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "blog_4t8UJy",
+        "blog_cNEJmK",
+        "blog_8WMhw6",
+        "blog_6kHGzq"
+      ],
+      "custom_css": [
+        ".h3 {font-size: var(--heading-h2-font-size); max-width: 460px;}"
+      ],
+      "name": "Featured blogs",
+      "settings": {
+        "subheading": "",
+        "title": "Educational Resource Center",
+        "content": "",
+        "articles_count": 48,
+        "mobile_articles_per_row": "1",
+        "articles_per_row": 3,
+        "stack_articles": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_YrxqWC": {
+      "type": "text-with-text",
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "",
+        "left_content": "",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "",
+        "right_liquid": "",
+        "right_show_icon_boxes": false,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "boxed",
+        "background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_hTfy7A": {
+      "type": "image-with-text-overlay",
+      "custom_css": [
+        "img {object-position: right;}",
+        ".h2 {font-size: var(--heading-h1-font-size); margin-block-end: 24px;}",
+        ".button {font-size: 16px;}",
+        "@media screen and (max-width: 740px) {.image-overlay__content-wrapper {padding-block: 40px; } .content-box {margin-inline: auto; text-align: center; }}"
+      ],
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/newsletter_1.png",
+        "subheading": "",
+        "title": "Shop Now",
+        "content": "",
+        "button_text": "Visit Shop",
+        "button_link": "shopify://collections/all",
+        "link_style": "button",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_left",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "newsletter_WCFibJ": {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
+        "heading": "Sign up with your email to get a code for",
+        "highlight": "10% OFF",
+        "content": "<p>Applicable for your first order only.</p>",
+        "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
+        "text_background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_testimonials_MdUDd3": {
+      "type": "featured-testimonials",
+      "name": "Featured testimonials",
+      "settings": {
+        "subheading": "",
+        "title": "Customer Testimonials",
+        "content": "",
+        "testimonials": [
+          "john-a",
+          "ashley-s",
+          "krista-h",
+          "robert-c-dc-cfm",
+          "susan-huggins",
+          "jeanne-wilson-nd-rcpc"
+        ],
+        "stack_testimonials": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "featured_blogs_dErALb",
+    "text_with_text_YrxqWC",
+    "image_with_text_overlay_hTfy7A",
+    "newsletter_WCFibJ",
+    "featured_testimonials_MdUDd3"
+  ]
+}

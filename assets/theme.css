@@ -14581,3 +14581,30 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
     padding: 48px 40px;
   }
 }
+
+/* Featured Article */
+.featured-article-wrapper img {
+  margin-block: 0;
+}
+
+.featured-article-wrapper .h2 {
+  max-width: 100%;
+  margin-block-start: 36px;
+  margin-block-end: 8px;
+}
+
+.featured-article-wrapper .content {
+  font-size: 14px;
+  line-height: 1.3;
+  position: relative;
+}
+
+.featured-article-wrapper .content::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, #f9f9f9, transparent);
+  position: absolute;
+  left: 0;
+  top: 15px;
+}
