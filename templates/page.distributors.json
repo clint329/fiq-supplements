@@ -28,7 +28,7 @@
             "subheading": "",
             "breadcrumb": "",
             "title": "Find our products a little closer to home",
-            "content": "<p>We have partnered with some of the best online natural health stores around the world so you can always access the best pricing and shipping available in your country.<br/><br/><em>* Note <br/>It’s not always possible for Distributors stock our entire supplement range. Please check their websites for availability and pricing. Feel free to contact them directly with any queries or to request your favorite products.</em></p>",
+            "content": "<p>We have partnered with some of the best online natural health stores around the world so you can always access the best pricing and shipping available in your country.</p><p><em>* Note It’s not always possible for Distributors stock our entire supplement range. Please check their websites for availability and pricing. Feel free to contact them directly with any queries or to request your favorite products.</em></p>",
             "button_text": "",
             "button_link": ""
           }
@@ -39,7 +39,9 @@
       ],
       "custom_css": [
         "section {margin: 0;}",
-        ".h3 {max-width: 100%;}"
+        ".h3 {max-width: 100%;}",
+        "p:not(:last-child) {max-width: 500px;}",
+        "em {font-size: 12px; color: #797f88; margin-top: 35px; letter-spacing: 0.5px; line-height: 17px; display: block; font-style: normal;}"
       ],
       "name": "Image with text",
       "settings": {
@@ -62,12 +64,14 @@
         "section {margin-block-start: calc(var(--vertical-breather) * 2);}",
         ".text-container {padding: 8px 0;}",
         "h3 {max-width: 100%;}",
+        ".button {min-width: 200px;}",
+        ".button-wrapper {margin-block-start: 24px;}",
         "@media screen and (min-width: 1000px) {.text-container {padding-inline-start: 0; padding-inline-end: 10px; }}"
       ],
       "name": "Text with text",
       "settings": {
         "left_subheading": "",
-        "left_title": "Let’s just be honest…",
+        "left_title": "Looking to become a Distributor?",
         "left_content": "",
         "left_liquid": "",
         "left_show_icon_boxes": false,
@@ -75,12 +79,32 @@
         "left_button_link": "",
         "right_subheading": "",
         "right_title": "",
-        "right_content": "<p>The supplements industry is plagued with misinformation that hurts people and makes it harder for doctors with actual experience and good intent to make a difference in people’s lives.</p>",
+        "right_content": "<p>Check your eligibility and register for exclusive wholesale pricing (Active licensed health professionals only).</p>",
         "right_liquid": "",
         "right_show_icon_boxes": false,
-        "right_button_text": "",
-        "right_button_link": "",
+        "right_button_text": "Contact Us",
+        "right_button_link": "shopify://pages/contact-us",
         "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "distributors_d9P8y4": {
+      "type": "distributors",
+      "name": "Distributors",
+      "settings": {
+        "distributors": [
+          "inspired-solutions",
+          "healthfitters",
+          "kimi-kim",
+          "aim-for-wellness",
+          "innate-nutrition-wellness",
+          "your-health-basket",
+          "supporting-balance",
+          "naturshopen"
+        ],
         "background": "rgba(0,0,0,0)",
         "text_color": "rgba(0,0,0,0)",
         "button_background": "rgba(0,0,0,0)",
@@ -132,6 +156,7 @@
     "main",
     "image_with_text_WCiJwf",
     "text_with_text_NXEmHj",
+    "distributors_d9P8y4",
     "newsletter_F3HWiJ",
     "featured_testimonials_qX9JQ7"
   ]
