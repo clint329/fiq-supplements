@@ -1,0 +1,138 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_WCiJwf": {
+      "type": "image-with-text",
+      "blocks": {
+        "item_f3QbPA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_1746_1.png",
+            "tab_label": "Item",
+            "subheading": "",
+            "breadcrumb": "",
+            "title": "Find our products a little closer to home",
+            "content": "<p>We have partnered with some of the best online natural health stores around the world so you can always access the best pricing and shipping available in your country.<br/><br/><em>* Note <br/>It’s not always possible for Distributors stock our entire supplement range. Please check their websites for availability and pricing. Feel free to contact them directly with any queries or to request your favorite products.</em></p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_f3QbPA"
+      ],
+      "custom_css": [
+        "section {margin: 0;}",
+        ".h3 {max-width: 100%;}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "reveal_on_scroll": true,
+        "is_hero": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "text_with_text_NXEmHj": {
+      "type": "text-with-text",
+      "custom_css": [
+        "section {margin-block-start: calc(var(--vertical-breather) * 2);}",
+        ".text-container {padding: 8px 0;}",
+        "h3 {max-width: 100%;}",
+        "@media screen and (min-width: 1000px) {.text-container {padding-inline-start: 0; padding-inline-end: 10px; }}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "Let’s just be honest…",
+        "left_content": "",
+        "left_liquid": "",
+        "left_show_icon_boxes": false,
+        "left_button_text": "",
+        "left_button_link": "",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "<p>The supplements industry is plagued with misinformation that hurts people and makes it harder for doctors with actual experience and good intent to make a difference in people’s lives.</p>",
+        "right_liquid": "",
+        "right_show_icon_boxes": false,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter_F3HWiJ": {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
+        "heading": "Sign up with your email to get a code for",
+        "highlight": "10% OFF",
+        "content": "<p>Applicable for your first order only.</p>",
+        "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
+        "text_background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_testimonials_qX9JQ7": {
+      "type": "featured-testimonials",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Featured testimonials",
+      "settings": {
+        "subheading": "",
+        "title": "Customer Testimonials",
+        "content": "",
+        "testimonials": [
+          "john-a",
+          "ashley-s",
+          "krista-h",
+          "robert-c-dc-cfm",
+          "susan-huggins",
+          "jeanne-wilson-nd-rcpc"
+        ],
+        "stack_testimonials": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_WCiJwf",
+    "text_with_text_NXEmHj",
+    "newsletter_F3HWiJ",
+    "featured_testimonials_qX9JQ7"
+  ]
+}
