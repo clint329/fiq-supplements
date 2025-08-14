@@ -6538,7 +6538,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .article-list {
   --article-list-row-gap: 40px;
-  --article-list-column-gap: var(--container-gutter);
+  --article-list-column-gap: 10px;
   gap: var(--article-list-row-gap) var(--article-list-column-gap);
   display: grid;
 }
@@ -6625,6 +6625,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   max-width: 668px;
 }
 
+.article-list--stacked {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
 @media screen and (max-width: 999px) {
   .article-list--scrollable .article-item:not(:only-child) {
     scroll-snap-align: center;
@@ -6653,7 +6657,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 @media screen and (min-width: 1000px) {
   .article-list {
     --article-list-row-gap: 48px;
-    --article-list-column-gap: 48px;
+    --article-list-column-gap: 10px;
   }
 
   .article-list + .pagination {
@@ -6697,10 +6701,6 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 }
 
 @media screen and (min-width: 1200px) {
-  .article-list {
-    margin-inline: calc(var(--grid-column-width)  + var(--grid-gap));
-  }
-
   .article-list--collage {
     column-gap: 70px;
   }
