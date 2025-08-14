@@ -23,7 +23,8 @@
   <nav aria-label="{{ 'general.breadcrumb.title' | t }}" class="breadcrumb breadcrumb--floating text--xsmall text--subdued hidden-pocket">
     <ol class="breadcrumb__list" role="list">
       <li class="breadcrumb__item">
-        <a class="breadcrumb__link" href="{{ routes.root_url }}">{{ 'general.breadcrumb.home' | t }}</a>
+        {% comment %} <a class="breadcrumb__link" href="{{ routes.root_url }}">{{ 'general.breadcrumb.home' | t }}</a> {% endcomment %}
+        <a class="breadcrumb__link" href="/pages/blog">Educational Resource Center</a>
       </li>
 
       <li class="breadcrumb__item">
@@ -36,26 +37,24 @@
     </ol>
   </nav>
 
-  {%- if article.image -%}
-    {%- comment -%}Performance note: this image must not be lazyloaded as it contributes to the LCP{%- endcomment -%}
-    <div class="article__image-wrapper {% if article.image.aspect_ratio >= 1 %}article__image-wrapper--square{% else %}article__image-wrapper--tall{% endif %}">
-      {%- capture sizes -%}(max-width: 740px) 100vw, {% if article.image.aspect_ratio >= 1 %}50vw{% else %}37.5vw{% endif %}{%- endcapture -%}
-      {{ article.image | image_url: width: 1500 | image_tag: sizes: sizes, widths: '200,300,400,500,600,700,800,900,1000,1100,1200,1300,1400,1500', class: 'article__image', reveal: true }}
+  <div class="article__header-content">
+    <div class="container container--small">
+      <h1 class="article__title heading h1">{{ article.title }}</h1>
+
+      <a class="article__category" href="{{ blog.url }}">{{- blog.title -}}</a>
+      {%- assign blog_icon = blog.metafields.custom.icon -%}
+      {%- if blog_icon -%}
+        {{- blog_icon | image_url: width: blog_icon.width | image_tag: loading: 'lazy', sizes: '40px', class: 'article-category__icon' -}}
+      {%- endif -%}    
+
+      {%- if article.image -%}
+        {%- comment -%}Performance note: this image must not be lazyloaded as it contributes to the LCP{%- endcomment -%}
+        <div class="article__image-wrapper">
+          {%- capture sizes -%}(max-width: 740px) 100vw, {% if article.image.aspect_ratio >= 1 %}50vw{% else %}37.5vw{% endif %}{%- endcapture -%}
+          {{ article.image | image_url: width: 1500 | image_tag: sizes: sizes, widths: '200,300,400,500,600,700,800,900,1000,1100,1200,1300,1400,1500', class: 'article__image', reveal: true }}
+        </div>
+      {%- endif -%}
     </div>
-  {%- endif -%}
-
-  <div class="article__header-content text-container">
-    {%- if section.settings.show_category and article.tags.size > 0 -%}
-      <a href="{{ blog.url }}/tagged/{{ article.tags.first | handle }}" class="article__category heading heading--small">{{ article.tags.first }}</a>
-    {%- endif -%}
-
-    <h1 class="article__title heading h1">{{ article.title }}</h1>
-
-    {%- if article.excerpt != blank -%}
-      <div class="article__excerpt text--large">
-        {{- article.excerpt -}}
-      </div>
-    {%- endif -%}
   </div>
 </blog-post-header>
 

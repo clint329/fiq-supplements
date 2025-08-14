@@ -1,3 +1,21 @@
+<style>
+  #shopify-section-{{ section.id }} {
+    --section-products-per-row: 1;
+  }
+
+  @media screen and (min-width: 741px) {
+    #shopify-section-{{ section.id }} {
+      --section-products-per-row: 3;
+    }
+  }
+
+  @media screen and (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --section-products-per-row: 3;
+    }
+  }
+</style>
+
 <section>
   <div class="article">
     <div class="article__main-part">
@@ -34,49 +52,18 @@
         </blog-post-navigation>
       {%- endif -%}
 
-      <div class="container">
+      <div class="container container--small">
         <div class="article__inner">
           {%- capture blog_post_info -%}
-            <div class="article__meta">
-              {%- if section.settings.show_author -%}
-                <span class="article__meta-item article__author">{{ 'article.general.written_by' | t: author: article.author }}</span>
-              {%- endif -%}
-
-              {%- if section.settings.show_date -%}
-                <time class="article__meta-item article__date">{{ article.published_at | date: format: 'abbreviated_date' }}</time>
-              {%- endif -%}
-
-              {%- if article.comments_enabled? -%}
-                <a href="#blog-post-{{ article.id }}-comments" data-smooth-scroll class="article__meta-item article__comments-count text--subdued link icon-text">
-                  {%- render 'icon' with 'comment' -%}
-                  {{- 'article.comments.comments_count' | t: count: article.comments_count -}}
-                </a>
-              {%- endif -%}
-            </div>
-
-            {%- if article.tags.size > 0 -%}
-              <div class="article__tags">
-                <span class="article__tags-label heading heading--small">{{ 'article.general.tags' | t }}</span>
-
-                <ul class="article__tags-list list--unstyled" role="list">
-                  {%- for tag in article.tags -%}
-                    <li class="article__tags-item" role="listitem">
-                      <a href="{{ blog.url }}/tagged/{{ tag | handle }}" class="text--subdued link">{{ tag }}</a>
-                    </li>
-                  {%- endfor -%}
-                </ul>
-              </div>
-            {%- endif -%}
-
             {%- if section.settings.show_share_buttons -%}
               {%- assign share_url = shop.url | append: article.url -%}
               {%- assign twitter_text = article.title | url_param_escape -%}
               {%- assign pinterest_description = article.excerpt_or_content | strip_html | truncatewords: 15 | url_param_escape -%}
               {%- assign pinterest_image = article.image | image_url: width: 800 | prepend: 'https:' -%}
 
-              <button type="button" is="share-toggle-button" share-url="{{ share_url | escape }}" share-title="{{ article.title | escape }}" class="article__share text--subdued link hidden-tablet-and-up" aria-controls="mobile-share-buttons-{{ section.id }}" aria-expanded="false">{{ 'article.general.share' | t }}</button>
+              <button type="button" is="share-toggle-button" share-url="{{ share_url | escape }}" share-title="{{ article.title | escape }}" class="article__share text--subdued link hidden-phone hidden-tablet-and-up" aria-controls="mobile-share-buttons-{{ section.id }}" aria-expanded="false">{{ 'article.general.share' | t }}</button>
 
-              <popover-content id="mobile-share-buttons-{{ section.id }}" class="popover hidden-tablet-and-up">
+              <popover-content id="mobile-share-buttons-{{ section.id }}" class="popover hidden-phone hidden-tablet-and-up">
                 <span class="popover__overlay"></span>
 
                 <header class="popover__header">
@@ -106,42 +93,117 @@
                 </div>
               </popover-content>
 
-              <div class="article__share hidden-phone">
-                <span class="article__share-label">{{ 'article.general.share' | t }}</span>
+              <div class="article__share">
+                <span class="article__share-label">Share This Article</span>
 
                 <div class="article__share-button-list" role="list">
-                  <a class="article__share-button-item article__share-button-item--facebook tap-area" href="https://www.facebook.com/sharer.php?u={{ share_url }}" target="_blank" rel="noopener" role="listitem" aria-label="{{ 'general.social.facebook_share' | t }}">
-                    {%- render 'icon' with 'facebook' -%}
-                  </a>
-
-                  <a class="article__share-button-item article__share-button-item--pinterest tap-area" href="https://pinterest.com/pin/create/button/?url={{ share_url }}{% if pinterest_image != blank %}&media={{ pinterest_image }}{% endif %}&description={{ pinterest_description }}" target="_blank" rel="noopener" role="listitem" aria-label="{{ 'general.social.pinterest_pin' | t }}">
-                    {%- render 'icon' with 'pinterest' -%}
+                  <a class="article__share-button-item article__share-button-item--linkedin tap-area" href="https://www.linkedin.com/shareArticle?mini=true&url={{ share_url }}{% if twitter_text != blank %}&title={{twitter_text}}{% endif %}" target="_blank" rel="noopener" role="listitem" aria-label="Share on LinkedIn">
+                    {%- render 'icon' with 'linkedin', width: 20, height: 20 -%}
                   </a>
 
                   <a class="article__share-button-item article__share-button-item--twitter tap-area" href="https://twitter.com/intent/tweet?{% if twitter_text != blank %}text={{twitter_text}}&{% endif %}url={{ share_url }}" target="_blank" rel="noopener" role="listitem" aria-label="{{ 'general.social.twitter_tweet' | t }}">
                     {%- render 'icon' with 'twitter' -%}
                   </a>
 
-                  <a class="article__share-button-item article__share-button-item--mail tap-area" href="mailto:?&subject={{ article.title | escape }}&body={{ share_url }}" role="listitem" aria-label="{{ 'general.social.email_share' | t }}">
-                    {%- render 'icon' with 'share' -%}
+                  <a class="article__share-button-item article__share-button-item--facebook tap-area" href="https://www.facebook.com/sharer.php?u={{ share_url }}" target="_blank" rel="noopener" role="listitem" aria-label="{{ 'general.social.facebook_share' | t }}">
+                    {%- render 'icon' with 'facebook', width: 11, height: 22 -%}
                   </a>
                 </div>
               </div>
             {%- endif -%}
           {%- endcapture -%}
 
-          {%- if blog_post_info != blank -%}
-            <div class="article__info">
-              {{- blog_post_info -}}
-            </div>
-          {%- endif -%}
-
           <div class="article__content">
-            <div class="rte" {{ block.shopify_attributes }}>
+            <div class="rte">
               {{- article.content -}}
             </div>
+
+            {%- if blog_post_info != blank -%}
+              <div class="article__info">
+                {{- blog_post_info -}}
+              </div>
+            {%- endif -%}
           </div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section__color-wrapper">
+    <div class="container featured-collections__container">
+      <header class="section__header section__header--left section__header--tight">
+        <div class="text-container">
+          <h3 class="heading h3">Related Articles</h3>
+        </div>
+      </header>
+
+      <div class="featured-collections">
+        <product-list {% if settings.stagger_products_apparition %}stagger-apparition{% endif %} class="product-list product-list--center">
+          <div class="scroller">
+            <div class="product-list__inner product-list__inner--scroller hide-scrollbar">
+              {%- for related_article in blog.articles limit: 15 -%}
+                {%- unless related_article.id == article.id -%}
+                  {%- assign blog_icon = blog.metafields.custom.icon -%}
+  
+                  <product-item class="product-item article-item" {% if settings.stagger_products_apparition %}reveal{% endif %}>
+                    <div class="product-item-meta article-item-meta">
+                      {%- if blog_icon -%}
+                        <a href="{{ related_article.url }}" data-instant class="article-item-meta__icon">
+                          {{- blog_icon | image_url: width: blog_icon.width | image_tag: loading: 'lazy', sizes: '40px', class: 'article-item__icon' -}}
+                        </a>
+                      {%- endif -%}
+  
+                      <a href="{{ related_article.url }}" data-instant class="product-item-meta__title">
+                        <h3 class="heading text--normal">{{ related_article.title }}</h3>
+                      </a>
+  
+                      {%- if related_article.excerpt_or_content != blank -%}
+                        <div class="article-item__excerpt text--xsmall">
+                          {{- related_article.excerpt_or_content | strip_html | truncate: 300 -}}
+                        </div>
+                      {%- endif -%}
+  
+                      <a class="article-item__read-more text--xsmall" href="{{ related_article.url }}">Read More</a>
+                    </div>
+                  </product-item>
+                {%- endunless -%}
+              {%- else -%}
+                {%- assign smallest_image_aspect_ratio = 1 -%}
+
+                {%- for i in (1..15) -%}
+                  {%- capture product_image -%}product-{% cycle '1', '2', '3', '4', '5' %}{% endcapture %}
+                  {%- render 'product-item-placeholder', product_image: product_image, show_cta: section.settings.show_cta, reveal: settings.stagger_products_apparition -%}
+                {%- endfor -%}
+              {%- endfor -%}
+            </div>
+          </div>
+
+          {%- if blog.articles_count == 0 -%}
+            {%- assign articles_shown = 15 -%}
+          {%- else -%}
+            {%- assign articles_shown = blog.articles_count | default: 15 | at_most: 15 -%}
+          {%- endif -%}
+
+          {%- if articles_shown > 3 -%}
+            {%- if smallest_image_aspect_ratio == 0 -%}
+              {%- assign smallest_image_aspect_ratio = 1 -%}
+            {%- endif -%}
+
+            <prev-next-buttons class="product-list__prev-next hidden-pocket" style="--smallest-image-aspect-ratio: {{ smallest_image_aspect_ratio }}">
+              <button class="product-list__arrow prev-next-button prev-next-button--prev" disabled>
+                <span class="visually-hidden">{{ 'general.accessibility.previous' | t }}</span>
+                {%- render 'icon' with 'nav-arrow-left', block: true, direction_aware: true -%}
+              </button>
+
+              <button class="product-list__arrow prev-next-button prev-next-button--next">
+                <span class="visually-hidden">{{ 'general.accessibility.next' | t }}</span>
+                {%- render 'icon' with 'nav-arrow-right', block: true, direction_aware: true -%}
+              </button>
+            </prev-next-buttons>
+          {%- endif -%}
+        </product-list>
       </div>
     </div>
   </div>
