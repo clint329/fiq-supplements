@@ -1,0 +1,320 @@
+{%- if section.settings.background_type == 'boxed' -%}
+  {%- assign is_boxed = true -%}
+{%- else -%}
+  {%- assign is_boxed = false -%}
+{%- endif -%}
+
+<style>
+  #shopify-section-{{ section.id }} {
+    {%- if section.settings.text_color == 'rgba(0,0,0,0)' -%}
+      {%- assign heading_color = settings.heading_color -%}
+      {%- assign text_color = settings.text_color -%}
+    {%- else -%}
+      {%- assign heading_color = section.settings.text_color -%}
+      {%- assign text_color = section.settings.text_color -%}
+    {%- endif -%}
+
+    {%- if section.settings.button_background == 'rgba(0,0,0,0)' -%}
+      {%- assign button_background = settings.primary_button_background -%}
+    {%- else -%}
+      {%- assign button_background = section.settings.button_background -%}
+    {%- endif -%}
+
+    {%- if section.settings.button_text_color == 'rgba(0,0,0,0)' -%}
+      {%- assign button_text_color = settings.primary_button_text_color -%}
+    {%- else -%}
+      {%- assign button_text_color = section.settings.button_text_color -%}
+    {%- endif -%}
+
+    --heading-color: {{ heading_color.red }}, {{ heading_color.green }}, {{ heading_color.blue }};
+    --text-color: {{ text_color.red }}, {{ text_color.green }}, {{ text_color.blue }};
+    --primary-button-background: {{ button_background.red }}, {{ button_background.green }}, {{ button_background.blue }};
+    --primary-button-text-color: {{ button_text_color.red }}, {{ button_text_color.green }}, {{ button_text_color.blue }};
+
+    --section-overlay-color: {{ section.settings.overlay_color.red }}, {{ section.settings.overlay_color.green }}, {{ section.settings.overlay_color.blue }};
+    --section-overlay-opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};
+  }
+</style>
+
+<section class="section {% unless is_boxed %}section--flush{% endunless %}" id="rcp-guide-{{- section.settings.anchor | escape -}}">
+  <div {% if is_boxed %}class="container"{% endif %}>
+    {%- assign image = section.settings.image -%}
+    {%- assign image_aspect_ratio = image.aspect_ratio | default: 2.63 -%}
+
+    <image-with-text-overlay {% if section.settings.reveal_on_scroll %}reveal-on-scroll{% endif %} class="image-overlay image-overlay--{{ section.settings.section_height }}" {% if section.settings.section_height == 'auto' %}style="--image-aspect-ratio: {{ image_aspect_ratio }}"{% endif %}>
+      <div class="image-overlay__image-wrapper" {% if section.settings.section_height == 'auto' %}style="padding-bottom: {{ 100.0 | divided_by: image_aspect_ratio }}%"{% endif %}>
+        {%- if image != blank -%}
+          {%- if section.settings.reveal_on_scroll -%}
+            {{- image | image_url: width: image.width | image_tag: loading: 'lazy', widths: '600,700,800,1000,1200,1400,1600,1800,2000,2200,2400,2600,2800,3000', reveal: true, class: 'image-overlay__image' -}}
+          {%- else -%}
+            {{- image | image_url: width: image.width | image_tag: loading: 'lazy', widths: '600,700,800,1000,1200,1400,1600,1800,2000,2200,2400,2600,2800,3000', class: 'image-overlay__image' -}}
+          {%- endif -%}
+        {%- else -%}
+          {%- capture image_classes -%}image-overlay__image image-overlay__image--placeholder image-overlay__image--{{ section.settings.section_height }}{%- endcapture -%}
+
+          {%- if section.settings.reveal_on_scroll -%}
+            {{- 'lifestyle-1' | placeholder_svg_tag: image_classes | replace: '<svg', '<svg reveal' -}}
+          {%- else -%}
+            {{- 'lifestyle-1' | placeholder_svg_tag: image_classes -}}
+          {%- endif -%}
+        {%- endif -%}
+      </div>
+
+      {%- capture section_content -%}
+        <div class="image-overlay__content-wrapper rcp__guide-wrapper">
+          <div class="image-overlay__content text-container">
+            {%- if section.settings.title != blank -%}
+              <h3 class="heading h1">
+                <split-lines {% if section.settings.reveal_on_scroll %}reveal{% endif %}>{{ section.settings.title | escape }}</split-lines>
+              </h3>
+            {%- endif -%}
+
+            {%- if section.settings.content != blank -%}
+              <div class="image-overlay__text-container" {% if section.settings.reveal_on_scroll %}reveal{% endif %}>
+                {{- section.settings.content -}}
+              </div>
+            {%- endif -%}
+          </div>
+
+          <div class="form__content">
+            {%- if section.settings.form_badge != blank -%}
+              <p class="form-badge">{{- section.settings.form_badge | escape -}}</p>
+            {%- endif -%}
+
+            <div class="form-header">
+              {%- if section.settings.form_image != blank -%}
+                {{- section.settings.form_image | image_url: width: section.settings.form_image.width | image_tag: loading: 'lazy', widths: '50,100,200,400', class: 'form__image' -}}
+              {%- endif -%}
+              {%- if section.settings.form_title != blank -%}
+                <h3 class="heading h3">
+                  <split-lines {% if section.settings.reveal_on_scroll %}reveal{% endif %}>{{ section.settings.form_title | escape }}</split-lines>
+                </h3>
+              {%- endif -%}
+            </div>
+
+            {%- if section.settings.form_content != blank -%}
+              <div class="form-content">
+                {{- section.settings.form_content -}}
+              </div>
+            {%- endif -%}
+
+            {%- assign form_id = 'guide-form-' | append: section.id -%}
+
+            {%- form 'customer', id: form_id, class: 'form guide__form' -%}
+              {%- if form.posted_successfully? -%}
+                <script>
+                  window.addEventListener('DOMContentLoaded', () => {
+                    if (history.scrollRestoration) {
+                      history.scrollRestoration = 'manual'; // Prevent the browser to scroll on captcha page
+                    }
+
+                    document.getElementById('shopify-section-{{ section.id }}').scrollIntoView();
+                  });
+                </script>
+
+                <div class="form__banner banner banner--success">
+                  <span class="banner__ribbon">{% render 'icon' with 'form-success' %}</span>
+                  <p class="banner__content">Thank you for submitting your details. Please check your email for a copy of the <strong>RCP Quick Start Guide</strong>. Please allow up to 15 minutes for it to arrive. Also remember to check your Junk/Spam folder. If you have any issues accessing the guide, please contact us.</p>
+                </div>
+              {%- else -%}
+                {%- if form.errors -%}
+                  <div class="form__banner banner banner--error">
+                    <span class="banner__ribbon">{% render 'icon' with 'form-error' %}</span>
+                    <p class="banner__content">{{ form.errors.messages['email'] }}</p>
+                  </div>
+                {%- endif -%}
+
+                <input type="hidden" name="contact[tags]" value="rcp_guide">
+                <input type="hidden" name="customer[accepts_marketing]" value="true">
+                <input type="hidden" name="contact[context]" value="{{ form_id }}">
+
+                <div class="input">
+                  <input id="rcp[{{ section.id }}][contact][name]" type="text" class="input__field {% if customer.name != blank %}is-filled{% endif %}" name="contact[name]" aria-label="{{ 'contact.form.name' | t }}" required {% if customer %}value="{{ customer.name }}"{% endif %}>
+                  <label for="rcp[{{ section.id }}][contact][name]" class="input__label">{{ 'contact.form.name' | t }}</label>
+                </div>
+
+                <div class="input">
+                  <input id="rcp[{{ section.id }}][contact][email]" type="email" class="input__field {% if customer.email != blank %}is-filled{% endif %}" name="contact[email]" aria-label="{{ 'contact.form.email' | t }}" required {% if customer %}value="{{ customer.email }}"{% endif %}>
+                  <label for="rcp[{{ section.id }}][contact][email]" class="input__label">{{ 'contact.form.email' | t }}</label>
+                </div>
+
+                <div class="input">
+                  <button type="submit" is="loader-button" class="button button--primary">{% render 'icon' with 'download' %} Download Guide</button>
+                </div>
+              {%- endif -%}
+            {%- endform -%}
+
+            {%- if section.settings.form_notice != blank -%}
+              <p class="form-notice">{{- section.settings.form_notice -}}</p>
+            {%- endif -%}
+          </div>
+        </div>
+      {%- endcapture -%}
+
+      <div {% if is_boxed %}style="width: 100%"{% else %}class="container"{% endif %}>
+        {{- section_content -}}
+      </div>
+    </image-with-text-overlay>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "RCP Guide",
+  "class": "shopify-section--rcp-guide",
+  "disabled_on": {
+    "groups": ["header", "custom.overlay"]
+  },
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "reveal_on_scroll",
+      "label": "Reveal on scroll",
+      "info": "Show animation when section becomes visible.",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "anchor",
+      "label": "Anchor"
+    },
+    {
+      "type": "select",
+      "id": "section_height",
+      "label": "Section height",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Original image ratio"
+        },
+        {
+          "value": "small",
+          "label": "Small"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "large",
+          "label": "Large"
+        }
+      ],
+      "info": "Choose \"Original image ratio\" to not cut images. [Learn more](https://help.shopify.com/en/manual/online-store/images/theme-images#best-practices-for-slideshows-and-full-width-images)",
+      "default": "auto"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image",
+      "info": "2000 x 980px .jpg recommended"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Get to the root cause of health"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Content",
+      "default": "<p>Your turn-key guide to living with more energy, focus and vitality</p>"
+    },
+    {
+      "type": "header",
+      "content": "Form"
+    },
+    {
+      "type": "text",
+      "id": "form_badge",
+      "label": "Badge",
+      "default": "FREE"
+    },
+    {
+      "type": "image_picker",
+      "id": "form_image",
+      "label": "Image",
+      "info": "200 x 100px .png recommended"
+    },
+    {
+      "type": "text",
+      "id": "form_title",
+      "label": "Heading",
+      "default": "RCP Quick Start Guide"
+    },
+    {
+      "type": "richtext",
+      "id": "form_content",
+      "label": "Content",
+      "default": "<p>Discover what you can STOP & START doing right now to improve your health at the cellular level with our FREE downloadable RCP Quick Start Guide.</p>"
+    },
+    {
+      "type": "text",
+      "id": "form_notice",
+      "label": "Notice",
+      "default": "We hate SPAM too! We will not share your information or bombard you with promotion emails."
+    },
+    {
+      "type": "select",
+      "id": "background_type",
+      "label": "Background",
+      "options": [
+        {
+          "value": "full_width",
+          "label": "Full width"
+        },
+        {
+          "value": "boxed",
+          "label": "Boxed"
+        }
+      ],
+      "default": "full_width"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button background",
+      "default": "#016592"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "overlay_color",
+      "label": "Overlay",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Overlay opacity",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "RCP Guide",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

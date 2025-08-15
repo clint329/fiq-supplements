@@ -17,6 +17,55 @@
         "page_width": "medium"
       }
     },
+    "rcp_guide_aYKcnf": {
+      "type": "rcp-guide",
+      "custom_css": [
+        "section {margin-block: 0;}"
+      ],
+      "name": "RCP Guide",
+      "settings": {
+        "reveal_on_scroll": true,
+        "anchor": "",
+        "section_height": "medium",
+        "image": "shopify://shop_images/5258cd13fa6a39705b8b5e1807474e8a.png",
+        "title": "Get to the root cause of health",
+        "content": "<p>Your turn-key guide to living with more energy, focus and vitality</p>",
+        "form_badge": "FREE",
+        "form_image": "shopify://shop_images/image_53_1.png",
+        "form_title": "RCP Quick Start Guide",
+        "form_content": "<p>Discover what you can STOP & START doing right now to improve your health at the cellular level with our FREE downloadable RCP Quick Start Guide.</p>",
+        "form_notice": "We hate SPAM too! We will not share your information or bombard you with promotion emails.",
+        "background_type": "boxed",
+        "text_color": "#ffffff",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rcp_guide_gAD6ha": {
+      "type": "rcp-guide",
+      "name": "RCP Guide",
+      "settings": {
+        "reveal_on_scroll": true,
+        "anchor": "bottom",
+        "section_height": "medium",
+        "image": "shopify://shop_images/5258cd13fa6a39705b8b5e1807474e8a.png",
+        "title": "Get to the root cause of health",
+        "content": "<p>Your turn-key guide to living with more energy, focus and vitality</p>",
+        "form_badge": "FREE",
+        "form_image": "shopify://shop_images/image_53_1.png",
+        "form_title": "RCP Quick Start Guide",
+        "form_content": "<p>Discover what you can STOP & START doing right now to improve your health at the cellular level with our FREE downloadable RCP Quick Start Guide.</p>",
+        "form_notice": "We hate SPAM too! We will not share your information or bombard you with promotion emails.",
+        "background_type": "boxed",
+        "text_color": "#ffffff",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
     "image_with_text_WCiJwf": {
       "type": "image-with-text",
       "blocks": {
@@ -294,6 +343,8 @@
   },
   "order": [
     "main",
+    "rcp_guide_aYKcnf",
+    "rcp_guide_gAD6ha",
     "image_with_text_WCiJwf",
     "image_with_text_overlay_WYd9aj",
     "text_with_text_NXEmHj",

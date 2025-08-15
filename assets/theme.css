@@ -14739,3 +14739,120 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
     padding: 24px 32px;
   }
 }
+
+/* RCP Guide */
+.rcp__guide-wrapper {
+  padding: 16px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.rcp__guide-wrapper .text-container {
+  width: 100%;
+  padding-block: 32px;
+}
+
+.rcp__guide-wrapper .h1 {
+  letter-spacing: 0;
+  line-height: 1.2;
+  margin-block-end: 12px;
+  max-width: 500px;
+}
+
+.rcp__guide-wrapper .image-overlay__text-container {
+  margin-block-start: 10px;
+}
+
+.rcp__guide-wrapper .form__content {
+  --heading-color: 32, 42, 57;
+  --text-color: 32, 42, 57;
+  width: 100%;
+  padding: 16px;
+  position: relative;
+  background-color: rgb(var(--background));
+  color: rgb(var(--text-color));
+}
+
+.rcp__guide-wrapper .form-badge {
+  background: rgb(var(--product-on-sale-accent));
+  padding: 7px 25px;
+  border-top-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  color: rgb(var(--background));
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+  position: absolute;
+  right: 13px;
+  top: 13px;
+}
+
+.rcp__guide-wrapper .form-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-block-end: 16px;
+}
+
+.rcp__guide-wrapper .form__image {
+  display: none;
+}
+
+.rcp__guide-wrapper .form__content .h3 {
+  margin: 0;
+  padding-inline-end: 90px;
+}
+
+.rcp__guide-wrapper .guide__form {
+  margin-block-start: 40px;
+}
+
+.rcp__guide-wrapper .guide__form .icon--download {
+  margin-inline-end: 8px;
+}
+
+.rcp__guide-wrapper .form-notice {
+  margin-block-start: 40px;
+  font-size: 12px;
+  letter-spacing: .4px;
+  color: #797F88;
+}
+
+@media screen and (min-width: 741px) {
+  .rcp__guide-wrapper {
+    flex-direction: row;
+    padding: 24px;
+  }
+
+  .rcp__guide-wrapper .text-container {
+    max-width: 50%;
+    flex-basis: 50%;
+    padding-block: 0;
+  }
+
+  .rcp__guide-wrapper .form__content {
+    max-width: 50%;
+    flex-basis: 50%;
+    padding: 32px;
+    margin-inline-start: 24px;
+  }
+
+  .rcp__guide-wrapper .form-header {
+    align-items: center;
+  }
+
+  .rcp__guide-wrapper .form__image {
+    display: block;
+  }
+
+  .rcp__guide-wrapper .form__content .h3 {
+    padding: 0;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .rcp__guide-wrapper {
+    padding: 40px;
+  }
+}
