@@ -6736,6 +6736,107 @@ focus-trap/dist/focus-trap.esm.js:
       }
     }
   });
+
+  // Smooth scroll for table of contents links
+  documentDelegate.on("click", ".table-of-contents__link", (event, target) => {
+    const href = target.getAttribute('href');
+    if (href && href.startsWith('#') && href.length > 1) {
+      const elementToScroll = document.querySelector(href);
+      if (elementToScroll) {
+        event.preventDefault();
+        const stickyHeaderOffset = getStickyHeaderOffset();
+        const elementPosition = elementToScroll.getBoundingClientRect().top + window.pageYOffset;
+        const offsetPosition = elementPosition - stickyHeaderOffset;
+        
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: "smooth"
+        });
+      }
+    }
+  });
+})();
+
+// Table of Contents Scroll Spy
+(() => {
+  const updateActiveTableOfContentsLink = () => {
+    const tocLinks = document.querySelectorAll('.table-of-contents__link');
+    if (tocLinks.length === 0) return;
+
+    const stickyHeaderOffset = getStickyHeaderOffset();
+    const scrollPosition = window.scrollY + stickyHeaderOffset + 50; // 50px buffer for better UX
+    
+    let activeLink = null;
+    
+    // Find the current section in view
+    tocLinks.forEach(link => {
+      const href = link.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        const targetElement = document.querySelector(href);
+        if (targetElement) {
+          const elementTop = targetElement.offsetTop;
+          const elementBottom = elementTop + targetElement.offsetHeight;
+          
+          // Check if the element is in the viewport
+          if (scrollPosition >= elementTop && scrollPosition < elementBottom) {
+            activeLink = link;
+          }
+        }
+      }
+    });
+
+    // If no section is currently in view, find the closest one above
+    if (!activeLink) {
+      let closestLink = null;
+      let closestDistance = Infinity;
+      
+      tocLinks.forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          const targetElement = document.querySelector(href);
+          if (targetElement) {
+            const elementTop = targetElement.offsetTop;
+            const distance = scrollPosition - elementTop;
+            
+            if (distance >= 0 && distance < closestDistance) {
+              closestDistance = distance;
+              closestLink = link;
+            }
+          }
+        }
+      });
+      
+      activeLink = closestLink;
+    }
+
+    // Update active classes
+    tocLinks.forEach(link => {
+      link.classList.remove('active');
+    });
+    
+    if (activeLink) {
+      activeLink.classList.add('active');
+    }
+  };
+
+  // Initial check
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', updateActiveTableOfContentsLink);
+  } else {
+    updateActiveTableOfContentsLink();
+  }
+
+  // Update on scroll with throttling for performance
+  let scrollTimeout;
+  window.addEventListener('scroll', () => {
+    if (scrollTimeout) {
+      clearTimeout(scrollTimeout);
+    }
+    scrollTimeout = setTimeout(updateActiveTableOfContentsLink, 10);
+  });
+
+  // Update on resize in case layout changes
+  window.addEventListener('resize', updateActiveTableOfContentsLink);
 })();
 
 // Stamped Reviews

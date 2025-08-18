@@ -1,4 +1,4 @@
-<section>
+<section {% if section.settings.show_table %}class="has-table-of-content"{% endif %}>
   <div class="container">
     <div class="page-header">
       <nav aria-label="{{ 'general.breadcrumb.title' | t }}" class="breadcrumb breadcrumb--floating text--xsmall hidden-phone">
@@ -25,8 +25,47 @@
     </div>
 
     {%- unless template.suffix contains 'contact' or template.suffix contains 'faq' -%}
-      <div class="page-content page-content--{{ section.settings.page_width }} rte">
-        {{- page.content -}}
+      <div class="page-content-wrapper">
+        {%- if section.settings.show_table -%}
+          {%- assign h4_headings = page.content | split: '<h4' -%}
+          {%- if h4_headings.size > 1 -%}
+            <div class="table-of-contents hidden-phone">
+              <h3 class="table-of-contents__title heading heading--small">Table of Contents</h3>
+              <ol class="table-of-contents__list">
+                {%- for heading in h4_headings offset: 1 -%}
+                  {%- assign heading_parts = heading | split: '>' -%}
+                  {%- assign heading_text = heading_parts[1] | split: '</h4' | first | strip_html -%}
+                  {%- assign heading_id = heading_text | handleize -%}
+                  <li class="table-of-contents__item">
+                    <a href="#{{ heading_id }}" class="table-of-contents__link">{{ heading_text }}</a>
+                  </li>
+                {%- endfor -%}
+              </ol>
+            </div>
+          {%- endif -%}
+        {%- endif -%}
+
+        <div class="page-content page-content--{{ section.settings.page_width }} rte">
+          {%- if section.settings.show_table -%}
+            {%- assign content_with_ids = page.content -%}
+            {%- assign h4_headings = page.content | split: '<h4' -%}
+            {%- if h4_headings.size > 1 -%}
+              {%- for heading in h4_headings offset: 1 -%}
+                {%- assign heading_parts = heading | split: '>' -%}
+                {%- assign heading_text = heading_parts[1] | split: '</h4' | first | strip_html -%}
+                {%- assign heading_id = heading_text | handleize -%}
+                {%- assign old_h4 = '<h4' | append: heading_parts[0] | append: '>' | append: heading_parts[1] | split: '</h4' | first | append: '</h4>' -%}
+                {%- assign new_h4 = '<h4' | append: heading_parts[0] | append: ' id="' | append: heading_id | append: '">' | append: heading_parts[1] | split: '</h4' | first | append: '</h4>' -%}
+                {%- assign content_with_ids = content_with_ids | replace: old_h4, new_h4 -%}
+              {%- endfor -%}
+              {{- content_with_ids -}}
+            {%- else -%}
+              {{- page.content -}}
+            {%- endif -%}
+          {%- else -%}
+            {{- page.content -}}
+          {%- endif -%}
+        </div>
       </div>
     {%- endunless -%}
   </div>
@@ -37,6 +76,12 @@
   "name": "Page",
   "class": "shopify-section--main-page",
   "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_table",
+      "label": "Show table of content",
+      "default": false
+    },
     {
       "type": "checkbox",
       "id": "show_title",
