@@ -1424,6 +1424,10 @@ p a:not(.button), .rte a:not(.button), .link {
   margin-inline-end: auto;
 }
 
+.page-content--large {
+  max-width: 800px;
+}
+
 .page-content--medium, .shopify-policy__body {
   max-width: 670px;
 }
@@ -15176,6 +15180,12 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
 .has-table-of-content .page-content {
   margin-inline-start: 0;
   text-align: left;
+}
+
+@media screen and (min-width: 741px) {
+  .has-table-of-content .page-content {
+    width: 60%;
+  }
 }
 
 .table-of-contents {
