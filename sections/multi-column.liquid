@@ -48,6 +48,12 @@
       #block-{{ section.id }}-{{ block.id }} .multi-column__image-wrapper {
         border: 1px solid {{ block.settings.image_border }};
       }
+
+      {%- if section.settings.column_border -%}
+        #block-{{ section.id }}-{{ block.id }} {
+          border-left: 1px solid {{ block.settings.image_border }};
+        }
+      {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
 </style>
@@ -335,6 +341,12 @@
       "type": "checkbox",
       "id": "stack_items",
       "label": "Stack items",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "column_border",
+      "label": "Enable column borders",
       "default": false
     },
     {

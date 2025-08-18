@@ -100,7 +100,7 @@
                     <a href="{{ section.settings.button_link }}" class="multi-column__link heading heading--small link">{{ section.settings.button_text | escape }}</a>
                   {%- else -%}
                     <div class="button-wrapper">
-                      <a href="{{ section.settings.button_link }}" class="button button--primary">{{ section.settings.button_text | escape }}</a>
+                      <a href="{{ section.settings.button_link }}" class="button button--primary">{% if section.settings.show_icon %}{% render 'icon' with 'download', direction_aware: true, inline: true %} {% endif %}{{ section.settings.button_text | escape }}</a>
                     </div>
                   {%- endif -%}
                 {%- endif -%}
@@ -206,6 +206,13 @@
         }
       ],
       "default": "link"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_icon",
+      "label": "Show download icon",
+      "info": "Show a download icon on the button.",
+      "default": false
     },
     {
       "type": "select",

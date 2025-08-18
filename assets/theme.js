@@ -6717,6 +6717,25 @@ focus-trap/dist/focus-trap.esm.js:
       });
     }
   });
+
+  // Smooth scroll for anchor links in image overlay button elements
+  documentDelegate.on("click", ".image-overlay__text-container .button", (event, target) => {
+    const href = target.getAttribute('href');
+    if (href && href.startsWith('#') && href.length > 1) {
+      const elementToScroll = document.querySelector(href);
+      if (elementToScroll) {
+        event.preventDefault();
+        const stickyHeaderOffset = getStickyHeaderOffset();
+        const elementPosition = elementToScroll.getBoundingClientRect().top + window.pageYOffset;
+        const offsetPosition = elementPosition - stickyHeaderOffset;
+        
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: "smooth"
+        });
+      }
+    }
+  });
 })();
 
 // Stamped Reviews

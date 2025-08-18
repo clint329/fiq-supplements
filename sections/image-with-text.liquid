@@ -146,7 +146,7 @@
 
                     {%- if block.settings.button_text != blank -%}
                       <div class="button-wrapper">
-                        <a href="{{ block.settings.button_link }}" class="button button--primary">{{ block.settings.button_text }}</a>
+                        <a href="{{ block.settings.button_link }}" class="button button--primary">{% if block.settings.show_icon %}{% render 'icon' with 'download', direction_aware: true, inline: true %} {% endif %}{{ block.settings.button_text }}</a>
                       </div>
                     {%- endif -%}
                   </div>
@@ -352,6 +352,13 @@
           "type": "url",
           "id": "button_link",
           "label": "Button link"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_icon",
+          "label": "Show download icon",
+          "info": "Show a download icon on the button.",
+          "default": false
         }
       ]
     }
