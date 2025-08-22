@@ -31,10 +31,26 @@
         "cookie_bar_title": "Cookie policy",
         "cookie_bar_content": "<p>I agree to the processing of my data in accordance with the conditions set out in the policy of Privacy.</p>"
       }
+    },
+    "newsletter_kzazpV": {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
+        "heading": "Sign up with your email to get a code for",
+        "highlight": "10% OFF",
+        "content": "<p>Applicable for your first order only.</p>",
+        "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
+        "text_background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
     }
   },
   "order": [
     "newsletter-popup",
-    "privacy-banner"
+    "privacy-banner",
+    "newsletter_kzazpV"
   ]
 }
