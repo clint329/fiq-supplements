@@ -68,6 +68,10 @@
       },
       "featured-testimonials": {
         "type": "featured-testimonials",
+        "custom_css": [
+          ".h3 {font-size: var(--heading-h2-font-size);}",
+          "section {margin-block: calc(var(--vertical-breather) * 2);}"
+        ],
         "settings": {
           "subheading": "",
           "title": "Customer Testimonials",
