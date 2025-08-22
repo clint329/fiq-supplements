@@ -357,7 +357,7 @@ data-wpd-cart-item="{{ line_item.key }}"    >
                         <div class="cart__total-container">
                           <span class="heading h6">{{ 'cart.general.total' | t }}</span>
                           <span class="heading h6 wcp-original-cart-total">{{ cart.total_price | money_with_currency }}</span>
-                          <span class="wcp-cart-total"></span>
+                          <span class="wcp-cart-total heading h6 "></span>
 
                         </div>
                         
@@ -427,7 +427,7 @@ data-wpd-cart-item="{{ line_item.key }}"    >
 {% if shop.metafields.wcp_net.isNetEnabled == 'true' or shop.metafields.wcp_net.isNetEnabled == '1' %}
 <div style="margin-top:30px;display:none" id="wpdNetContainer">
 <p>{{shop.metafields.wcp_net.netCartMsg}}</p>
-<button id="wcp-30-open" class="button"> {{shop.metafields.wcp_net.netBtnMsg}}</button>
+<button id="wcp-30-open" class="cart__checkout-button checkout-button button button--primary button--full"> {{shop.metafields.wcp_net.netBtnMsg}}</button>
 </div>
 {% endif %}
 {% endif %}
