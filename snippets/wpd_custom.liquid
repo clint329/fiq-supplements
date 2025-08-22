@@ -1,5 +1,15 @@
-{% if canonical_url contains "apps/wpdapp" %}
-{% section 'image-with-text-overlay' %}
-{% section 'newsletter' %}
-{% section 'featured-testimonials' %}
+{% if canonical_url contains "/apps/wpdapp" %}
+    {% if canonical_url contains "apps/wpdapp/wholesale/login" %}
+    {% elsif canonical_url contains "apps/wpdapp/wholesale" %}
+    {% else %}
+    <div id="wpd_signup_custom_section_placement_1">
+        {% section 'image-with-text-overlay' %}
+    </div>
+    <div id="wpd_signup_custom_section_placement_2">
+        {% section 'newsletter' %}
+    </div>
+    <div id="wpd_signup_custom_section_placement_3">
+        {% section 'featured-testimonials' %}
+    </div>
+    {% endif %}
 {% endif %}
