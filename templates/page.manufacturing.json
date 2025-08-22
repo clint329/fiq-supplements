@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_table": false,
         "show_title": true,
         "page_width": "medium"
       }
@@ -30,7 +31,8 @@
             "title": "Contract manufacturing and private label",
             "content": "<p>Two ways to collaborate with us on your own line of supplements</p>",
             "button_text": "",
-            "button_link": ""
+            "button_link": "",
+            "show_icon": false
           }
         }
       },
@@ -39,7 +41,7 @@
       ],
       "custom_css": [
         "section {margin: 0;}",
-        ".h3 {max-width: 100%;}"
+        ".h3 {max-width: 100%; margin-block-end: 20px;}"
       ],
       "name": "Image with text",
       "settings": {
@@ -170,7 +172,7 @@
         "item_w6fkPJ"
       ],
       "custom_css": [
-        "section {margin-block-end: calc(var(--vertical-breather) * 2);}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
         ".text-with-icons__list {gap: 0;}",
         ".text-with-icons__item {padding: 32px; text-align: left; border: 1px solid #eeeef0;}",
         ".text-with-icons__item:not(:first-child) {border-left-width: 0;}",

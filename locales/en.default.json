@@ -97,11 +97,11 @@
       "title": "Cart",
       "empty": "Your cart is empty",
       "start_shopping": "Start shopping",
-      "free_shipping": "You are eligible for free shipping!",
-      "free_shipping_remaining_html": "Spend {{ remaining_amount }} more and get free shipping!",
+      "free_shipping": "Your order has qualified for Free Shipping!",
+      "free_shipping_remaining_html": "You are{{ remaining_amount }} away from Free Shipping",
       "free": "Free!",
       "no_more_stock": "No more stock",
-      "shipping_tax_note_html": "<a href=\"{{ link }}\" class=\"link\">Shipping</a> & taxes calculated at checkout",
+      "shipping_tax_note_html": "Shipping, taxes, and discount codes are calculated at checkout.",
       "product": "Product",
       "quantity": "Quantity",
       "decrease_quantity": "Decrease quantity",
@@ -396,7 +396,7 @@
   "search": {
     "general": {
       "title": "Search",
-      "terms": "Results for \"{{terms}}\"",
+      "terms": "Showing results for: \"{{terms}}\"",
       "search_placeholder": "What are you looking for?",
       "no_results": "No results could be found.",
       "new_search": "New search",

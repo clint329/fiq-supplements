@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_table": false,
         "show_title": true,
         "page_width": "medium"
       }
@@ -30,7 +31,8 @@
             "title": "Don’t settle for anything but optimal health",
             "content": "<p>We exist to help people live happier, healthier, and more lucrative lives through groundbreaking formulations, transparent partnerships, and a proactive approach to health.</p>",
             "button_text": "",
-            "button_link": ""
+            "button_link": "",
+            "show_icon": false
           }
         }
       },
@@ -39,7 +41,7 @@
       ],
       "custom_css": [
         "section {margin: 0;}",
-        ".h3 {max-width: 100%;}"
+        ".h3 {max-width: 100%; margin-block-end: 20px;}"
       ],
       "name": "Image with text",
       "settings": {
@@ -68,7 +70,7 @@
       "settings": {
         "subheading": "",
         "title": "A personal message from our founder",
-        "liquid": "<div class=\"founder-message\">\n  <div class=\"left-side\">\n    <div class=\"text-wrapper\">\n      <p>When you first tried supplements, you were probably skeptical. You ordered a gut health supplement but weren’t impressed, or perhaps you experimented with focus supplements only to realize they were just sugar and caffeine disguised as a natural alternative. The thing is, when supplements are all-natural and crafted with the detailed methods modern nutrition has to offer, they can help us live an optimized life. They support healthier sleep, improve gut health, sharpen focus, reduce pain, and more — all without the side effects of over-the-counter drugs.</p>\n      <p>The team at FIQ knows how frustrating the search for trustworthy and effective pro-grade supplements can be because we’ve lived it, and that’s why we’ve spent over a decade of our lives working and crafting a line of lab-grade supplements that helps athletes, health professionals, and everyone else tackle their symptoms and improve their health through a unique blend of fast-acting formulations.</p>\n      <p><strong>We make our supplements a bit differently.</strong></p>\n      <p>Our FIQ line is unmatched in how quickly people experience the benefits (often on the first day!) and in how they are solution-specific. This means recommending and taking the supplements is simple, and people see themselves in our products.</p>\n    </div>\n  </div>\n  <div class=\"right-side\">\n    <div class=\"text-wrapper\">\n      <p>Each of FIQ’s individual health solutions is designed and developed with the highest quality standards in mind. We source from companies that never take shortcuts or diminish quality, and we are notoriously stubborn when choosing new manufacturing partners and suppliers.</p>\n      <p>This attention to detail and quality allows us to deliver the scientific benefits of supplements while mimicking the same-day effects of modern solutions – all with completely natural ingredients and a low price tag.</p>\n      <p>This is how we have and will continue to provide health solutions to countless people who want to live an optimized life. People just like you.</p>\n      <p><strong>Mike Casey</strong><br>Formula IQ FOUNDER/CEO</p>\n    </div>\n    <div class=\"right-image-content\">\n      <p>Smarter formulations. Faster results.</p>\n      {{ images['image_47.png'] | image_url: width: 112 | image_tag }}\n    </div>\n  </div>\n</div>",
+        "liquid": "<div class=\"founder-message\">\n  <div class=\"left-side\">\n    <div class=\"text-wrapper\">\n      <p>When you first tried supplements, you were probably skeptical. You ordered a gut health supplement but weren’t impressed, or perhaps you experimented with focus supplements only to realize they were just sugar and caffeine disguised as a natural alternative. The thing is, when supplements are all-natural and crafted with the detailed methods modern nutrition has to offer, they can help us live an optimized life. They support healthier sleep, improve gut health, sharpen focus, reduce pain, and more — all without the side effects of over-the-counter drugs.</p>\n      <p>The team at FIQ knows how frustrating the search for trustworthy and effective pro-grade supplements can be because we’ve lived it, and that’s why we’ve spent over a decade of our lives working and crafting a line of lab-grade supplements that helps athletes, health professionals, and everyone else tackle their symptoms and improve their health through a unique blend of fast-acting formulations.</p>\n      <p><strong>We make our supplements a bit differently.</strong></p>\n      <p>Our FIQ line is unmatched in how quickly people experience the benefits (often on the first day!) and in how they are solution-specific. This means recommending and taking the supplements is simple, and people see themselves in our products.</p>\n    </div>\n  </div>\n  <div class=\"right-side\">\n    <div class=\"text-wrapper\">\n      <p>Each of FIQ’s individual health solutions is designed and developed with the highest quality standards in mind. We source from companies that never take shortcuts or diminish quality, and we are notoriously stubborn when choosing new manufacturing partners and suppliers.</p>\n      <p>This attention to detail and quality allows us to deliver the scientific benefits of supplements while mimicking the same-day effects of modern solutions – all with completely natural ingredients and a low price tag.</p>\n      <p>This is how we have and will continue to provide health solutions to countless people who want to live an optimized life. People just like you.</p>\n      <p><strong>Mike Casey</strong><br>Formula IQ FOUNDER/CEO</p>\n    </div>\n    <div class=\"right-image-content\">\n      <p>Smarter formulations. Faster results.</p>\n      {{ images['Formula_IQ_Favicon.svg'] | image_url: width: 112 | image_tag }}\n    </div>\n  </div>\n</div>",
         "add_vertical_spacing": true,
         "background_type": "boxed",
         "background": "#f9f9f9",
@@ -93,6 +95,7 @@
         "button_text": "",
         "button_link": "",
         "link_style": "link",
+        "show_icon": false,
         "background_type": "boxed",
         "text_width": "medium",
         "text_position": "middle_left",
@@ -106,7 +109,7 @@
     "text_with_text_NXEmHj": {
       "type": "text-with-text",
       "custom_css": [
-        "section {margin-block-start: calc(var(--vertical-breather) * 2);}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
         ".text-container {padding: 8px 0;}",
         "h3 {max-width: 100%;}",
         "@media screen and (min-width: 1000px) {.text-container {padding-inline-start: 0; padding-inline-end: 10px; }}"
@@ -147,7 +150,8 @@
             "title": "Results before profits",
             "content": "<p><strong>If patients and customers succeed, then doctors succeed, which means we succeed.</strong></p><p>When the FIQ team created Formula IQ’s supplements, our approach was three-fold:</p><ul><li>How can we make all-natural, fast-acting supplements using the best ingredients without cutting any corners, ever?</li><li>How can we make these supplements as easy to understand for customers as possible?</li><li>How can we make these supplements beneficial and affordable for people?</li></ul><p>That’s all we’re ever looking to do. FIQ is about providing alternative solutions that help people and their personal practitioners create and execute restorative and preventative health plans.</p>",
             "button_text": "",
-            "button_link": ""
+            "button_link": "",
+            "show_icon": false
           }
         }
       },
@@ -215,17 +219,19 @@
       ],
       "custom_css": [
         "header {padding: 30px 15px 0; background: #202a39; max-width: 100%; margin: 0;}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
         "h3 {max-width: 550px; font-size: 40px;}",
         ".multi-column {padding: 30px 15px; background: #202a39;}",
         ".multi-column__inner {display: flex; flex-direction: column;}",
         ".multi-column__item {width: 100%;}",
-        ".h5 {font-size: 24px; line-height: 1.5; max-width: 500px; margin-inline-start: auto;}",
+        ".h5 {font-size: 24px; max-width: 500px; margin-inline-start: auto;}",
         "@media screen and (min-width: 1000px) {header {padding: 45px 36px 10px; } .multi-column {padding: 0 36px 45px; } .multi-column__inner {flex-direction: row; }}"
       ],
       "name": "Multi-column",
       "settings": {
         "reveal_on_scroll": true,
         "stack_items": true,
+        "column_border": false,
         "subheading": "",
         "title": "We prioritize quality, potency, cost, and ease-of-use.",
         "content": "",

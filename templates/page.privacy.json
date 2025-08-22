@@ -12,13 +12,16 @@
     "main": {
       "type": "main-page",
       "settings": {
+        "show_table": true,
         "show_title": true,
-        "page_width": "large",
-        "show_table": true
+        "page_width": "large"
       }
     },
     "newsletter_hTCEKD": {
       "type": "newsletter",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
       "name": "Newsletter",
       "settings": {
         "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",

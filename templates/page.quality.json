@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_table": false,
         "show_title": true,
         "page_width": "medium"
       }
@@ -30,7 +31,8 @@
             "title": "How we make quality supplements more affordable",
             "content": "<p>Benefit from using your voice to spread health</p>",
             "button_text": "",
-            "button_link": ""
+            "button_link": "",
+            "show_icon": false
           }
         }
       },
@@ -39,7 +41,7 @@
       ],
       "custom_css": [
         "section {margin: 0;}",
-        ".h3 {max-width: 100%;}"
+        ".h3 {max-width: 100%; margin-block-end: 20px;}"
       ],
       "name": "Image with text",
       "settings": {
@@ -101,10 +103,11 @@
     "text_with_text_T98e7J": {
       "type": "text-with-text",
       "custom_css": [
-        "section {margin-block-start: calc(var(--vertical-breather) * 2); margin-block-end: 0;}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
         ".h2 {max-width: 100%; padding-inline-end: 12px;}",
         ".text-container {padding-inline: 0;}",
-        "@media screen and (max-width: 999px) {.text-container {padding-block: 8px; }}"
+        "@media screen and (max-width: 999px) {.text-container {padding-block: 8px; }}",
+        "@media screen and (min-width: 1000px) {.text_with_text-wrapper {align-items: center; }}"
       ],
       "name": "Text with text",
       "settings": {
@@ -213,7 +216,7 @@
     "compare_jwq63L": {
       "type": "compare",
       "custom_css": [
-        ".h2 {max-width: 768px;}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
         ".plus {display: none;}",
         ".compare_table table tbody tr th {padding-block: 24px;}"
       ],
@@ -245,8 +248,9 @@
         "title": "Shop Now",
         "content": "",
         "button_text": "Shop Now",
-        "button_link": "",
+        "button_link": "shopify://collections/all",
         "link_style": "button",
+        "show_icon": false,
         "background_type": "boxed",
         "text_width": "medium",
         "text_position": "middle_left",
@@ -259,6 +263,9 @@
     },
     "newsletter_pd6ceH": {
       "type": "newsletter",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
       "name": "Newsletter",
       "settings": {
         "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",

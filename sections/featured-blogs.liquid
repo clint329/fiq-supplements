@@ -100,6 +100,35 @@
                 </div>
               </scrollable-content>
             </tabs-nav>
+          {%- else -%}
+            <tabs-nav class="tabs-nav tabs-nav--edge2edge">
+              <scrollable-content class="tabs-nav__scroller hide-scrollbar">
+                <div class="tabs-nav__scroller-inner tabs-nav--no-border">
+                  <div class="tabs-nav__item-list">
+                    {%- if section.settings.tag_first_text != blank -%}
+                      <a href="{{ section.settings.tag_first_url }}" class="tabs-nav__item" aria-expanded="false" aria-controls="block-{{ section.id }}-tag-1">
+                        {{- section.settings.tag_first_text -}}
+                      </a>
+                    {%- endif -%}
+                    {%- if section.settings.tag_second_text != blank -%}
+                      <a href="{{ section.settings.tag_second_url }}" class="tabs-nav__item" aria-expanded="false" aria-controls="block-{{ section.id }}-tag-1">
+                        {{- section.settings.tag_second_text -}}
+                      </a>
+                    {%- endif -%}
+                    {%- if section.settings.tag_third_text != blank -%}
+                      <a href="{{ section.settings.tag_third_url }}" class="tabs-nav__item" aria-expanded="false" aria-controls="block-{{ section.id }}-tag-1">
+                        {{- section.settings.tag_third_text -}}
+                      </a>
+                    {%- endif -%}
+                    {%- if section.settings.tag_fourth_text != blank -%}
+                      <a href="{{ section.settings.tag_fourth_url }}" class="tabs-nav__item" aria-expanded="false" aria-controls="block-{{ section.id }}-tag-1">
+                        {{- section.settings.tag_fourth_text -}}
+                      </a>
+                    {%- endif -%}
+                  </div>
+                </div>
+              </scrollable-content>
+            </tabs-nav>
           {%- endif -%}
         </header>
       {%- endif -%}
@@ -117,7 +146,7 @@
                     {%- assign smallest_image_aspect_ratio = smallest_image_aspect_ratio | at_least: article.image.aspect_ratio -%}
                   {%- endif -%}
 
-                  {%- assign blog_icon = blog.metafields.custom.icon -%}
+                  {%- assign blog_icon = article.metafields.custom.icon -%}
 
                   <product-item class="product-item article-item" {% if settings.stagger_products_apparition %}reveal{% endif %}>
                     <div class="product-item-meta article-item-meta">
@@ -285,6 +314,50 @@
       "id": "stack_articles",
       "label": "Stack articles",
       "default": true
+    },
+    {
+      "type": "header",
+      "content": "Category/Tags"
+    },
+    {
+      "type": "text",
+      "id": "tag_first_text",
+      "label": "Tag text"
+    },
+    {
+      "type": "url",
+      "id": "tag_first_url",
+      "label": "Tag link"
+    },
+    {
+      "type": "text",
+      "id": "tag_second_text",
+      "label": "Tag text"
+    },
+    {
+      "type": "url",
+      "id": "tag_second_url",
+      "label": "Tag link"
+    },
+    {
+      "type": "text",
+      "id": "tag_third_text",
+      "label": "Tag text"
+    },
+    {
+      "type": "url",
+      "id": "tag_third_url",
+      "label": "Tag link"
+    },
+    {
+      "type": "text",
+      "id": "tag_fourth_text",
+      "label": "Tag text"
+    },
+    {
+      "type": "url",
+      "id": "tag_fourth_url",
+      "label": "Tag link"
     },
     {
       "type": "header",

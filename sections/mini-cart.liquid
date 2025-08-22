@@ -367,7 +367,7 @@ class="price {% if line_item.original_line_price > line_item.final_line_price or
       {%- endif -%}
 
       {%- if section.settings.show_order_note or shipping_tax_note != '' -%}
-        <div class="mini-cart__actions text--subdued text--xsmall">
+        <div class="mini-cart__actions text--center text--xsmall">
           {%- if section.settings.show_order_note -%}
             <button type="button" is="toggle-button" id="order-note-toggle" class="link" data-action="toggle-order-note" aria-controls="mini-cart-note" aria-expanded="false">
               {%- if cart.note == blank -%}

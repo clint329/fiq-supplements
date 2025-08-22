@@ -145,7 +145,7 @@
             <div class="product-list__inner product-list__inner--scroller hide-scrollbar">
               {%- for related_article in blog.articles limit: 15 -%}
                 {%- unless related_article.id == article.id -%}
-                  {%- assign blog_icon = blog.metafields.custom.icon -%}
+                  {%- assign blog_icon = article.metafields.custom.icon -%}
   
                   <product-item class="product-item article-item" {% if settings.stagger_products_apparition %}reveal{% endif %}>
                     <div class="product-item-meta article-item-meta">

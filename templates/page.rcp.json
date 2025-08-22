@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_table": false,
         "show_title": true,
         "page_width": "medium"
       }
@@ -111,8 +112,8 @@
         "item_ep3hLM"
       ],
       "custom_css": [
-        ".h3 {font-size: var(--heading-h3-font-size); max-width: 100%; font-weight: 500; letter-spacing: 0.7px;}",
-        "@media screen and (min-width: 1000px) {.image-with-text__image-wrapper {width: 50%; } .image-with-text__content-wrapper {width: 50%; margin: 0; padding: 30px 40px; } .h3 {font-size: 40px; }}",
+        ".h3 {font-size: var(--heading-h3-font-size); max-width: 100%; font-weight: 500; letter-spacing: 0.7px; margin-block-end: 20px;}",
+        "@media screen and (min-width: 1000px) {.image-with-text__image-wrapper {width: 50%; } .image-with-text__content-wrapper {width: 50%; margin: 0; padding: 50px; display: flex; align-items: center; } .h3 {font-size: 40px; }}",
         "@media screen and (max-width: 999px) {.image-with-text--hero .image-with-text {padding: 16px; }}"
       ],
       "name": "Image with text",
@@ -152,9 +153,9 @@
         "item_Ejg3tV"
       ],
       "custom_css": [
-        ".h3 {font-size: var(--heading-h3-font-size); max-width: 100%; font-weight: 500; letter-spacing: 0.7px;}",
+        ".h3 {font-size: var(--heading-h3-font-size); max-width: 100%; font-weight: 500; letter-spacing: 0.7px; margin-block-end: 20px;}",
         ".icon {margin-block-start: -4px; margin-inline-end: 6px;}",
-        "@media screen and (min-width: 1000px) {.image-with-text__image-wrapper {width: 50%; } .image-with-text__content-wrapper {width: 50%; margin: 0; padding: 30px 40px; } .h3 {font-size: 40px; }}",
+        "@media screen and (min-width: 1000px) {.image-with-text__image-wrapper {width: 50%; } .image-with-text__content-wrapper {width: 50%; margin: 0; padding: 50px; display: flex; align-items: center; } .h3 {font-size: 40px; }}",
         "@media screen and (max-width: 999px) {.image-with-text--hero .image-with-text {padding: 16px; }}"
       ],
       "name": "Image with text",
@@ -203,7 +204,7 @@
       "custom_css": [
         ".h2 {max-width: 100%;}",
         ".text-container {padding-inline: 0;}",
-        "@media screen and (min-width: 1000px) {.text-container:first-child {padding: 30px 48px 60px 0; } .text-container:last-child {padding: 0; }}"
+        "@media screen and (min-width: 1000px) {.text-container:first-child {padding: 60px 48px 60px 0; } .text-container:last-child {padding: 0; } .h2 {margin-block-end: 36px; }}"
       ],
       "name": "Text with text",
       "settings": {
@@ -337,7 +338,8 @@
     "custom_liquid_zCX7jq": {
       "type": "custom-liquid",
       "custom_css": [
-        "header {text-align: left; margin-inline: 0; max-width: 650px;}"
+        "header {text-align: left; margin-inline: 0; max-width: 650px;}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
       ],
       "name": "Custom Liquid",
       "settings": {
@@ -353,7 +355,7 @@
     "image_with_text_overlay_zVdTqN": {
       "type": "image-with-text-overlay",
       "custom_css": [
-        ".h2 {max-width: 600px; margin-block-end: 0;}",
+        ".h2 {max-width: 600px; margin-block-end: 16px;}",
         ".image-overlay__text-container {margin-block-start: 0;}",
         ".icon {margin-block-start: -4px; margin-inline-end: 6px;}",
         "@media screen and (min-width: 741px) {.content-box {margin-inline-start: 40px; text-align: left; }}"
@@ -404,7 +406,7 @@
       "custom_css": [
         ".h3 {font-weight: 500; margin-block-end: 16px;}",
         ".link {color: #016592; font-weight: 700; font-size: 14px; letter-spacing: 0.6px; text-decoration: none;}",
-        "section {margin-block-end: calc(2 * var(--vertical-breather));}"
+        "section {margin-block: calc(2 * var(--vertical-breather));}"
       ],
       "name": "Custom Liquid",
       "settings": {
@@ -452,6 +454,9 @@
     },
     "rcp_guide_gAD6ha": {
       "type": "rcp-guide",
+      "custom_css": [
+        "section {margin-block: calc(2 * var(--vertical-breather));}"
+      ],
       "name": "RCP Guide",
       "settings": {
         "reveal_on_scroll": true,
