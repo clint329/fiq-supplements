@@ -105,6 +105,38 @@
           "button_background": "rgba(0,0,0,0)",
           "button_text_color": "rgba(0,0,0,0)"
         }
+      },
+      "image-with-text-overlay": {
+        "type": "image-with-text-overlay",
+        "custom_css": [
+          "section {margin-block-start: calc(var(--vertical-breather) * 2.5);}",
+          "img {object-position: right;}",
+          ".h2 {font-size: var(--heading-h1-font-size); margin-block-end: 10px;}",
+          ".button {font-size: 16px;}",
+          ".image-overlay__text-container {margin-block-start: 10px;}",
+          ".content-box {margin-inline: 12px;}",
+          "@media screen and (min-width: 741px) {.content-box {margin-inline-start: 40px; margin-inline-end: auto; text-align: left; }}"
+        ],
+        "settings": {
+          "reveal_on_scroll": true,
+          "section_height": "auto",
+          "image": "shopify://shop_images/newsletter_1.png",
+          "subheading": "",
+          "title": "Shop Now",
+          "content": "",
+          "button_text": "Visit Shop",
+          "button_link": "shopify://collections",
+          "link_style": "button",
+          "show_icon": false,
+          "background_type": "boxed",
+          "text_width": "medium",
+          "text_position": "middle_left",
+          "text_color": "#ffffff",
+          "button_background": "#ffffff",
+          "button_text_color": "#000000",
+          "overlay_color": "#000000",
+          "overlay_opacity": 30
+        }
       }
     },
     "content_for_index": [],
