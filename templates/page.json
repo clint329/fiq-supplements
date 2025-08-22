@@ -17,47 +17,6 @@
         "page_width": "medium"
       }
     },
-    "testimonials_JEFNbR": {
-      "type": "testimonials",
-      "blocks": {
-        "testimonial_dzqLhk": {
-          "type": "testimonial",
-          "settings": {
-            "content": "After reading Morley Robbins book, “[Cu]re: Your Fatigue” I was eager to increase my copper intake. The benefits have been a huge blessing not only to me, but my entire family. I recommend it to all my friends.",
-            "author": "Ashley S"
-          }
-        },
-        "testimonial_HUVjef": {
-          "type": "testimonial",
-          "settings": {
-            "content": "Write some content about what they are saying about your store.",
-            "author": "John S."
-          }
-        },
-        "testimonial_hFB3fG": {
-          "type": "testimonial",
-          "settings": {
-            "content": "Write some content about what they are saying about your store.",
-            "author": "John S."
-          }
-        }
-      },
-      "block_order": [
-        "testimonial_dzqLhk",
-        "testimonial_HUVjef",
-        "testimonial_hFB3fG"
-      ],
-      "name": "Testimonials",
-      "settings": {
-        "reveal_on_scroll": true,
-        "auto_play": false,
-        "auto_play_speed": 5,
-        "subheading": "Customer Testimonials",
-        "title": "A staple for health",
-        "background": "rgba(0,0,0,0)",
-        "text_color": "rgba(0,0,0,0)"
-      }
-    },
     "newsletter_hTCEKD": {
       "type": "newsletter",
       "name": "Newsletter",
@@ -102,7 +61,6 @@
   },
   "order": [
     "main",
-    "testimonials_JEFNbR",
     "newsletter_hTCEKD",
     "featured_testimonials_MdGwLy"
   ]
