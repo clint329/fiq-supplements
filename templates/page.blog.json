@@ -23,7 +23,7 @@
         "blog_hXeUgd": {
           "type": "blog",
           "settings": {
-            "blog": "default-blog",
+            "blog": "resources",
             "label": "",
             "button_text": "",
             "button_url": ""
@@ -95,7 +95,7 @@
         "left_liquid": "<div class=\"featured-article-wrapper\">\n  {{ images['Blog_Icon_-_Health_Condition.png'] | image_url: width: 80 | image_tag }}\n  <h2 class=\"heading h2\">Doomed For Diabetes</h2>\n  <div class=\"content\">\n    <p>Doomed For Diabetes: Life is short. Eat dessert first. Not so fast. While dessert is great, we certainly should be paying attention to the epidemic in the United States that is actually robbing us of our lives. The average American has a one in three chance of developing diabetes symptoms in their life. If those numbers don’t alarm you, don’t worry they get worse. Another 86 million people have prediabetes, with almost 30% of them developing diabetes within five years. The most concern...</p>\n  </div>\n</div>",
         "left_show_icon_boxes": false,
         "left_button_text": "Read More",
-        "left_button_link": "shopify://blogs/default-blog/doomed-for-diabetes",
+        "left_button_link": "shopify://blogs/resources/doomed-for-diabetes",
         "right_subheading": "",
         "right_title": "",
         "right_content": "",

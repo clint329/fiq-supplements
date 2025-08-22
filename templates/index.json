@@ -317,7 +317,7 @@
         "blog_ecQfPf": {
           "type": "blog",
           "settings": {
-            "blog": "default-blog",
+            "blog": "resources",
             "label": "",
             "button_text": "All Resources",
             "button_url": ""
