@@ -122,31 +122,33 @@
                   </div>
                 {%- endif -%}
               {%- endcapture -%}
-<input type="hidden" data-wpd-cart-drawer-product-handle="{{ line_item.product.handle }}"
-data-wpd-cart-drawer-variant-id="{{ line_item.variant.id  }}"
- data-wpd-cart-drawer-variant-price="{{  line_item.variant.price }}"
-data-wpd-cart-drawer-variant-compare-at-price="{{ line_item.variant.compare_at_price }}"
- data-wpd-cart-drawer-product-collection-ids="{% assign wpdProductCollectionIds = line_item.product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
-data-wpd-cart-drawer-product-id="{{ line_item.product.id }}"
-data-wpd-cart-drawer-line-price
-data-wpd-cart-drawer-item="{{ line_item.key }}"
-data-wpd-cart-drawer-quantity="{{ line_item.quantity }}" />
+                <input type="hidden"
+                  data-wpd-cart-drawer-product-handle="{{ line_item.product.handle }}"
+                  data-wpd-cart-drawer-variant-id="{{ line_item.variant.id  }}"
+                  data-wpd-cart-drawer-variant-price="{{  line_item.variant.price }}"
+                  data-wpd-cart-drawer-variant-compare-at-price="{{ line_item.variant.compare_at_price }}"
+                  data-wpd-cart-drawer-product-collection-ids="{% assign wpdProductCollectionIds = line_item.product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
+                  data-wpd-cart-drawer-product-id="{{ line_item.product.id }}"
+                  data-wpd-cart-drawer-line-price
+                  data-wpd-cart-drawer-item="{{ line_item.key }}"
+                  data-wpd-cart-drawer-quantity="{{ line_item.quantity }}" />
               {%- capture line_price -%}
                 {%- comment -%}
                 IMPLEMENTATION NOTE: The designer wanted to show the "compare at price" on cart. In case an automatic discount is applied
                   to a line item though, the "real" discount takes precedence over the compare at price
                 {%- endcomment -%}
 
-                <span data-wpd-cart-drawer-product-handle="{{ line_item.product.handle }}"
-data-wpd-cart-drawer-variant-id="{{ line_item.variant.id  }}"
- data-wpd-cart-drawer-variant-price="{{  line_item.variant.price }}"
-data-wpd-cart-drawer-variant-compare-at-price="{{ line_item.variant.compare_at_price }}"
- data-wpd-cart-drawer-product-collection-ids="{% assign wpdProductCollectionIds = line_item.product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
-data-wpd-cart-drawer-product-id="{{ line_item.product.id }}"
-data-wpd-cart-drawer-line-price
-data-wpd-cart-drawer-item="{{ line_item.key }}"
-data-wpd-cart-drawer-quantity="{{ line_item.quantity }}" 
-class="price {% if line_item.original_line_price > line_item.final_line_price or line_item.final_line_price == 0 or line_item.variant.compare_at_price > line_item.variant.price %}price--highlight{% endif %}">
+                <span 
+                  data-wpd-cart-drawer-product-handle="{{ line_item.product.handle }}"
+                  data-wpd-cart-drawer-variant-id="{{ line_item.variant.id  }}"
+                  data-wpd-cart-drawer-variant-price="{{  line_item.variant.price }}"
+                  data-wpd-cart-drawer-variant-compare-at-price="{{ line_item.variant.compare_at_price }}"
+                  data-wpd-cart-drawer-product-collection-ids="{% assign wpdProductCollectionIds = line_item.product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
+                  data-wpd-cart-drawer-product-id="{{ line_item.product.id }}"
+                  data-wpd-cart-drawer-line-price
+                  data-wpd-cart-drawer-item="{{ line_item.key }}"
+                  data-wpd-cart-drawer-quantity="{{ line_item.quantity }}" 
+                  class="price {% if line_item.original_line_price > line_item.final_line_price or line_item.final_line_price == 0 or line_item.variant.compare_at_price > line_item.variant.price %}price--highlight{% endif %}">
                   <span class="visually-hidden">{{ 'product.general.sale_price' | t }}</span>
 
                   {%- if line_item.final_line_price == 0 -%}

@@ -88,12 +88,12 @@
               
                           {%- if cheapest_variant.price < cheapest_variant.compare_at_price -%}
                             <span class="price price--highlight"
-                            data-wpd-product-handle="{{ product.handle }}"
-data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
-data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
-data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
-data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
-data-wpd-product-id="{{ product.id }}">
+                              data-wpd-product-handle="{{ product.handle }}"
+                              data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
+                              data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
+                              data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
+                              data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
+                              data-wpd-product-id="{{ product.id }}">
                               <span class="visually-hidden">{{ 'product.general.sale_price' | t }}</span>
                               {{- 'collection.product.from_price_html' | t: price_min: price_min -}}
                             </span>
@@ -104,24 +104,24 @@ data-wpd-product-id="{{ product.id }}">
                             </span>
                           {%- else -%}
                             <span class="price"
-                            data-wpd-product-handle="{{ product.handle }}"
-data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
-data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
-data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
-data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
-data-wpd-product-id="{{ product.id }}">
+                              data-wpd-product-handle="{{ product.handle }}"
+                              data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
+                              data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
+                              data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
+                              data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
+                              data-wpd-product-id="{{ product.id }}">
                               <span class="visually-hidden">{{ 'product.general.sale_price' | t }}</span>
                               {{- 'collection.product.from_price_html' | t: price_min: price_min -}}
                             </span>
                           {%- endif -%}
                         {%- elsif product.price < product.compare_at_price -%}
                           <span class="price price--highlight"
-                           data-wpd-product-handle="{{ product.handle }}"
-data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
-data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
-data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
-data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
-data-wpd-product-id="{{ product.id }}">
+                            data-wpd-product-handle="{{ product.handle }}"
+                            data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
+                            data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
+                            data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
+                            data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
+                            data-wpd-product-id="{{ product.id }}">
                             <span class="visually-hidden">{{ 'product.general.sale_price' | t }}</span>
                             {{- product.price | money -}}
                           </span>                
@@ -134,23 +134,23 @@ data-wpd-product-id="{{ product.id }}">
                           {%- assign price_max = product.price_max | money -%}
               
                           <span class="price"
-                          data-wpd-product-handle="{{ product.handle }}"
-data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
-data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
-data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
-data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
-data-wpd-product-id="{{ product.id }}">
+                            data-wpd-product-handle="{{ product.handle }}"
+                            data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
+                            data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
+                            data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
+                            data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
+                            data-wpd-product-id="{{ product.id }}">
                             <span class="visually-hidden">{{ 'product.general.sale_price' | t }}</span>
                             {{- 'collection.product.from_price_html' | t: price_min: price_min, price_max: price_max -}}
                           </span>
                         {%- else -%}
                           <span class="price"
-                           data-wpd-product-handle="{{ product.handle }}"
-data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
-data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
-data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
-data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
-data-wpd-product-id="{{ product.id }}">
+                            data-wpd-product-handle="{{ product.handle }}"
+                            data-wpd-variant-id="{{ product.selected_or_first_available_variant.id }}"
+                            data-wpd-variant-price="{{ product.selected_or_first_available_variant.price }}"
+                            data-wpd-variant-compare-at-price="{{ product.selected_or_first_available_variant.compare_at_price }}"
+                            data-wpd-product-collection-ids="{% assign wpdProductCollectionIds = product.collections | map:'id' %}{{ wpdProductCollectionIds | join:',' }}"
+                            data-wpd-product-id="{{ product.id }}">
                             <span class="visually-hidden">{{ 'product.general.sale_price' | t }}</span>
                             {{- product.price | money -}}
                           </span>

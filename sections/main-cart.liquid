@@ -113,8 +113,8 @@
 
                         {%- capture price -%}
                           <span class="price"
-                          data-wpd-cart-variant-id="{{ line_item.variant.id }}"   
-data-wpd-cart-item="{{ line_item.key }}"    >
+                            data-wpd-cart-variant-id="{{ line_item.variant.id }}"   
+                            data-wpd-cart-item="{{ line_item.key }}">
                             <span class="visually-hidden">{{ 'product.general.sale_price' | t }}</span>
 
                             {%- if line_item.original_price == 0 -%}
@@ -127,9 +127,9 @@ data-wpd-cart-item="{{ line_item.key }}"    >
 
                         {%- capture line_price -%}
                           <span 
-                            data-wpd-cart-variant-id="{{ line_item.variant.id }}"   
-                    data-wpd-cart-item="{{ line_item.key }}"                                
-                    data-wpd-cart-line-price
+                            data-wpd-cart-variant-id="{{ line_item.variant.id }}"
+                            data-wpd-cart-item="{{ line_item.key }}"
+                            data-wpd-cart-line-price
                             class="price {% if line_item.original_line_price > line_item.final_line_price or line_item.final_line_price == 0 or line_item.variant.compare_at_price > line_item.variant.price %}price--highlight{% endif %}">
                             <span class="visually-hidden">{{ 'product.general.sale_price' | t }}</span>
 
@@ -357,15 +357,15 @@ data-wpd-cart-item="{{ line_item.key }}"    >
                         <div class="cart__total-container">
                           <span class="heading h6">{{ 'cart.general.total' | t }}</span>
                           <span class="heading h6 wcp-original-cart-total">{{ cart.total_price | money_with_currency }}</span>
-                          <span class="wcp-cart-total heading h6 "></span>
-
+                          <span class="wcp-cart-total heading h6"></span>
                         </div>
                         
-                  <div class="additional-notes">
-                  <span class="wcp-minimums-note"></span>
-                  <span class="wcp-extra-note "></span>
-                  </div>{% render "wcp_multi_currency_msg" %} 
-
+                        <div class="additional-notes">
+                          <span class="wcp-minimums-note"></span>
+                          <span class="wcp-extra-note "></span>
+                        </div>
+                        
+                        {% render "wcp_multi_currency_msg" %}
 
                         {%- if cart.cart_level_discount_applications != blank -%}
                           <ul class="cart__discount-list list--unstyled" role="list">
@@ -424,13 +424,13 @@ data-wpd-cart-item="{{ line_item.key }}"    >
                 </button>
 
                 {% if customer.tags contains 'wpdnet' %}
-{% if shop.metafields.wcp_net.isNetEnabled == 'true' or shop.metafields.wcp_net.isNetEnabled == '1' %}
-<div style="margin-top:30px;display:none" id="wpdNetContainer">
-<p>{{shop.metafields.wcp_net.netCartMsg}}</p>
-<button id="wcp-30-open" class="cart__checkout-button checkout-button button button--primary button--full"> {{shop.metafields.wcp_net.netBtnMsg}}</button>
-</div>
-{% endif %}
-{% endif %}
+                  {% if shop.metafields.wcp_net.isNetEnabled == 'true' or shop.metafields.wcp_net.isNetEnabled == '1' %}
+                    <div style="margin-top:30px;display:none" id="wpdNetContainer">
+                      <p>{{shop.metafields.wcp_net.netCartMsg}}</p>
+                      <button id="wcp-30-open" class="cart__checkout-button checkout-button button button--primary button--full"> {{shop.metafields.wcp_net.netBtnMsg}}</button>
+                    </div>
+                  {% endif %}
+                {% endif %}
               </form>
 
               {%- if section.settings.show_payment_methods and shop.enabled_payment_types.size > 0 -%}
