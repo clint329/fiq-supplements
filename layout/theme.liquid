@@ -164,7 +164,7 @@ NOTE TO DEVELOPERS: welcome to FIQ theme! We hope that you will enjoy editing th
 
     <script async onload="myInit()" type="text/javascript" src="https://cdn1.stamped.io/files/widget.min.js"></script>
     <!-- End Stamped --> 
-  <!-- WPD Start -->
+  {% comment %} <!-- WPD Start -->
                 {% if customer.tags.size > 0 and template != 'cart' %}
                 <script>
                     document.addEventListener('DOMContentLoaded', function() {
@@ -187,6 +187,6 @@ NOTE TO DEVELOPERS: welcome to FIQ theme! We hope that you will enjoy editing th
                {% if customer.tags.size > 0 and template == 'cart' %}
                  {% include 'wcp_cart' %}
                {% endif %}
-               <!-- WPD End -->
+               <!-- WPD End --> {% endcomment %}
   </body>
 </html>
