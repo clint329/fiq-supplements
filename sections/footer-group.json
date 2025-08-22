@@ -14,8 +14,12 @@
     "image_with_text_block_ijU7eY": {
       "type": "image-with-text-block",
       "custom_css": [
-        "section {margin-block-end: calc(var(--vertical-breather) * 2);}",
-        "h3 {max-width: 400px;}"
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
+        "h3 {max-width: 400px;}",
+        "p {font-size: 16px; margin-block: 0; color: #808080;}",
+        "p:nth-child(2) {font-size: 14px; }",
+        "p:nth-child(2) a {font-size: 14px;}",
+        "p:nth-child(3) a {font-size: var(--heading-h5-font-size);}"
       ],
       "name": "Image with text block",
       "settings": {
@@ -24,7 +28,7 @@
         "mobile_image": "shopify://shop_images/WhatsApp_Image_2024-04-22_at_17.34.44_7c0035ea_3c6cd4f2-493d-40ae-97eb-a4d9734d1c07.jpg",
         "subheading": "",
         "title": "Need support? Please contact us.",
-        "content": "<p><strong>We are available 24/7 via email<br/></strong><a href=\"mailto:information@theformulaiq.com\" title=\"mailto:information@theformulaiq.com\"><strong>information@theformulaiq.com</strong></a></p>",
+        "content": "<p><strong>Mon-Fri (9am to 5pm EST)</strong></p><p><strong>Call us on </strong><a href=\"tel:8006564579\" title=\"tel:8006564579\"><strong>(800) 656-4579</strong></a><strong> or email:</strong></p><p><a href=\"mailto:information@formulaiq.com\" title=\"mailto:information@formulaiq.com\"><strong>information@formulaiq.com</strong></a></p>",
         "button_text": "Contact Us",
         "button_link": "shopify://pages/contact-us",
         "background_type": "boxed",
@@ -57,7 +61,7 @@
         "item_HfRJbf": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/FIQ_footer_badges_55f5b63c-59a6-496a-b86b-8b565c335c33.png",
+            "image": "shopify://shop_images/Formula_IQ_Website_Footer_Icons.png",
             "image_width": 100,
             "image_border": "rgba(0,0,0,0)",
             "title": "",
@@ -76,12 +80,13 @@
       ],
       "custom_css": [
         "h2 {font-size: var(--heading-h2-font-size); line-height: 1.1;}",
-        "@media screen and (min-width: 741px) {.multi-column__inner {grid-template-columns: repeat(2, minmax(0, 1fr)); }}"
+        "@media screen and (min-width: 741px) {.multi-column__inner {grid-template-columns: repeat(2, minmax(0, 1fr)); } .multi-column__image-wrapper:only-child {margin-inline-end: 0; }}"
       ],
       "name": "Multi-column",
       "settings": {
         "reveal_on_scroll": true,
         "stack_items": true,
+        "column_border": false,
         "subheading": "",
         "title": "",
         "content": "",
@@ -97,7 +102,7 @@
       "type": "rich-text",
       "custom_css": [
         ".content-box {margin-inline: 0; width: 100%;}",
-        "p {color: #797f88; font-size: 12px; line-height: 18px; letter-spacing: 0.04em;}",
+        "p {color: #797f88; font-size: 12px; line-height: 1.4; letter-spacing: 0.04em;}",
         "img {margin-block: 0;}",
         "section {margin-block-end: 0;}"
       ],

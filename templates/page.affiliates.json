@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_table": false,
         "show_title": true,
         "page_width": "medium"
       }
@@ -30,7 +31,8 @@
             "title": "Join the FIQ mission",
             "content": "<p>Benefit from using your voice to spread health</p>",
             "button_text": "Apply Now",
-            "button_link": ""
+            "button_link": "https://affiliate.activatefiq.com/register",
+            "show_icon": false
           }
         }
       },
@@ -38,7 +40,8 @@
         "item_zJgjUP"
       ],
       "custom_css": [
-        "section {margin: 0;}"
+        "section {margin: 0;}",
+        ".h3 {margin-block-end: 20px;}"
       ],
       "name": "Image with text",
       "settings": {
@@ -115,7 +118,7 @@
     "featured_testimonials_87kXrf": {
       "type": "featured-testimonials",
       "custom_css": [
-        "section {margin-block-end: calc(var(--vertical-breather) * 2);}"
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
       ],
       "name": "Featured testimonials",
       "settings": {
@@ -157,8 +160,9 @@
         "title": "Ready to join us?",
         "content": "<p>Become an FIQ Affiliate today.</p>",
         "button_text": "Apply Now",
-        "button_link": "",
+        "button_link": "https://affiliate.activatefiq.com/register",
         "link_style": "button",
+        "show_icon": false,
         "background_type": "boxed",
         "text_width": "medium",
         "text_position": "middle_left",

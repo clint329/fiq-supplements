@@ -50,10 +50,10 @@
             <div class="distributor-item">
               <div class="distributor-content">
                 {%- if distributor.logo != blank -%}
-                  {{- distributor.logo | image_url: width: distributor.logo.width | image_tag: loading: 'lazy', sizes: '(max-width: 740px) calc(100vw - 96px), (max-width: 999px) calc(100vw - 160px), 600px', widths: '600,700,800,1000,1200,1400', class: 'distributor-logo' -}}
+                  <a class="link--faded" href="{{- distributor.link -}}">{{- distributor.logo | image_url: width: distributor.logo.width | image_tag: loading: 'lazy', sizes: '(max-width: 740px) calc(100vw - 96px), (max-width: 999px) calc(100vw - 160px), 600px', widths: '600,700,800,1000,1200,1400', class: 'distributor-logo' -}}</a>
                 {%- endif -%}
                 {%- if distributor.title != blank -%}
-                  <h2 class="heading h2 distributor-title">{{- distributor.title -}}</h2>
+                  <h2 class="heading h2 distributor-title"><a href="{{- distributor.link -}}">{{- distributor.title -}}</a></h2>
                 {%- endif -%}
                 {%- if distributor.description != blank -%}
                   <div class="distributor-description">{{ distributor.description | metafield_tag }}</div>

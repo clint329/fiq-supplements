@@ -33,11 +33,12 @@
             "image": "{{ collection.image }}",
             "tab_label": "Item",
             "subheading": "",
-            "breadcrumb": "<p>Supplements / <strong>{{ collection.title }}</strong></p>",
+            "breadcrumb": "<p><a href=\"/collections/all\" title=\"All products\">Supplements</a></p>",
             "title": "{{ collection.title }}",
             "content": "{{ collection.description }}",
             "button_text": "",
-            "button_link": ""
+            "button_link": "",
+            "show_icon": false
           }
         }
       },
@@ -107,6 +108,7 @@
         "button_text": "Quick Ordering",
         "button_link": "/collections/all/?view=quick-ordering",
         "link_style": "button",
+        "show_icon": false,
         "background_type": "boxed",
         "text_width": "medium",
         "text_position": "middle_center",

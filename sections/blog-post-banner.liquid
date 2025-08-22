@@ -23,12 +23,7 @@
   <nav aria-label="{{ 'general.breadcrumb.title' | t }}" class="breadcrumb breadcrumb--floating text--xsmall text--subdued hidden-pocket">
     <ol class="breadcrumb__list" role="list">
       <li class="breadcrumb__item">
-        {% comment %} <a class="breadcrumb__link" href="{{ routes.root_url }}">{{ 'general.breadcrumb.home' | t }}</a> {% endcomment %}
-        <a class="breadcrumb__link" href="/pages/blog">Educational Resource Center</a>
-      </li>
-
-      <li class="breadcrumb__item">
-        <a class="breadcrumb__link" href="{{ blog.url }}">{{- blog.title -}}</a>
+        <a class="breadcrumb__link" href="{{ blog.url }}">Educational Resource Center</a>
       </li>
 
       <li class="breadcrumb__item">
@@ -41,11 +36,28 @@
     <div class="container container--small">
       <h1 class="article__title heading h1">{{ article.title }}</h1>
 
-      <a class="article__category" href="{{ blog.url }}">{{- blog.title -}}</a>
-      {%- assign blog_icon = blog.metafields.custom.icon -%}
+      <a href="{{ blog.url }}/tagged/{{ article.tags.first | handle }}" class="article__category">{{ article.tags.first }}</a>
+      {%- assign blog_icon = article.metafields.custom.icon -%}
       {%- if blog_icon -%}
         {{- blog_icon | image_url: width: blog_icon.width | image_tag: loading: 'lazy', sizes: '40px', class: 'article-category__icon' -}}
-      {%- endif -%}    
+      {%- endif -%}
+
+      {%- if article.metafields.custom.summary_paragraph.value != blank -%}
+        <div class="summary-paragraph">
+          {{- article.metafields.custom.summary_paragraph.value -}}
+        </div>
+      {%- endif -%}
+
+      {%- if article.metafields.custom.icon_boxes.value != blank -%}
+        <div class="icons-wrapper">
+          {%- for icon_box in article.metafields.custom.icon_boxes.value -%}
+            <div class="icon-box">
+              {{ icon_box.icon | image_url: width: icon_box.icon.width | image_tag: loading: 'lazy' }}
+              <span>{{ icon_box.text | escape }}</span>
+            </div>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
 
       {%- if article.image -%}
         {%- comment -%}Performance note: this image must not be lazyloaded as it contributes to the LCP{%- endcomment -%}

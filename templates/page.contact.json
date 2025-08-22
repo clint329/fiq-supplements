@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_table": false,
         "show_title": true,
         "page_width": "medium"
       }
@@ -39,7 +40,7 @@
         "title": "Leave us a message",
         "content": "<p>Please use the form provided below to contact us. Our dedicated and friendly team will get back to you within 48 hours.</p>",
         "text_1_heading": "Need support? Please contact us.",
-        "text_1_text": "<p>We are available 24/7 via email</p><p><a href=\"mailto:information@theformulaiq.com\" title=\"mailto:information@theformulaiq.com\">information@theformulaiq.com</a></p>",
+        "text_1_text": "<p><strong>Call us on </strong><a href=\"tel:8006564579\" title=\"tel:8006564579\"><strong>(800) 656-4579</strong></a><strong> or email:</strong></p><p><a href=\"mailto:information@formulaiq.com\" title=\"mailto:information@formulaiq.com\"><strong>information@formulaiq.com</strong></a></p><p><strong>Mon-Fri (9am to 5pm EST)</strong></p>",
         "text_2_heading": "",
         "text_2_text": "",
         "background": "rgba(0,0,0,0)",

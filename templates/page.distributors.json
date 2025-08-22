@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_table": false,
         "show_title": true,
         "page_width": "medium"
       }
@@ -30,7 +31,8 @@
             "title": "Find our products a little closer to home",
             "content": "<p>We have partnered with some of the best online natural health stores around the world so you can always access the best pricing and shipping available in your country.</p><p><em>* Note It’s not always possible for Distributors stock our entire supplement range. Please check their websites for availability and pricing. Feel free to contact them directly with any queries or to request your favorite products.</em></p>",
             "button_text": "",
-            "button_link": ""
+            "button_link": "",
+            "show_icon": false
           }
         }
       },
@@ -39,7 +41,7 @@
       ],
       "custom_css": [
         "section {margin: 0;}",
-        ".h3 {max-width: 100%;}",
+        ".h3 {max-width: 100%; margin-block-end: 20px;}",
         "p:not(:last-child) {max-width: 500px;}",
         "em {font-size: 12px; color: #797f88; margin-top: 35px; letter-spacing: 0.5px; line-height: 17px; display: block; font-style: normal;}"
       ],
@@ -61,7 +63,7 @@
     "text_with_text_NXEmHj": {
       "type": "text-with-text",
       "custom_css": [
-        "section {margin-block-start: calc(var(--vertical-breather) * 2);}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
         ".text-container {padding: 8px 0;}",
         "h3 {max-width: 100%;}",
         ".button {min-width: 200px;}",

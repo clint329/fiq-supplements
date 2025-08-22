@@ -82,6 +82,10 @@ NOTE TO DEVELOPERS: welcome to FIQ theme! We hope that you will enjoy editing th
     {% assign feature_classes = feature_classes | append: ' features--image-zoom' %}
   {%- endif -%}
 
+  {%- if request.path contains 'tagged' -%}
+    {% assign feature_classes = feature_classes | append: ' tagged' %}
+  {%- endif -%}
+
   <body class="no-focus-outline {{ feature_classes }}" data-instant-allow-query-string>
     {%- comment -%}Common SVG definitions that we are re-using in several places{%- endcomment -%}
     <svg class="visually-hidden">

@@ -27,7 +27,7 @@
     "custom_html_eNFiDd": {
       "type": "custom-html",
       "custom_css": [
-        "section {margin-block: 16px;}",
+        "section {margin-block-start: calc(var(--vertical-breather) * 0.75); margin-block-end: calc(var(--vertical-breather) * 1.5);}",
         ".h1 {margin-block-start: 10px;}"
       ],
       "name": "Custom HTML",

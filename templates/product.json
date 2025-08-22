@@ -82,21 +82,6 @@
       "disabled": true,
       "settings": {}
     },
-    "ingredients_ePxDxd": {
-      "type": "ingredients",
-      "name": "Ingredients",
-      "settings": {
-        "subheading": "",
-        "title": "",
-        "image": "{{ product.metafields.custom.ingredient_image.value }}",
-        "mobile_image": "{{ product.metafields.custom.ingredient_image_mobile.value }}",
-        "show_ingredients": true,
-        "add_vertical_spacing": true,
-        "background_type": "full_width",
-        "background": "rgba(0,0,0,0)",
-        "text_color": "rgba(0,0,0,0)"
-      }
-    },
     "text_with_icons_CMHrWV": {
       "type": "text-with-icons",
       "blocks": {
@@ -138,13 +123,15 @@
       ],
       "custom_css": [
         ".heading {font-size: 16px; line-height: 1.5; text-transform: none; letter-spacing: 0;}",
-        ".text-with-icons__item {display: flex; gap: 24px; align-items: center; justify-content: center;}",
+        ".text-with-icons__list {display: grid; margin-inline: 0;}",
+        ".text-with-icons__dots {display: none;}",
+        ".text-with-icons__item {display: flex; gap: 24px; align-items: center; justify-content: flex-start; padding: 24px; background: #f9f9f9;}",
         ".text-with-icons__icon-wrapper {margin-block-end: 0;}",
         ".text-with-icons__custom-icon {padding: 9px; background-color: #fff; border-radius: 50%; width: 40px;}"
       ],
       "name": "Text with icons",
       "settings": {
-        "background": "#f9f9f9",
+        "background": "rgba(0,0,0,0)",
         "text_color": "rgba(0,0,0,0)"
       }
     },
@@ -161,9 +148,25 @@
         "button_text_color": "rgba(0,0,0,0)"
       }
     },
+    "ingredients_ePxDxd": {
+      "type": "ingredients",
+      "name": "Ingredients",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "image": "{{ product.metafields.custom.ingredient_image.value }}",
+        "mobile_image": "{{ product.metafields.custom.ingredient_image_mobile.value }}",
+        "show_ingredients": true,
+        "add_vertical_spacing": true,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
     "faq_xkaGAc": {
       "type": "faq",
       "custom_css": [
+        "section {margin-block-start: calc(var(--vertical-breather) * 2);}",
         "@media screen and (min-width: 741px) {.faq__item .collapsible-toggle, .faq__item .collapsible__content {padding-inline: 0; }}"
       ],
       "name": "FAQ",
@@ -178,6 +181,9 @@
     },
     "profile_RFVBYD": {
       "type": "profile",
+      "custom_css": [
+        "section {margin-block-start: calc(var(--vertical-breather) * 2);}"
+      ],
       "name": "Profile",
       "settings": {
         "product": "{{ product }}",
@@ -247,6 +253,9 @@
     },
     "newsletter_a9BzQE": {
       "type": "newsletter",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
       "name": "Newsletter",
       "settings": {
         "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
@@ -264,9 +273,9 @@
   "order": [
     "main",
     "product-content",
-    "ingredients_ePxDxd",
     "text_with_icons_CMHrWV",
     "compare_PDCYmx",
+    "ingredients_ePxDxd",
     "faq_xkaGAc",
     "profile_RFVBYD",
     "17544718365c3924e0",
