@@ -11,5 +11,20 @@
     <div id="wpd_signup_custom_section_placement_3">
         {% section 'featured-testimonials' %}
     </div>
+
+    <script>
+    window.addEventListener("DOMContentLoaded", (event) => {
+        if(document.querySelector('#wpdMainContainer') && document.querySelector('#wpd_signup_custom_section_placement_3')){
+            document.querySelector('#wpdMainContainer').insertAdjacentElement('afterend', document.querySelector('#wpd_signup_custom_section_placement_3'))
+        }
+        if(document.querySelector('#wpdMainContainer') && document.querySelector('#wpd_signup_custom_section_placement_2')){
+            document.querySelector('#wpdMainContainer').insertAdjacentElement('afterend', document.querySelector('#wpd_signup_custom_section_placement_2'))
+        }
+        if(document.querySelector('#wpdMainContainer') && document.querySelector('#wpd_signup_custom_section_placement_1')){
+            document.querySelector('#wpdMainContainer').insertAdjacentElement('afterend', document.querySelector('#wpd_signup_custom_section_placement_1'))
+        }
+    });
+    
+    </script>
     {% endif %}
 {% endif %}
