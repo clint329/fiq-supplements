@@ -1,6 +1,6 @@
 {% if canonical_url contains "/apps/wpdapp" %}
     {% if canonical_url contains "apps/wpdapp/wholesale/login" %}
-        <style>
+        {% comment %} <style>
             .wpd-login-info-extra-point-wrapper {
             margin-top: 50px;
             }
@@ -40,7 +40,7 @@
                 <p><a href="#" class="patient-button">Register as Patient</a></p>`;
             }
         });
-        </script>
+        </script> {% endcomment %}
 
     {% elsif canonical_url contains "apps/wpdapp/wholesale" %}
     {% else %}
