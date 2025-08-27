@@ -175,12 +175,20 @@
               "dropdown_option_6": "",
               "dropdown_option_7": ""
             }
+          },
+          "text_block_e6QXxq": {
+            "type": "text_block",
+            "settings": {
+              "text_input": "Physician License Number",
+              "isRequired": true
+            }
           }
         },
         "block_order": [
           "text_block_afLNef",
           "phone_block_6ENtyy",
-          "dropdown_block_adx8NE"
+          "dropdown_block_adx8NE",
+          "text_block_e6QXxq"
         ],
         "settings": {}
       }
