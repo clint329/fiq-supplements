@@ -137,6 +137,52 @@
           "overlay_color": "#000000",
           "overlay_opacity": 30
         }
+      },
+      "wsg-registration-settings": {
+        "type": "wsg-registration-settings",
+        "settings": {
+          "page-title": "Apply for a Wholesale Account",
+          "description": "<p>Use this form to apply for a wholesale account.</p>",
+          "custom-html": ""
+        }
+      },
+      "wsg-custom-fields": {
+        "type": "wsg-custom-fields",
+        "blocks": {
+          "text_block_afLNef": {
+            "type": "text_block",
+            "settings": {
+              "text_input": "Company Name",
+              "isRequired": true
+            }
+          },
+          "phone_block_6ENtyy": {
+            "type": "phone_block",
+            "settings": {
+              "phone_text_input": "Phone",
+              "isRequired": true
+            }
+          },
+          "dropdown_block_adx8NE": {
+            "type": "dropdown_block",
+            "settings": {
+              "dropdown_label": "Are you an active licensed physician?",
+              "dropdown_option_1": "Yes",
+              "dropdown_option_2": "No",
+              "dropdown_option_3": "",
+              "dropdown_option_4": "",
+              "dropdown_option_5": "",
+              "dropdown_option_6": "",
+              "dropdown_option_7": ""
+            }
+          }
+        },
+        "block_order": [
+          "text_block_afLNef",
+          "phone_block_6ENtyy",
+          "dropdown_block_adx8NE"
+        ],
+        "settings": {}
       }
     },
     "content_for_index": [],
