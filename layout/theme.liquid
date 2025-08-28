@@ -74,7 +74,8 @@ NOTE TO DEVELOPERS: welcome to FIQ theme! We hope that you will enjoy editing th
     <script src="{{ 'custom.js' | asset_url }}" defer></script>
 
     {{ content_for_header }}
-  </head>
+  {% render 'wsg-custom' %}
+</head>
 
   {%- assign feature_classes = '' -%}
 
