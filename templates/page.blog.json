@@ -1,0 +1,199 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_table": false,
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "text_with_text_YFkGhy": {
+      "type": "text-with-text",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
+        ".button {margin-block-start: 36px; min-width: 200px;}"
+      ],
+      "name": "Text with text",
+      "settings": {
+        "left_subheading": "",
+        "left_title": "",
+        "left_content": "",
+        "left_liquid": "<div class=\"featured-article-wrapper\">\n  {{ images['Blog_Icon_-_Health_Condition.png'] | image_url: width: 80 | image_tag }}\n  <h2 class=\"heading h2\">Doomed For Diabetes</h2>\n  <div class=\"content\">\n    <p>Doomed For Diabetes: Life is short. Eat dessert first. Not so fast. While dessert is great, we certainly should be paying attention to the epidemic in the United States that is actually robbing us of our lives. The average American has a one in three chance of developing diabetes symptoms in their life. If those numbers don’t alarm you, don’t worry they get worse. Another 86 million people have prediabetes, with almost 30% of them developing diabetes within five years. The most concern...</p>\n  </div>\n</div>",
+        "left_show_icon_boxes": false,
+        "left_button_text": "Read More",
+        "left_button_link": "shopify://blogs/resources/doomed-for-diabetes",
+        "right_subheading": "",
+        "right_title": "",
+        "right_content": "",
+        "right_liquid": "",
+        "right_show_icon_boxes": true,
+        "right_button_text": "",
+        "right_button_link": "",
+        "background_type": "boxed",
+        "background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_blogs_CVWWfY": {
+      "type": "featured-blogs",
+      "blocks": {
+        "blog_hXeUgd": {
+          "type": "blog",
+          "settings": {
+            "blog": "resources",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "blog_CJ6Ljh": {
+          "type": "blog",
+          "settings": {
+            "blog": "fiq-products-2",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "blog_mjjRm6": {
+          "type": "blog",
+          "settings": {
+            "blog": "root-cause-protocol",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "blog_pmakgf": {
+          "type": "blog",
+          "settings": {
+            "blog": "recipes",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "blog_hXeUgd",
+        "blog_CJ6Ljh",
+        "blog_mjjRm6",
+        "blog_pmakgf"
+      ],
+      "custom_css": [
+        ".h3 {font-size: var(--heading-h2-font-size); max-width: 460px;}",
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Featured blogs",
+      "settings": {
+        "subheading": "",
+        "title": "Educational Resource Center",
+        "content": "",
+        "articles_count": 48,
+        "mobile_articles_per_row": "1",
+        "articles_per_row": 3,
+        "stack_articles": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_cjRF67": {
+      "type": "image-with-text-overlay",
+      "custom_css": [
+        "img {object-position: right;}",
+        ".h2 {font-size: var(--heading-h1-font-size);}",
+        ".button {font-size: 16px;}",
+        ".button-wrapper {margin-block-start: 0;}",
+        ".image-overlay__text-container {margin-block-start: 10px;}",
+        "@media screen and (min-width: 741px) {.content-box {margin-inline-start: 40px; text-align: left; }}"
+      ],
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/newsletter_1.png",
+        "subheading": "",
+        "title": "Shop Now",
+        "content": "",
+        "button_text": "Visit Shop",
+        "button_link": "shopify://collections/all",
+        "link_style": "button",
+        "show_icon": false,
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "newsletter_nMFhJP": {
+      "type": "newsletter",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Newsletter",
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
+        "heading": "Sign up with your email to get a code for",
+        "highlight": "10% OFF",
+        "content": "<p>Applicable for your first order only.</p>",
+        "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
+        "text_background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_testimonials_87kXrf": {
+      "type": "featured-testimonials",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Featured testimonials",
+      "settings": {
+        "subheading": "",
+        "title": "Customer Testimonials",
+        "content": "",
+        "testimonials": [
+          "john-a",
+          "ashley-s",
+          "krista-h",
+          "robert-c-dc-cfm",
+          "susan-huggins",
+          "jeanne-wilson-nd-rcpc"
+        ],
+        "stack_testimonials": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "text_with_text_YFkGhy",
+    "featured_blogs_CVWWfY",
+    "image_with_text_overlay_cjRF67",
+    "newsletter_nMFhJP",
+    "featured_testimonials_87kXrf"
+  ]
+}

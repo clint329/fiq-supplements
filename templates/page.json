@@ -12,9 +12,9 @@
     "main": {
       "type": "main-page",
       "settings": {
-        "show_table": false,
         "show_title": true,
-        "page_width": "medium"
+        "page_width": "medium",
+        "show_table": false
       }
     },
     "newsletter_hTCEKD": {

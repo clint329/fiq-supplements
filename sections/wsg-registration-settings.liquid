@@ -4,16 +4,15 @@ Modifying this file directly can cause problems with Wholesale Gorilla, and is n
 Do not delete unless Wholesale Gorilla has been uninstalled.
 ===============================
 {% endcomment %}
-<div class="wsg-one-half wsg-center">
-    <h1 data-translation-selector="applyH1">{{ section.settings.page-title }}</h1>
+<div class="wsg-one-half">
+    <h1 class="heading h1" data-translation-selector="applyH1">{{ section.settings.page_title }}</h1>
     <div data-translation-selector="applyForWholesaleAccount">{{ section.settings.description }}</div>
     {% if section.settings.image != blank %}
     <div class="registration-form-img-container">
-      <img src="{{ section.settings.image | img_url: '' }}" />
+      <img src="{{ section.settings.image | image_url: '' }}" width="{{ section.settings.image.width }}" height="{{ section.settings.image.height }}" />
     </div>
     {% endif %}
-    {{ section.settings.custom-html }}
-    <hr class='wsg-one-third wsg-element-margin'>
+    {{ section.settings.custom_html }}
 </div>
 
 <script>
@@ -44,20 +43,13 @@ Do not delete unless Wholesale Gorilla has been uninstalled.
   });
 </script>
 
-<style>
-  .registration-form-img-container img {
-    width: 100% !important;
-    object-fit: cover;
-  }
-</style>
-
 {% schema %}
   {
     "name": "WSG Registration Settings",
     "limit": 1,
     "settings": [
       {
-        "id": "page-title",
+        "id": "page_title",
         "type": "text",
         "label": "Page Title",
         "default": "Apply for a Wholesale Account"
@@ -74,7 +66,7 @@ Do not delete unless Wholesale Gorilla has been uninstalled.
         "label": "Image"
       },
       {
-        "id": "custom-html",
+        "id": "custom_html",
         "type": "html",
         "label": "Custom HTML",
         "info" : "Advanced users only. Add html to the page."
