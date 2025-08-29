@@ -1,0 +1,76 @@
+{% comment %}
+===============================
+Modifying this file directly can cause problems with Wholesale Gorilla, and is not recommended.  
+Do not delete unless Wholesale Gorilla has been uninstalled.
+===============================
+{% endcomment %}
+<div class="wsg-one-half">
+    <h1 class="heading h1" data-translation-selector="applyH1">{{ section.settings.page_title }}</h1>
+    <div data-translation-selector="applyForWholesaleAccount">{{ section.settings.description }}</div>
+    {% if section.settings.image != blank %}
+    <div class="registration-form-img-container">
+      <img src="{{ section.settings.image | image_url: '' }}" width="{{ section.settings.image.width }}" height="{{ section.settings.image.height }}" />
+    </div>
+    {% endif %}
+    {{ section.settings.custom_html }}
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const titleElement = document.querySelector('[data-translation-selector="applyH1"]');
+    const descriptionElement = document.querySelector('[data-translation-selector="applyForWholesaleAccount"]');
+
+    // Check if the title element exists and its text content is not default
+    // we need to remove data-translation-selector attr
+    if (titleElement && titleElement.textContent !== 'Apply for a Wholesale Account') {
+      titleElement.removeAttribute('data-translation-selector');
+    } else {
+      if ('{{ page.title }}' !== 'Wholesale Registration Form') {
+        titleElement.textContent = '{{ page.title }}';
+      }
+    }
+
+    // Check if the descriptio element exists and its text content is not default
+    // we need to remove data-translation-selector attr
+    if (descriptionElement && descriptionElement.textContent !== 'Use this form to apply for a wholesale account.') {
+      descriptionElement.removeAttribute('data-translation-selector');
+    } else {
+      const wsgDefaultPageContent = 'Wholesale Gorilla';
+      if (`{{ page.content }}`.indexOf(wsgDefaultPageContent) === -1) {
+        descriptionElement.innerHTML = `{{ page.content }}`;
+      }
+    }
+  });
+</script>
+
+{% schema %}
+  {
+    "name": "WSG Registration Settings",
+    "limit": 1,
+    "settings": [
+      {
+        "id": "page_title",
+        "type": "text",
+        "label": "Page Title",
+        "default": "Apply for a Wholesale Account"
+      },
+      {
+        "id": "description",
+        "type": "richtext",
+        "label": "Description",
+        "default": "<p>Use this form to apply for a wholesale account.</p>"
+      },
+      {
+        "id": "image",
+        "type": "image_picker",
+        "label": "Image"
+      },
+      {
+        "id": "custom_html",
+        "type": "html",
+        "label": "Custom HTML",
+        "info" : "Advanced users only. Add html to the page."
+      }
+    ]
+  }
+{% endschema %}

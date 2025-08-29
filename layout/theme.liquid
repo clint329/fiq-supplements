@@ -74,7 +74,8 @@ NOTE TO DEVELOPERS: welcome to FIQ theme! We hope that you will enjoy editing th
     <script src="{{ 'custom.js' | asset_url }}" defer></script>
 
     {{ content_for_header }}
-  </head>
+  {% render 'wsg-custom' %}
+</head>
 
   {%- assign feature_classes = '' -%}
 
@@ -167,6 +168,6 @@ NOTE TO DEVELOPERS: welcome to FIQ theme! We hope that you will enjoy editing th
     </script>
 
     <script async onload="myInit()" type="text/javascript" src="https://cdn1.stamped.io/files/widget.min.js"></script>
-    <!-- End Stamped --> 
+    <!-- End Stamped -->
   </body>
 </html>

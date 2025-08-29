@@ -65,6 +65,135 @@
           "show_recommendations": false,
           "recommendations_title": "You may also like"
         }
+      },
+      "featured-testimonials": {
+        "type": "featured-testimonials",
+        "custom_css": [
+          ".h3 {font-size: var(--heading-h2-font-size);}",
+          "section {margin-block: calc(var(--vertical-breather) * 2);}"
+        ],
+        "name": "Featured testimonials",
+        "settings": {
+          "subheading": "",
+          "title": "Customer Testimonials",
+          "content": "",
+          "testimonials": [
+            "john-a",
+            "ashley-s",
+            "krista-h",
+            "robert-c-dc-cfm",
+            "susan-huggins",
+            "jeanne-wilson-nd-rcpc"
+          ],
+          "stack_testimonials": false,
+          "background": "rgba(0,0,0,0)",
+          "text_color": "rgba(0,0,0,0)",
+          "button_background": "rgba(0,0,0,0)",
+          "button_text_color": "rgba(0,0,0,0)"
+        }
+      },
+      "newsletter": {
+        "type": "newsletter",
+        "custom_css": [
+          "section {margin-block: calc(var(--vertical-breather) * 2);}"
+        ],
+        "settings": {
+          "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
+          "heading": "Sign up with your email to get a code for",
+          "highlight": "10% OFF",
+          "content": "<p>Applicable for your first order only.</p>",
+          "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
+          "text_background": "#f9f9f9",
+          "text_color": "rgba(0,0,0,0)",
+          "button_background": "rgba(0,0,0,0)",
+          "button_text_color": "rgba(0,0,0,0)"
+        }
+      },
+      "image-with-text-overlay": {
+        "type": "image-with-text-overlay",
+        "custom_css": [
+          "section {margin-block-start: calc(var(--vertical-breather) * 2.5);}",
+          "img {object-position: right;}",
+          ".h2 {font-size: var(--heading-h1-font-size); margin-block-end: 10px;}",
+          ".button {font-size: 16px;}",
+          ".image-overlay__text-container {margin-block-start: 10px;}",
+          ".content-box {margin-inline: 12px;}",
+          "@media screen and (min-width: 741px) {.content-box {margin-inline-start: 40px; margin-inline-end: auto; text-align: left; }}"
+        ],
+        "settings": {
+          "reveal_on_scroll": true,
+          "section_height": "auto",
+          "image": "shopify://shop_images/newsletter_1.png",
+          "subheading": "",
+          "title": "Shop Now",
+          "content": "",
+          "button_text": "Visit Shop",
+          "button_link": "shopify://collections/all",
+          "link_style": "button",
+          "show_icon": false,
+          "background_type": "boxed",
+          "text_width": "medium",
+          "text_position": "middle_center",
+          "text_color": "#ffffff",
+          "button_background": "#ffffff",
+          "button_text_color": "#000000",
+          "overlay_color": "#000000",
+          "overlay_opacity": 0
+        }
+      },
+      "wsg-registration-settings": {
+        "type": "wsg-registration-settings",
+        "settings": {
+          "page_title": "Wholesale Registration",
+          "description": "",
+          "custom_html": ""
+        }
+      },
+      "wsg-custom-fields": {
+        "type": "wsg-custom-fields",
+        "blocks": {
+          "text_block_afLNef": {
+            "type": "text_block",
+            "settings": {
+              "text_input": "Company Name",
+              "isRequired": true
+            }
+          },
+          "phone_block_6ENtyy": {
+            "type": "phone_block",
+            "settings": {
+              "phone_text_input": "Phone",
+              "isRequired": true
+            }
+          },
+          "dropdown_block_adx8NE": {
+            "type": "dropdown_block",
+            "settings": {
+              "dropdown_label": "Are you an active licensed physician?",
+              "dropdown_option_1": "Yes",
+              "dropdown_option_2": "No",
+              "dropdown_option_3": "",
+              "dropdown_option_4": "",
+              "dropdown_option_5": "",
+              "dropdown_option_6": "",
+              "dropdown_option_7": ""
+            }
+          },
+          "text_block_e6QXxq": {
+            "type": "text_block",
+            "settings": {
+              "text_input": "Physician License Number",
+              "isRequired": true
+            }
+          }
+        },
+        "block_order": [
+          "text_block_afLNef",
+          "phone_block_6ENtyy",
+          "dropdown_block_adx8NE",
+          "text_block_e6QXxq"
+        ],
+        "settings": {}
       }
     },
     "content_for_index": [],
@@ -123,6 +252,14 @@
         "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
         "disabled": false,
         "settings": {}
+      },
+      "wholesale_gorilla": {
+        "type": "shopify://apps/wholesale-gorilla/blocks/wsg-header/c48d0487-dff9-41a4-94c8-ec6173fe8b8d",
+        "disabled": false,
+        "settings": {
+          "embed_bg_color": "#000000",
+          "embed_text_color": "#000000"
+        }
       }
     }
   },
