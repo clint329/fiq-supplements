@@ -476,7 +476,7 @@ p a:not(.button), .rte a:not(.button), .link {
   text-decoration: underline;
   -webkit-text-decoration-color: rgba(var(--text-color), .35);
   text-decoration-color: rgba(var(--text-color), .35);
-  transition: text-decoration-color .2s ease-in-out, color .2s ease-in-out;
+  transition: text-decoration-color .4s ease-in-out, color .4s ease-in-out;
 }
 
 .heading--small.link {
@@ -503,7 +503,7 @@ p a:not(.button), .rte a:not(.button), .link {
   background: currentColor;
   width: 100%;
   height: 1px;
-  transition: transform .3s;
+  transition: transform .4s;
   position: absolute;
   bottom: 2px;
   left: 0;
@@ -1464,6 +1464,8 @@ p a:not(.button), .rte a:not(.button), .link {
 
 .breadcrumb {
   z-index: 1;
+  color: #767676;
+  font-size: calc(var(--base-font-size) - 2px);
 }
 
 .breadcrumb a {
@@ -4071,7 +4073,7 @@ shopify-accelerated-checkout, shopify-accelerated-checkout-cart {
     background-position: 100% -100%, 100% 100%;
     background-repeat: no-repeat;
     background-size: 100% 200%, 100% 100%;
-    transition: background-position .3s cubic-bezier(.215, .61, .355, 1);
+    transition: background-position .4s cubic-bezier(.215, .61, .355, 1);
     transform: translateZ(0);
   }
 
@@ -5546,6 +5548,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .product-facet__sort-by-title {
   padding-inline-end: 7px;
+  display: none;
 }
 
 .product-facet__product-list {
@@ -7374,10 +7377,12 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 .contact__text-list .rte p {
   color: #808080;
   margin-block: 0;
+  line-height: 1.5;
 }
 
 .contact__text-list .rte p:first-child {
-  font-size: 14px;
+  font-size: 16px;
+  color: var(--text-color);
 }
 
 .contact__text-list .rte p:nth-child(2) {
@@ -7389,6 +7394,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   color: rgb(var(--primary-button-background));
   display: inline-block;
   position: relative;
+}
+
+.contact__text-list .rte p:first-child a {
+  color: var(--text-color);
 }
 
 .contact__text-list .rte a::after {
@@ -7404,7 +7413,8 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   transform: scaleX(0);
 }
 
-.contact__text-list .rte a:hover {
+.contact__text-list .rte a:hover,
+.contact__text-list .rte p:first-child a:hover {
   color: rgb(var(--primary-button-background));
 }
 
@@ -7415,6 +7425,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
 .contact__text-list .rte p:not(.heading)+p {
   margin-block-start: 0;
+}
+
+.contact__text-list .rte p:last-child {
+  margin-block-start: 12px !important;
 }
 
 .contact__main {
@@ -7483,6 +7497,14 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
   .contact__aside {
     max-width: 50%;
+  }
+
+  .contact__text-list .rte p:first-child {
+    font-size: 18px;
+  }
+
+  .contact__text-list .rte p:nth-child(2) {
+    font-size: 28px;
   }
 }
 
@@ -8058,7 +8080,11 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 }
 
 .header__logo-image {
-  transition: opacity .2s ease-in-out;
+  transition: opacity .4s ease-in-out;
+}
+
+.header__logo-link:hover .header__logo-image {
+  opacity: 0.8;
 }
 
 .header__logo-image--transparent {
@@ -8132,6 +8158,12 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   justify-content: flex-end;
   align-items: center;
   display: flex;
+}
+
+@media screen and (min-width: 1200px) {
+  .header__secondary-links {
+    max-width: 160px;
+  }
 }
 
 .header__secondary-links .header__linklist {
@@ -9050,7 +9082,7 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
 
   .hero__content .heading--large {
     text-align: center;
-    letter-spacing: -2px;
+    letter-spacing: -1.75px;
   }
 
   .image-with-text-block__content {
@@ -11889,7 +11921,7 @@ shopify-payment-terms {
 }
 
 .main-search__form + .tabs-nav {
-  margin-block-start: 38px;
+  margin-block-start: 24px;
 }
 
 @media screen and (min-width: 741px) {
@@ -11907,7 +11939,7 @@ shopify-payment-terms {
   }
 
   .main-search__form + .tabs-nav {
-    margin-block-start: 68px;
+    margin-block-start: 32px;
   }
 }
 
@@ -12632,7 +12664,7 @@ shopify-payment-terms {
 
 @media screen and (min-width: 1000px) {
   .text-with-icons__list {
-    grid-auto-columns: minmax(200px, 400px);
+    grid-auto-columns: minmax(200px, 500px);
     grid-auto-flow: column;
     justify-content: center;
     gap: 48px;
@@ -13046,7 +13078,7 @@ shopify-payment-terms {
 .mega-menu__collection-wrapper .product-item-meta__title {
   margin-block-end: 0;
   font-size: calc(var(--base-font-size) - 2px);
-  font-weight: 400;
+  font-weight: 500;
   text-transform: none;
 }
 

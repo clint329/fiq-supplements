@@ -5015,24 +5015,24 @@ var DesktopNavigation = class extends CustomHTMLElement {
       }
       menuItem.setAttribute("aria-expanded", "true");
       dropdown.removeAttribute("hidden");
-      if (dropdown.classList.contains("mega-menu") && !MediaFeatures.prefersReducedMotion()) {
-        const items = Array.from(dropdown.querySelectorAll(".mega-menu__column, .mega-menu__image-push"));
-        items.forEach((item) => {
-          item.getAnimations().forEach((animation2) => animation2.cancel());
-          item.style.opacity = 0;
-        });
-        const animation = new CustomAnimation(new ParallelEffect(items.map((item, index) => {
-          return new CustomKeyframeEffect(item, {
-            opacity: [0, 1],
-            transform: ["translateY(20px)", "translateY(0)"]
-          }, {
-            duration: 250,
-            delay: 100 + 60 * index,
-            easing: "cubic-bezier(0.65, 0, 0.35, 1)"
-          });
-        })));
-        animation.play();
-      }
+      // if (dropdown.classList.contains("mega-menu") && !MediaFeatures.prefersReducedMotion()) {
+      //   const items = Array.from(dropdown.querySelectorAll(".mega-menu__column, .mega-menu__image-push"));
+      //   items.forEach((item) => {
+      //     item.getAnimations().forEach((animation2) => animation2.cancel());
+      //     item.style.opacity = 0;
+      //   });
+      //   const animation = new CustomAnimation(new ParallelEffect(items.map((item, index) => {
+      //     return new CustomKeyframeEffect(item, {
+      //       opacity: [0, 1],
+      //       transform: ["translateY(20px)", "translateY(0)"]
+      //     }, {
+      //       duration: 250,
+      //       delay: 100 + 60 * index,
+      //       easing: "cubic-bezier(0.65, 0, 0.35, 1)"
+      //     });
+      //   })));
+      //   animation.play();
+      // }
       const leaveListener = (event) => {
         if (event.relatedTarget !== null) {
           this.closeDropdown(parentElement);

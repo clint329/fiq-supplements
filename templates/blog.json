@@ -9,40 +9,12 @@
  */
 {
   "sections": {
-    "text_with_text_Ujzwxg": {
-      "type": "text-with-text",
-      "custom_css": [
-        "section {margin-block: calc(var(--vertical-breather) * 2);}",
-        ".button {margin-block-start: 36px; min-width: 200px;}"
-      ],
-      "name": "Text with text",
-      "settings": {
-        "left_subheading": "",
-        "left_title": "",
-        "left_content": "",
-        "left_liquid": "<div class=\"featured-article-wrapper\">\n  {{ images['Blog_Icon_-_Health_Condition.png'] | image_url: width: 80 | image_tag }}\n  <h2 class=\"heading h2\">Doomed For Diabetes</h2>\n  <div class=\"content\">\n    <p>Doomed For Diabetes: Life is short. Eat dessert first. Not so fast. While dessert is great, we certainly should be paying attention to the epidemic in the United States that is actually robbing us of our lives. The average American has a one in three chance of developing diabetes symptoms in their life. If those numbers don’t alarm you, don’t worry they get worse. Another 86 million people have prediabetes, with almost 30% of them developing diabetes within five years. The most concern...</p>\n  </div>\n</div>",
-        "left_show_icon_boxes": false,
-        "left_button_text": "Read More",
-        "left_button_link": "shopify://blogs/resources/doomed-for-diabetes",
-        "right_subheading": "",
-        "right_title": "",
-        "right_content": "",
-        "right_liquid": "<div class=\"icons-wrapper\"><div class=\"icon-box\">\n                    <img src=\"/cdn/shop/files/Icon_12.png?v=1716197094\" alt=\"\" srcset=\"/cdn/shop/files/Icon_12.png?v=1716197094&amp;width=72 72w\" width=\"72\" height=\"73\" loading=\"lazy\">\n                    <span>The average American has a one in three chance of developing diabetes symptoms.</span>\n                  </div><div class=\"icon-box\">\n                    <img src=\"/cdn/shop/files/Icon_13.png?v=1716197094\" alt=\"\" srcset=\"/cdn/shop/files/Icon_13.png?v=1716197094&amp;width=72 72w\" width=\"72\" height=\"73\" loading=\"lazy\">\n                    <span>86 million people have prediabetes.</span>\n                  </div><div class=\"icon-box\">\n                    <img src=\"/cdn/shop/files/Icon_14.png?v=1716197094\" alt=\"\" srcset=\"/cdn/shop/files/Icon_14.png?v=1716197094&amp;width=72 72w\" width=\"72\" height=\"73\" loading=\"lazy\">\n                    <span>Many people with type 2 diabetes have signs so mild.</span>\n                  </div><div class=\"icon-box\">\n                    <img src=\"/cdn/shop/files/Icon_15.png?v=1716197094\" alt=\"\" srcset=\"/cdn/shop/files/Icon_15.png?v=1716197094&amp;width=72 72w\" width=\"72\" height=\"73\" loading=\"lazy\">\n                    <span>Many of the signs can come in stages and gradually increase.</span>\n                  </div></div>",
-        "right_show_icon_boxes": false,
-        "right_button_text": "",
-        "right_button_link": "",
-        "background_type": "boxed",
-        "background": "#f9f9f9",
-        "text_color": "rgba(0,0,0,0)",
-        "button_background": "rgba(0,0,0,0)",
-        "button_text_color": "rgba(0,0,0,0)"
-      }
-    },
     "main": {
       "type": "main-blog",
       "custom_css": [
         ".h3 {font-size: var(--heading-h2-font-size); max-width: 460px;}",
-        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+        "section {margin-block: calc(var(--vertical-breather) * 2);}",
+        ".button {margin-block-start: 36px; min-width: 200px;}"
       ],
       "settings": {
         "show_blog_title": true,
@@ -124,7 +96,6 @@
     }
   },
   "order": [
-    "text_with_text_Ujzwxg",
     "main",
     "image_with_text_overlay_hTfy7A",
     "newsletter_WCFibJ",

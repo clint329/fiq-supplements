@@ -101,7 +101,7 @@
       "free_shipping_remaining_html": "You are{{ remaining_amount }} away from Free Shipping",
       "free": "Free!",
       "no_more_stock": "No more stock",
-      "shipping_tax_note_html": "Shipping, taxes, and discount codes are calculated at checkout.",
+      "shipping_tax_note_html": "Shipping, taxes, and discount codes are calculated at checkout. For orders shipped outside the US, your local customs office may apply import taxes or fees. These are not included in our product prices or shipping costs and would be payable by you upon delivery.",
       "product": "Product",
       "quantity": "Quantity",
       "decrease_quantity": "Decrease quantity",

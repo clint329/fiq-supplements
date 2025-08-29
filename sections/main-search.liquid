@@ -79,7 +79,7 @@
       {%- endcase -%}
     {%- endcapture -%}
 
-    <div class="page-header {% if search.results_count == 0 %}page-header--clear{% endif %} page-header--secondary">
+    <div class="page-header {% if search.results_count == 0 %}page-header--clear{% endif %}">
       <div class="container">
         <h1 class="heading h3">{{ 'search.general.terms' | t: terms: search.terms }}</h1>
 

@@ -250,11 +250,11 @@
             </table>
 
             {%- if product.metafields.custom.below_table_text != blank -%}
-              <div class="below-table-content">{{ product.metafields.custom.below_table_text }}</div>
+              <div class="below-table-content text--xsmall">{{ product.metafields.custom.below_table_text }}</div>
             {%- endif -%}
 
             {%- if product.metafields.custom.other_ingredients != blank -%}
-              <div class="g-info">Other Ingredients: <span>{{ product.metafields.custom.other_ingredients }}</span></div>
+              <div class="g-info text--xsmall">Other Ingredients: <span>{{ product.metafields.custom.other_ingredients }}</span></div>
             {%- endif -%}
           </div>
         </collapsible-content>
