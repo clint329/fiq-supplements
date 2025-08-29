@@ -1251,6 +1251,8 @@ p a:not(.button), .rte a:not(.button), .link {
   background: none;
   display: block;
   overflow: visible;
+  width: revert !important;
+  height: revert !important;
 }
 
 .icon--inline {
@@ -5887,6 +5889,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   justify-content: center;
   align-items: center;
   gap: 4px;
+}
+
+.announcement-bar__message .icon {
+  fill: unset;
 }
 
 .announcement-bar__close-button {
@@ -15483,4 +15489,171 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
 
 .tagged .shopify-section--text-with-text {
   display: none;
+}
+
+/* wsg-registration-form-wrapper */
+.wsg-registration-form-wrapper {
+  flex-direction: column-reverse;
+}
+
+.wsg-registration-form-wrapper .text-container .h1 {
+  margin-block-end: 16px;
+}
+
+.wsg-registration-form-wrapper .wholesale-registration {
+  margin-block-end: 24px;
+}
+
+.wsg-registration-form-wrapper .wholesale-registration li {
+  line-height: 1.5;
+  padding-block: 0;
+}
+
+.wsg-registration-form-wrapper .why-register ul {
+  color: rgb(var(--product-on-sale-accent));
+  list-style: none;
+  margin: 20px 0 20px 5px;
+}
+
+.wsg-registration-form-wrapper .why-register li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1.5;
+}
+
+.wsg-registration-form-wrapper .terms {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.wsg-registration-form-wrapper .terms .link--animated {
+  font-weight: 500;
+  color: rgb(var(--root-primary-button-background));
+  display: inline-block;
+  text-decoration: none;
+}
+
+.wsg-registration-form-wrapper .terms .link--animated:hover {
+  color: rgb(var(--root-primary-button-background));
+}
+
+.wsg-registration-form-wrapper .not-professional {
+  margin-block-start: 40px;
+  line-height: 1.5;
+}
+
+.wsg-registration-form-wrapper .not-professional .button {
+  color: rgb(var(--root-primary-button-background));
+  border-color: rgb(var(--root-primary-button-background));
+}
+
+.wsg-proxy-container #wsg-title {
+  font-size: var(--heading-h1-font-size);
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin-block-end: 16px;
+}
+
+.wsg-proxy-container #wsg-account-container {
+  max-width: 880px;
+  padding-inline: var(--container-gutter);
+  --container-outer-margin: 0px;
+  width: 100%;
+  margin: var(--vertical-breather) auto;
+}
+
+.wsg-proxy-container #wsg-account-title {
+  font-size: var(--heading-h2-font-size);
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin-block-end: 16px;
+}
+
+.wsg-proxy-container #wsg-login-desc {
+  margin: 0;
+}
+
+.wsg-proxy-container #wsg-account-msg {
+  line-height: 1.5;
+}
+
+.wsg-proxy-container #wsg-signup-link {
+  font-size: 1em;
+}
+
+.wsg-proxy-container #customer_login a {
+  width: max-content;
+  display: inline-block;
+  position: relative;
+  font-weight: 500;
+  color: rgb(var(--root-primary-button-background));
+  text-decoration: none;
+}
+
+.wsg-proxy-container #customer_login a:hover {
+  color: rgb(var(--root-primary-button-background));
+}
+
+.wsg-proxy-container #customer_login a::after {
+  content: "";
+  transform-origin: var(--transform-origin-center);
+  background: currentColor;
+  width: 100%;
+  height: 1px;
+  transition: transform .3s;
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  transform: scaleX(0);
+}
+
+.wsg-proxy-container #customer_login a:hover::after {
+  transform-origin: var(--transform-origin-center);
+  transform: scaleX(1);
+}
+
+.wsg-proxy-container .wsg-login-input {
+  text-align: left;
+  margin-block-start: 0;
+}
+
+.wsg-proxy-container #customer_login label,
+.wsg-proxy-container #recover_password label {
+  text-align: left;
+  display: block;
+}
+
+.wsg-proxy-container #recover_password p {
+  line-height: 1.5;
+}
+
+.wsg-view .wsg-button-container .wsg-button-fix {
+  display: flex;
+  align-items: center;
+}
+
+@media only screen and (min-width: 751px) {
+  .wsg-proxy-container .wsg-show-variants,
+  .wsg-proxy-container .wsg-variant-info {
+    align-items: center;
+  }
+
+  .wsg-proxy-container .wsg-variant-title-block {
+    justify-content: center;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .wsg-registration-form-wrapper {
+    flex-direction: row;
+  }
+
+  .wsg-registration-form-wrapper .text-container {
+    padding-inline: 40px;
+  }
+
+  .wsg-registration-form-wrapper .wholesale-registration {
+    padding-block-start: 10px;
+  }
 }

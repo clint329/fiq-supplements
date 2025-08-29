@@ -78,8 +78,8 @@
   }
 </script>
 
-{% assign wsgUrl = page.url | split:"/" | last %}
-{% case wsgUrl %}
+{% assign wsg_url = page.url | split:"/" | last %}
+{% case wsg_url %}
   {% when 'ws-account-create' %}
     <div id="wsg-account-create" class='wsg-proxy-container'></div>
 
@@ -236,3 +236,7 @@
       }, { once: true });
     </script>
 {% endcase %}
+
+{%- section 'image-with-text-overlay' -%}
+{%- section 'newsletter' -%}
+{%- section 'featured-testimonials' -%}
