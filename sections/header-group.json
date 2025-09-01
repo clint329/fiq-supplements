@@ -100,7 +100,7 @@
         "logo": "{{ shop.brand.logo }}",
         "logo_max_width": 200,
         "mobile_logo_max_width": 140,
-        "navigation_menu": "mobile-menu",
+        "navigation_menu": "primary-menu",
         "sidebar_navigation_menu": "mobile-menu",
         "header_layout": "logo_left_navigation_center",
         "show_icons": true,
