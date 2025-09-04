@@ -242,8 +242,8 @@
                 {%- for supplement_fact in product.metafields.custom.supplement_facts.value -%}
                   <tr>
                     <td>{{ supplement_fact.title }}</td>
-                    <td>{{ supplement_fact.qty }}</td>
                     <td>{{ supplement_fact.value }}</td>
+                    <td>{{ supplement_fact.qty }}</td>
                   </tr>
                 {%- endfor -%}
               </tbody>
