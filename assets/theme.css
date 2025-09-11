@@ -13572,9 +13572,21 @@ shopify-payment-terms {
   line-height: 1.3em;
 }
 
+.quick-ordering .product-meta__notice {
+  margin-block-start: 4px;
+  margin-block-end: 10px;
+}
+
 .mega-menu__collection-wrapper .product-meta__notice,
 .mega-menu__collection-wrapper .product-item__label-list {
   display: none;
+}
+
+@media screen and (min-width: 741px) {
+  .quick-ordering .product-meta__notice {
+    margin: -50px 25% 0;
+    width: 50%;
+  }
 }
 
 .main-product .product-meta__title {
