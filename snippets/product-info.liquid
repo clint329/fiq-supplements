@@ -22,6 +22,10 @@
       </h2>
     {% endunless %}
 
+    {%- if product.metafields.custom.product_notice != blank -%}
+      <div class="product-meta__notice">{{ product.metafields.custom.product_notice }}</div>
+    {%- endif -%}
+
     {%- if product.metafields.custom.size != blank -%}
       <div class="product-meta__size">{{ product.metafields.custom.size }}</div>
     {%- endif -%}
@@ -153,7 +157,9 @@
     </product-payment-terms>
   </product-meta>
 
-  {%- render 'product-form', product: product, product_form_id: product_form_id, update_url: update_url -%}
+  {%- if product.available -%}
+    {%- render 'product-form', product: product, product_form_id: product_form_id, update_url: update_url -%}
+  {%- endif -%}
 
   <div class="product__block product__deal">
     <div class="product__deal-item text--xsmall">

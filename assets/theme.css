@@ -13557,6 +13557,21 @@ shopify-payment-terms {
 }
 
 /* Main Product */
+.product-meta__notice {
+  background-color: #fff5b5;
+  padding: 10px 15px;
+  color: #af7300;
+  margin: 4% 0px;
+  border-radius: 5px;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.product-item__info--with-button .product-meta__notice {
+  margin: 0 12px 4%;
+  line-height: 1.3em;
+}
+
 .main-product .product-meta__title {
   margin-block-start: 12px;
   margin-block-end: 8px;
