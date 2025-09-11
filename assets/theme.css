@@ -13572,6 +13572,11 @@ shopify-payment-terms {
   line-height: 1.3em;
 }
 
+.mega-menu__collection-wrapper .product-meta__notice,
+.mega-menu__collection-wrapper .product-item__label-list {
+  display: none;
+}
+
 .main-product .product-meta__title {
   margin-block-start: 12px;
   margin-block-end: 8px;

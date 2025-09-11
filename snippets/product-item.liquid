@@ -260,6 +260,10 @@
             {%- endif -%}
           </div>
         </div>
+
+        {%- if product.metafields.custom.product_notice != blank -%}
+          <div class="product-meta__notice">{{ product.metafields.custom.product_notice }}</div>
+        {%- endif -%}
       </div>
     {%- endif -%}
   </div>
