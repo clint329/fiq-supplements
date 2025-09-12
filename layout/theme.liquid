@@ -78,14 +78,34 @@ NOTE TO DEVELOPERS: welcome to FIQ theme! We hope that you will enjoy editing th
     {%- comment -%}
       Redirections for Affiliates
     {%- endcomment -%}
-  <script>
-  (function() {
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("ref") === "1518") {
-      window.location.replace("/?sca_ref=6574101.GLQWjNuR5ir");
-    }
-  })();
- </script>
+      <script>
+        (function() {
+          const params = new URLSearchParams(window.location.search);
+
+          // Map ref IDs to sca_ref values
+          const refMap = {
+            "1518": "6574101.GLQWjNuR5ir",
+            // Add more like "1519": "6574102.ABCD1234"
+          };
+
+          const ref = params.get("ref");
+          if (ref && refMap[ref]) {
+            // Remove old ref
+            params.delete("ref");
+            // Add new sca_ref
+            params.set("sca_ref", refMap[ref]);
+
+            // Rebuild URL with same path, new query, and same hash if present
+            const newUrl =
+              window.location.pathname +
+              "?" +
+              params.toString() +
+              window.location.hash;
+
+            window.location.replace(newUrl);
+          }
+        })();
+      </script>
 </head>
 
   {%- assign feature_classes = '' -%}
