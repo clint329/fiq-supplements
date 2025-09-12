@@ -75,6 +75,17 @@ NOTE TO DEVELOPERS: welcome to FIQ theme! We hope that you will enjoy editing th
 
     {{ content_for_header }}
   {% render 'wsg-custom' %}
+    {%- comment -%}
+      Redirections for Affiliates
+    {%- endcomment -%}
+  <script>
+  (function() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("ref") === "1518") {
+      window.location.replace("/?sca_ref=6574101.GLQWjNuR5ir");
+    }
+  })();
+ </script>
 </head>
 
   {%- assign feature_classes = '' -%}
