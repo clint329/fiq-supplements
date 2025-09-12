@@ -2106,6 +2106,7 @@ p a:not(.button), .rte a:not(.button), .link {
 .label--highlight {
   background: rgb(var(--product-on-sale-accent));
   color: #fff;
+  text-transform:uppercase;
 }
 
 .label--subdued {
