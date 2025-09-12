@@ -232,8 +232,8 @@
               <div class="g-info">Serving Size: <span>{{ product.metafields.custom.serving_size }}</span></div>
             {%- endif -%}
 
-            {%- if product.metafields.custom.size != blank -%}
-              <div class="g-info">Servings per Container: <span>{{ product.metafields.custom.size }}</span></div>
+            {%- if product.metafields.custom.servings_per_container != blank -%}
+              <div class="g-info">Servings per Container: <span>{{ product.metafields.custom.servings_per_container }}</span></div>
             {%- endif -%}
 
             <table class="table table--tight table--bordered text--xsmall">
@@ -262,6 +262,21 @@
             {%- if product.metafields.custom.other_ingredients != blank -%}
               <div class="g-info text--xsmall">Other Ingredients: <span>{{ product.metafields.custom.other_ingredients }}</span></div>
             {%- endif -%}
+          </div>
+        </collapsible-content>
+      </div>
+    {%- endif -%}
+
+    {%- if product.metafields.custom.ingredients-list != blank -%}
+      <div class="product-ingredients-list product-info__item">
+        <button is="toggle-button" class="collapsible-toggle text--strong" aria-controls="{{ section.id }}-ingredients-list" aria-expanded="false">
+          Ingredients
+          <span class="animated-plus"></span>
+        </button>
+
+        <collapsible-content id="{{ section.id }}-ingredients-list" class="collapsible anchor">
+          <div class="collapsible__content" itemprop="text">
+            {{ product.metafields.custom.ingredients-list }}
           </div>
         </collapsible-content>
       </div>

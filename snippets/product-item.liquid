@@ -284,7 +284,7 @@
 
         <a href="{{ product.url }}" data-instant class="product-item-meta__title">{{ product.title }}</a>
 
-        {%- if product.available -%}
+        {%- if product.selected_or_first_available_variant.inventory_quantity > 0 -%}
           {%- if product.metafields.custom.headline != blank -%}
             <p class="product-item-meta__headline text--xsmall">{{ product.metafields.custom.headline }}</p>
           {%- endif -%}

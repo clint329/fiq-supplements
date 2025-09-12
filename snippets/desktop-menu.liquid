@@ -124,7 +124,13 @@
                     {%- assign product = mega_menu_block.settings.product -%}
                     {%- capture product_form_id -%}mega_menu-product-{{ product.id }}-{{ section.id }}{%- endcapture -%}
                     <div class="mega-menu__product-wrapper">
-                      {%- render 'product-media', product: product, product_form_id: product_form_id -%}
+                      <div class="product__media">
+                        {%- if product.metafields.custom.hero_image != blank -%}
+                          {{ product.metafields.custom.hero_image | image_url: width: product.metafields.custom.hero_image.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__primary-image' }}
+                        {%- elsif product.featured_media -%}
+                          {{ product.featured_media | image_url: width: product.featured_media.width | image_tag: loading: 'lazy', sizes: sizes_attribute, widths: '200,300,400,500,600,700,800,900,1000,1100,1200', class: 'product-item__primary-image', data-media-id: product.featured_media.id }}
+                        {%- endif -%}
+                      </div>
                       <div class="product__info">
                         <!-- PRODUCT META -->
                         <product-meta data-block-type="meta" data-block-id="{{ section.id }}" price-class="price--large" class="product-meta">
