@@ -5535,6 +5535,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   padding-inline-start: 8px;
 }
 
+.collapsible__content a{
+    color:rgb(var(--primary-button-background))
+}
+
 .product-facet__filter-item:not(:last-child) .collapsible__content {
   margin-block-end: 25px;
 }
