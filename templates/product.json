@@ -22,16 +22,12 @@
             "size_chart_page": ""
           }
         },
-        "quantity_selector": {
-          "type": "quantity_selector",
-          "settings": {}
-        },
         "bold_subscriptions_bsub_widget_block_bAXA9e": {
           "type": "shopify://apps/bold-subscriptions/blocks/bsub-widget-block/9ceb49f0-5fe5-4b5e-943d-f8af8985167d",
           "settings": {
             "default_subscribe": true,
             "primary_color": "",
-            "secondary_color": "#5433EB",
+            "secondary_color": "#5433eb",
             "background_color": "",
             "border_radius": 10,
             "header_text": "Purchase Options",
@@ -56,8 +52,14 @@
             "subsequent_dynamic_discounts_text": "{subsequent_percent_discount}% ({subsequent_fixed_discount}) after {order_count} order(s)"
           }
         },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
         "buy_buttons": {
           "type": "buy_buttons",
+          "disabled": true,
           "settings": {
             "show_payment_button": false,
             "show_gift_card_recipient": false,
@@ -70,8 +72,8 @@
       },
       "block_order": [
         "variant_picker",
-        "quantity_selector",
         "bold_subscriptions_bsub_widget_block_bAXA9e",
+        "quantity_selector",
         "buy_buttons"
       ],
       "settings": {
