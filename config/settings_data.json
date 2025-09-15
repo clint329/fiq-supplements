@@ -260,6 +260,11 @@
           "embed_bg_color": "#000000",
           "embed_text_color": "#000000"
         }
+      },
+      "5557296251606798448": {
+        "type": "shopify://apps/bold-subscriptions/blocks/bsub-embed/9ceb49f0-5fe5-4b5e-943d-f8af8985167d",
+        "disabled": false,
+        "settings": {}
       }
     }
   },
