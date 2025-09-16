@@ -14331,9 +14331,9 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
     flex-direction: column;
   }
 
-  .stamped-form-contact-email,
-  .stamped-form-contact-location,
-  .stamped-form-contact-name {
+  .stamped-content .stamped-form-contact-email,
+  .stamped-content .stamped-form-contact-location,
+  .stamped-content .stamped-form-contact-name {
     float: left;
     width: 100%;
     max-width: 100%;
