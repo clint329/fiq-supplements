@@ -14238,7 +14238,7 @@ span.stamped-summary-actions-newreview {
   padding-left: 24px;
 }
 
-.stamped-content .summary-rating-bar-content {
+#stamped-main-widget .summary-rating-bar-content {
   background: rgb(var(--product-star-rating));
 }
 
