@@ -14198,11 +14198,11 @@ span.stamped-summary-actions-newreview {
   z-index: -1;
 }
 
-.stamped-form-title {
+.stamped-content .stamped-form-title {
   display: flex !important;
   justify-content: space-between;
   font-size: 32px;
-  line-height: var(--heading-h4-line-height);
+  line-height: 1.2;
   font-weight: 700;
   color: rgb(var(--text-color));
   margin-bottom: 32px;
@@ -14227,15 +14227,17 @@ span.stamped-summary-actions-newreview {
   border-radius: 0;
 }
 
-.stamped-form-contact-name {
-  width: 50%;
-  max-width: 100%;
-}
-
-.stamped-form-contact-email {
-  width: 50%;
-  max-width: 100%;
-  padding-left: 24px;
+@media screen and (min-width: 741px) {
+  .stamped-form-contact-name {
+    width: 50%;
+    max-width: 100%;
+  }
+  
+  .stamped-form-contact-email {
+    width: 50%;
+    max-width: 100%;
+    padding-left: 24px;
+  }
 }
 
 fieldset.stamped-form-contact {
@@ -14273,8 +14275,8 @@ fieldset.stamped-form-actions {
 
 #stamped-button-submit,
 input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primary {
-  padding: 16px 69px;
-  background: rgb(var(--root-primary-button-background));
+  padding: 16px 69px !important;
+  background: rgb(var(--root-primary-button-background)) !important;
   font-size: 16px;
   font-weight: 600;
   line-height: 20px;
