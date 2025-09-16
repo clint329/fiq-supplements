@@ -14227,17 +14227,15 @@ span.stamped-summary-actions-newreview {
   border-radius: 0;
 }
 
-@media screen and (min-width: 741px) {
-  .stamped-form-contact-name {
-    width: 50%;
-    max-width: 100%;
-  }
-  
-  .stamped-form-contact-email {
-    width: 50%;
-    max-width: 100%;
-    padding-left: 24px;
-  }
+.stamped-content .stamped-form-contact-name {
+  width: 50%;
+  max-width: 100%;
+}
+
+.stamped-content .stamped-form-contact-email {
+  width: 50%;
+  max-width: 100%;
+  padding-left: 24px;
 }
 
 fieldset.stamped-form-contact {
