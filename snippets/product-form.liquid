@@ -3,6 +3,7 @@
 {%- assign size_label_list = 'general.label.size' | t | replace: ', ', ',' | downcase | split: ',' -%}
 
 <div class="product-form">
+  <span class="appstle_stand_alone_selector" data-product-handle="{{ product.handle }}" style="display:none;"></span>
   {%- for block in section.blocks -%}
     {%- case block.type -%}
       {%- comment -%}
