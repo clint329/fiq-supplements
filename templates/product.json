@@ -22,15 +22,15 @@
             "size_chart_page": ""
           }
         },
-        "appstle_subscription_appstle_subscription_product_page_widget_iziDCB": {
-          "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
+        "quantity_selector_6cjWiC": {
+          "type": "quantity_selector",
           "settings": {}
         },
-        "buy_buttons_eHjpym": {
+        "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
             "show_payment_button": false,
-            "show_gift_card_recipient": true,
+            "show_gift_card_recipient": false,
             "atc_button_background": "rgba(0,0,0,0)",
             "atc_button_text_color": "rgba(0,0,0,0)",
             "buy_now_button_background": "rgba(0,0,0,0)",
@@ -40,8 +40,8 @@
       },
       "block_order": [
         "variant_picker",
-        "appstle_subscription_appstle_subscription_product_page_widget_iziDCB",
-        "buy_buttons_eHjpym"
+        "quantity_selector_6cjWiC",
+        "buy_buttons"
       ],
       "settings": {
         "show_vendor": false,
