@@ -8451,6 +8451,10 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   border-right: solid 1px rgb(var(--border-color));
 }
 
+.mega-menu.has-collection.has-product .mega-menu__column:nth-child(2n) {
+  padding-block-end: 75px;
+}
+
 .mega-menu.has-collection.has-product .mega-menu__column:nth-child(3n) {
   border-right: none;
 }
