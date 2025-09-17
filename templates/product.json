@@ -26,10 +26,6 @@
           "type": "quantity_selector",
           "settings": {}
         },
-        "appstle_subscription_appstle_subscription_product_page_widget_AWmPTb": {
-          "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
-          "settings": {}
-        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -45,7 +41,6 @@
       "block_order": [
         "variant_picker",
         "quantity_selector",
-        "appstle_subscription_appstle_subscription_product_page_widget_AWmPTb",
         "buy_buttons"
       ],
       "settings": {
