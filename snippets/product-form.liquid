@@ -2,7 +2,7 @@
 {%- assign color_white_label = 'general.label.white' | t | downcase -%}
 {%- assign size_label_list = 'general.label.size' | t | replace: ', ', ',' | downcase | split: ',' -%}
 
-  <span class="appstle_stand_alone_selector" data-product-handle="{{ product.handle }}" style="display:none;"></span>
+<span class="appstle_stand_alone_selector" data-product-data="{{ product | json | escape }}" style="display:none;"></span>
 <div class="product-form">
   {%- for block in section.blocks -%}
     {%- case block.type -%}
