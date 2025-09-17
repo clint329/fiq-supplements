@@ -448,7 +448,6 @@
     {%- if reduced_content or show_cta -%}
       <div class="product-item__cta-wrapper">
         {%- capture form_id -%}product_form_{{ section.id }}_{{ block.id }}_{{ product.id }}_{% increment product_form_index %}{%- endcapture -%}
-        <span class="appstle_stand_alone_selector" data-product-handle="{{ product.handle }}" style="display:none;"></span>
         <div data-block-type="quantity-selector" data-block-id="{{ block.id }}" class="product-form__quantity" {{ block.shopify_attributes }}>
           <quantity-selector class="quantity-selector">
             <button type="button" class="quantity-selector__button">
