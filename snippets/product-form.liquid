@@ -23,7 +23,6 @@
         {%- unless product.has_only_default_variant -%}
           {%- assign size_chart_page = block.settings.size_chart_page -%}
           {%- assign found_size_option = false -%}
-<span class="appstle_stand_alone_selector" data-product-handle="{% if card_product != blank %}{{ card_product.handle }}{% elsif main_product != blank %}{{ main_product.handle }}{% else %}{{ product.handle }}{% endif %}" style="display:none;"></span>
           <variant-picker data-block-type="variant-picker" data-block-id="{{ section.id }}" handle="{{ product.handle }}" section-id="{{ section.id }}" form-id="{{ product_form_id }}" {% if update_url %}update-url{% endif %} {% if block.settings.hide_sold_out_variants %}hide-sold-out-variants{% endif %} class="product-form__variants" {{ block.shopify_attributes }}>
             {%- comment -%}
             The variant data is outputted as a JSON, which allows the theme to emit an event with the data when the variant changes. This must not be removed.
@@ -423,7 +422,7 @@
           {%- if product.gift_card? and block.settings.show_gift_card_recipient -%}
             {%- assign recipient_feature_active = true -%}
           {%- endif -%}
-
+          <span class="appstle_stand_alone_selector" data-product-handle="{% if card_product != blank %}{{ card_product.handle }}{% elsif main_product != blank %}{{ main_product.handle }}{% else %}{{ product.handle }}{% endif %}" style="display:none;"></span>
           <div data-block-type="buy-buttons" data-block-id="{{ block.id }}" class="product-form__buy-buttons" {{ block.shopify_attributes }}>
             {%- form 'product', product, is: 'product-form', id: product_form_id -%}
               {%- if recipient_feature_active -%}
