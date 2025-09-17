@@ -14323,6 +14323,10 @@ input.stamped-button.stamped-button-primary.button.button-primary.btn.btn-primar
   color: rgb(var(--text-color));
 }
 
+.product-meta__reference .stamped-main-badge .stamped-badge[data-rating="0.0"] {
+  display: none;
+}
+
 @media screen and (max-width: 740px) {
   .new-review-form {
     padding: 15px !important;
