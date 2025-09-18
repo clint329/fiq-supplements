@@ -8524,6 +8524,12 @@ input:checked + .popover__choice-label:is(:lang(ae), :lang(ar), :lang(arc), :lan
   height: 100%;
 }
 
+.mega-menu__product-wrapper .product__media .product-item__primary-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .mega-menu__product-wrapper .product__media-list-wrapper,
 .mega-menu__product-wrapper .product__media-list,
 .mega-menu__product-wrapper .product__media-item,
