@@ -13651,6 +13651,7 @@ shopify-payment-terms {
 
 .main-product .product-form {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: space-between;
   column-gap: 16px;
@@ -13745,6 +13746,10 @@ shopify-payment-terms {
 @media screen and (min-width: 741px) {
   .main-product .product__deal {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .main-product .product-form {
+    flex-direction: row;
   }
 }
 
