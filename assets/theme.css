@@ -13697,10 +13697,9 @@ shopify-payment-terms {
   margin-block-end: 0 !important;
 }
 
-.main-product .appstle_sub_widget .appstle_subscription_wrapper_option {
+.main-product .appstle_sub_widget .appstle_subscription_wrapper_option.payAsYouGoPlansDropdownWrapper {
   border: none !important;
-  border-bottom: solid 1px rgb(var(--border-color)) !important;
-  border-bottom-width: 0 !important;
+  border-top: solid 1px rgb(var(--border-color)) !important;
 }
 
 .main-product .appstle_sub_widget .appstle_circle {
