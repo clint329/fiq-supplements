@@ -13614,6 +13614,10 @@ shopify-payment-terms {
   margin-block-end: 10px;
 }
 
+.main-product .product-meta__price-per-item {
+  color: #a6aab0;
+}
+
 .main-product .product-meta {
   border-bottom: none;
   position: relative;
@@ -13651,10 +13655,71 @@ shopify-payment-terms {
 
 .main-product .product-form {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
   column-gap: 16px;
+  position: relative;
+  padding-block-start: 280px;
+}
+
+.main-product .product-form__buy-buttons {
+  width: 100%;
+}
+
+.main-product .appstle_sub_widget {
+  position: absolute;
+  margin-block-start: 0 !important;
+  top: 0;
+  left: 0;
+}
+
+.main-product .appstle_sub_widget .appstle_widget_title,
+.main-product #appstle_subscription_widget0 .appstle_select_label {
+  display: none !important;
+}
+
+.main-product .appstle_subscription_amount_wrapper {
+  font-weight: 700;
+  color: rgb(var(--root-primary-button-background));
+}
+
+.main-product .appstle_subscription_amount_wrapper .appstle_subscription_compare_amount {
+  color: #a6aab0;
+}
+
+.main-product .appstle_sub_widget .appstle_dot {
+  background-color: rgb(var(--root-primary-button-background));
+}
+
+.main-product .appstle_sub_widget .appstle_subscription_wrapper {
+  border: solid 1px rgb(var(--border-color)) !important;
+  border-radius: 0 !important;
+  margin-block-end: 0 !important;
+}
+
+.main-product .appstle_sub_widget .appstle_subscription_wrapper_option {
+  border: none !important;
+  border-bottom: solid 1px rgb(var(--border-color)) !important;
+}
+
+.main-product .appstle_sub_widget .appstle_circle {
+  border: solid 1px rgb(var(--border-color)) !important;
+}
+
+.main-product .appstle_sub_widget .appstle_subscription_wrapper_option input[type=radio]:checked + label .appstle_circle {
+  border-color: rgb(var(--root-primary-button-background)) !important;
+}
+
+.main-product .appstle_sub_widget .appstle-save-badge {
+  transform: rotate(0) translate(0, -3px);
+}
+
+.main-product .appstle_sub_widget .appstle_select {
+  border-radius: 0 !important;
+}
+
+.main-product .appstleLoyaltyTable {
+  display: none;
 }
 
 .main-product .product-form__payment-container {
@@ -13748,8 +13813,8 @@ shopify-payment-terms {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .main-product .product-form {
-    flex-direction: row;
+  .main-product .product-form  {
+    padding-block-start: 240px;
   }
 }
 
