@@ -13700,6 +13700,7 @@ shopify-payment-terms {
 .main-product .appstle_sub_widget .appstle_subscription_wrapper_option {
   border: none !important;
   border-bottom: solid 1px rgb(var(--border-color)) !important;
+  border-bottom-width: 0 !important;
 }
 
 .main-product .appstle_sub_widget .appstle_circle {
@@ -13720,6 +13721,17 @@ shopify-payment-terms {
 
 .main-product .appstleLoyaltyTable {
   display: none;
+}
+
+.main-product .appstle_subscribe_save_text {
+  font-weight: 700;
+}
+
+.main-product .appstle_subscription_description_text {
+  line-height: 1.2;
+  margin-block-end: 16px;
+  max-width: 460px;
+  width: 100%;
 }
 
 .main-product .product-form__payment-container {
