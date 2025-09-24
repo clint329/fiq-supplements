@@ -128,3 +128,69 @@
  * "photoswipe": v4.1.3. PhotoSwipe is only loaded on demand to power the zoom feature on product page. If the zoom
  * feature is disabled, then this script is never loaded.
  */
+
+// Custom code for Appstle subscription compare amount modification
+(function() {
+  // Function to process appstle subscription elements
+  function processAppstleElements() {
+    const subscriptionWrappers = document.querySelectorAll('.product-item .appstle_subscription_amount_wrapper:not([data-processed])');
+    
+    subscriptionWrappers.forEach(function(wrapper) {
+      // Mark as processed to avoid duplicate processing
+      wrapper.setAttribute('data-processed', 'true');
+      
+      // Add the custom select span to the wrapper
+      const customSelectSpan = document.createElement('span');
+      customSelectSpan.setAttribute('class', 'appstle_custom_select');
+      wrapper.appendChild(customSelectSpan);
+      
+      // Add click event listener to the wrapper to toggle expand class on nearest parent .product-item__cta-wrapper
+      wrapper.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        
+        // Find the nearest parent with class .product-item__cta-wrapper
+        const ctaWrapper = wrapper.closest('.product-item').querySelector('.product-item__cta-wrapper');
+        if (ctaWrapper) {
+          ctaWrapper.classList.toggle('expand');
+        }
+      });
+    });
+  }
+
+  // Process elements on initial load
+  document.addEventListener('DOMContentLoaded', processAppstleElements);
+  
+  // Use MutationObserver to watch for dynamically added content
+  const observer = new MutationObserver(function(mutations) {
+    let shouldProcess = false;
+    
+    mutations.forEach(function(mutation) {
+      if (mutation.type === 'childList') {
+        mutation.addedNodes.forEach(function(node) {
+          if (node.nodeType === Node.ELEMENT_NODE) {
+            // Check if the added node contains appstle elements or is an appstle element itself
+            if (node.classList && (node.classList.contains('appstle_subscription_amount_wrapper') || 
+                node.classList.contains('appstle_subscription_compare_amount')) ||
+                node.querySelector && node.querySelector('.appstle_subscription_amount_wrapper')) {
+              shouldProcess = true;
+            }
+          }
+        });
+      }
+    });
+    
+    if (shouldProcess) {
+      processAppstleElements();
+    }
+  });
+
+  // Start observing the document with the configured parameters
+  observer.observe(document.body, {
+    childList: true,
+    subtree: true
+  });
+  
+  // Also run the function periodically as a fallback for complex dynamic loading
+  setInterval(processAppstleElements, 1000);
+})();

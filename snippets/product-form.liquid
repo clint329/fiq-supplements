@@ -3,7 +3,7 @@
 {%- assign size_label_list = 'general.label.size' | t | replace: ', ', ',' | downcase | split: ',' -%}
 
 
-<div class="product-form">
+<div class="product-form{% if customer and customer.tags contains 'wholesale' %} product-form--wholesale{% endif %}">
   {%- for block in section.blocks -%}
     {%- case block.type -%}
       {%- comment -%}
