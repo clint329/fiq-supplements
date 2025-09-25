@@ -6,7 +6,7 @@ A modern, customizable Shopify theme built for supplement and health product sto
 
 - **Theme Name:** FIQ
 - **Author:** Clint
-- **Version:** 0.1.0
+- **Version:** 1.0.0
 - **Documentation:** [GitHub Repository](https://github.com/clint329/fiq-supplements)
 - **Support:** [GitHub Issues](https://github.com/clint329/fiq-supplements)
 
@@ -176,7 +176,7 @@ This theme is proprietary. All rights reserved.
 
 ## Changelog
 
-### v0.1.0
+### v1.0.0
 - Initial theme release
 - Basic theme structure and functionality
 - Responsive design implementation
