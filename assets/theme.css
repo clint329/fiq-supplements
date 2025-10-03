@@ -11478,11 +11478,13 @@ shopify-payment-terms {
   margin-block-end: 0;
 }
 
-.product-facet:not(.quick-ordering) .product-item-meta__price-list-container {
+.product-facet:not(.quick-ordering) .product-item-meta__price-list-container,
+.product-list .product-item-meta__price-list-container {
   display: none;
 }
 
-.product-facet:not(.quick-ordering) .product-item--wholesale .product-item-meta__price-list-container {
+.product-facet:not(.quick-ordering) .product-item--wholesale .product-item-meta__price-list-container,
+.product-list .product-item--wholesale .product-item-meta__price-list-container {
   display: block;
 }
 
