@@ -98,51 +98,7 @@
               </div>
             {%- endif -%}
 
-            {%- assign form_id = 'guide-form-' | append: section.id -%}
-
-            {%- form 'customer', id: form_id, class: 'form guide__form' -%}
-              {%- if form.posted_successfully? -%}
-                <script>
-                  window.addEventListener('DOMContentLoaded', () => {
-                    if (history.scrollRestoration) {
-                      history.scrollRestoration = 'manual'; // Prevent the browser to scroll on captcha page
-                    }
-
-                    document.getElementById('shopify-section-{{ section.id }}').scrollIntoView();
-                  });
-                </script>
-
-                <div class="form__banner banner banner--success">
-                  <span class="banner__ribbon">{% render 'icon' with 'form-success' %}</span>
-                  <p class="banner__content">Thank you for submitting your details. Please check your email for a copy of the <strong>RCP Quick Start Guide</strong>. Please allow up to 15 minutes for it to arrive. Also remember to check your Junk/Spam folder. If you have any issues accessing the guide, please contact us.</p>
-                </div>
-              {%- else -%}
-                {%- if form.errors -%}
-                  <div class="form__banner banner banner--error">
-                    <span class="banner__ribbon">{% render 'icon' with 'form-error' %}</span>
-                    <p class="banner__content">{{ form.errors.messages['email'] }}</p>
-                  </div>
-                {%- endif -%}
-
-                <input type="hidden" name="contact[tags]" value="rcp_guide">
-                <input type="hidden" name="customer[accepts_marketing]" value="true">
-                <input type="hidden" name="contact[context]" value="{{ form_id }}">
-
-                <div class="input">
-                  <input id="rcp[{{ section.id }}][contact][name]" type="text" class="input__field {% if customer.name != blank %}is-filled{% endif %}" name="contact[name]" aria-label="{{ 'contact.form.name' | t }}" required {% if customer %}value="{{ customer.name }}"{% endif %}>
-                  <label for="rcp[{{ section.id }}][contact][name]" class="input__label">{{ 'contact.form.name' | t }}</label>
-                </div>
-
-                <div class="input">
-                  <input id="rcp[{{ section.id }}][contact][email]" type="email" class="input__field {% if customer.email != blank %}is-filled{% endif %}" name="contact[email]" aria-label="{{ 'contact.form.email' | t }}" required {% if customer %}value="{{ customer.email }}"{% endif %}>
-                  <label for="rcp[{{ section.id }}][contact][email]" class="input__label">{{ 'contact.form.email' | t }}</label>
-                </div>
-
-                <div class="input">
-                  <button type="submit" is="loader-button" class="button button--primary">{% render 'icon' with 'download' %} Download Guide</button>
-                </div>
-              {%- endif -%}
-            {%- endform -%}
+            <div class="klaviyo-form-V2Yrsk"></div>
 
             {%- if section.settings.form_notice != blank -%}
               <p class="form-notice">{{- section.settings.form_notice -}}</p>
