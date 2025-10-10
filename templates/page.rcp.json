@@ -26,7 +26,7 @@
       "name": "RCP Guide",
       "settings": {
         "reveal_on_scroll": true,
-        "anchor": "download",
+        "anchor": "top",
         "section_height": "medium",
         "image": "shopify://shop_images/5258cd13fa6a39705b8b5e1807474e8a.png",
         "title": "Get to the root cause of health",
