@@ -128,15 +128,15 @@
     "featured-product": {
       "type": "featured-product",
       "settings": {
-        "product": "cod-liver-iq",
+        "product": "histamine-iq",
         "show_vendor": true,
         "show_sku": false,
         "show_badges": true,
         "show_taxes_included": false,
         "show_product_rating": false,
         "show_share_buttons": false,
-        "image": "{{ section.settings.product.metafields.custom.background_featured_image.value }}",
-        "mobile_image": "{{ section.settings.product.metafields.custom.mobile_featured_image.value }}",
+        "image": "shopify://shop_images/Histamine.png",
+        "mobile_image": "shopify://shop_images/Formula_IQ_histamine-iq_2_1.jpg",
         "text_background": "rgba(0,0,0,0)",
         "text_color": "rgba(0,0,0,0)"
       }
