@@ -1,0 +1,285 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "selector_mode": "block",
+            "color_mode": "swatch",
+            "variant_image_options": "",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector_6cjWiC": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": false,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker",
+        "quantity_selector_6cjWiC",
+        "buy_buttons"
+      ],
+      "settings": {
+        "show_vendor": false,
+        "show_sku": false,
+        "show_badges": true,
+        "show_taxes_included": false,
+        "show_product_rating": true,
+        "show_sticky_add_to_cart": false,
+        "show_share_buttons": false,
+        "help_page": "",
+        "discount_icon": "picto-percent",
+        "discount_text": "to get 10% OFF!",
+        "discount_link_text": "Click here",
+        "discount_link": "#newsletter",
+        "shipping_icon": "picto-fast-delivery",
+        "shipping_text": "FREE US Shipping (orders over $75)",
+        "shipping_link_text": "",
+        "shipping_link": "",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": false,
+        "show_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide"
+      }
+    },
+    "product-content": {
+      "type": "product-content",
+      "blocks": {
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "description"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "text_with_icons_CMHrWV": {
+      "type": "text-with-icons",
+      "blocks": {
+        "item_Wz7miW": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "custom_icon": "shopify://shop_images/filter.png",
+            "custom_icon_width": 40,
+            "title": "No Needless Fillers",
+            "content": ""
+          }
+        },
+        "item_4izJjL": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-phone",
+            "custom_icon": "shopify://shop_images/range.png",
+            "custom_icon_width": 40,
+            "title": "Verifiable Quality",
+            "content": ""
+          }
+        },
+        "item_3jJbLd": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "custom_icon": "shopify://shop_images/quality.png",
+            "custom_icon_width": 40,
+            "title": "Maximum Potency",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_Wz7miW",
+        "item_4izJjL",
+        "item_3jJbLd"
+      ],
+      "custom_css": [
+        ".heading {font-size: 16px; line-height: 1.5; text-transform: none; letter-spacing: 0;}",
+        ".text-with-icons__list {display: grid; margin-inline: 0; gap: 8px;}",
+        ".text-with-icons__dots {display: none;}",
+        ".text-with-icons__item {display: flex; gap: 24px; align-items: center; justify-content: flex-start; padding: 24px; background: #f9f9f9;}",
+        ".text-with-icons__icon-wrapper {margin-block-end: 0;}",
+        ".text-with-icons__custom-icon {padding: 9px; background-color: #fff; border-radius: 50%; width: 40px;}"
+      ],
+      "name": "Text with icons",
+      "settings": {
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "compare_PDCYmx": {
+      "type": "compare",
+      "name": "Compare",
+      "settings": {
+        "product": "{{ product }}",
+        "add_vertical_spacing": true,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ingredients_ePxDxd": {
+      "type": "ingredients",
+      "name": "Ingredients",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "image": "{{ product.metafields.custom.ingredient_image.value }}",
+        "mobile_image": "{{ product.metafields.custom.ingredient_image_mobile.value }}",
+        "show_ingredients": true,
+        "add_vertical_spacing": true,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "faq_xkaGAc": {
+      "type": "faq",
+      "custom_css": [
+        "section {margin-block-start: calc(var(--vertical-breather) * 2);}",
+        "@media screen and (min-width: 741px) {.faq__item .collapsible-toggle, .faq__item .collapsible__content {padding-inline: 0; }}"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "product_faq": true,
+        "show_navigation": false,
+        "title": "FAQ's",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "profile_RFVBYD": {
+      "type": "profile",
+      "custom_css": [
+        "section {margin-block-start: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Profile",
+      "settings": {
+        "product": "{{ product }}",
+        "add_vertical_spacing": true,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "17544718365c3924e0": {
+      "type": "apps",
+      "blocks": {
+        "stamped_reviews_main_widget_qp7MwX": {
+          "type": "shopify://apps/stamped-reviews/blocks/main-widget/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "animation": true,
+            "tags_exclude": "",
+            "tags_include": "",
+            "search": "",
+            "linkify": true,
+            "use_metafields": true,
+            "sku_tagtype": "sku"
+          }
+        },
+        "stamped_reviews_carousel_WnPrDQ": {
+          "type": "shopify://apps/stamped-reviews/blocks/carousel/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "title": "Real Reviews from Real Customers",
+            "auto_play": false,
+            "take": 30,
+            "color_title": "",
+            "color_star": "",
+            "color_text": "",
+            "color_link": "",
+            "review_ids": "",
+            "product_ids": "",
+            "category": "",
+            "product_brand": "",
+            "tags": "",
+            "min_rating": "none",
+            "fill_empty": false,
+            "random": false,
+            "with_photos": false
+          }
+        }
+      },
+      "block_order": [
+        "stamped_reviews_main_widget_qp7MwX",
+        "stamped_reviews_carousel_WnPrDQ"
+      ],
+      "settings": {
+        "include_horizontal_margins": true,
+        "include_vertical_margins": true
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "subheading": "",
+        "title": "Related products",
+        "recommendations_count": 18,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter_a9BzQE": {
+      "type": "newsletter",
+      "custom_css": [
+        "section {margin-block: calc(var(--vertical-breather) * 2);}"
+      ],
+      "name": "Newsletter",
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_55_fa236e52-86e4-46cd-bda0-e6772bd2093a.png",
+        "heading": "Sign up with your email to get a code for",
+        "highlight": "10% OFF",
+        "content": "<p>Applicable for your first order only.</p>",
+        "bottom_text": "*RETAIL ORDERS ONLY. NOT APPLICABLE ON SALE ITEMS.",
+        "text_background": "#f9f9f9",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product-content",
+    "text_with_icons_CMHrWV",
+    "compare_PDCYmx",
+    "ingredients_ePxDxd",
+    "faq_xkaGAc",
+    "profile_RFVBYD",
+    "17544718365c3924e0",
+    "product-recommendations",
+    "newsletter_a9BzQE"
+  ]
+}
